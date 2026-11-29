@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-11-28T03:56:13.394779+00:00`
+- Generated at (UTC): `2026-11-29T03:05:02.594031+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -164,15 +164,15 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | NVDA | 17 | 10 | 0.146 | 150.49 | -30.13% | 14.045 |
-| 2 | SPY | 6 | 3 | 0.082 | 728.32 | -5.70% | 6.505 |
-| 3 | TTWO | 3 | 2 | -0.456 | 230.22 | 17.89% | 1.955 |
-| 4 | AMZN | 3 | 2 | 0.626 | 254.12 | -0.19% | 2.412 |
-| 5 | GOOG | 3 | 2 | 0.626 | 272.44 | -15.36% | 5.984 |
-| 6 | TSLA | 3 | 2 | 0.626 | 400.00 | -1.04% | 4.535 |
-| 7 | QQQ | 3 | 2 | -0.627 | 650.99 | -10.28% | 10.802 |
+| 2 | SPY | 12 | 4 | -0.152 | 728.32 | -5.70% | 6.505 |
+| 3 | AMZN | 3 | 2 | 0.626 | 254.12 | -0.19% | 2.412 |
+| 4 | GOOG | 3 | 2 | 0.626 | 272.44 | -15.36% | 5.984 |
+| 5 | TSLA | 3 | 2 | 0.626 | 400.00 | -1.04% | 4.535 |
+| 6 | QQQ | 3 | 2 | -0.627 | 650.99 | -10.28% | 10.802 |
+| 7 | BTC | 6 | 1 | -0.854 | 26.46 | -26.56% | 0.771 |
 | 8 | RDDT | 2 | 2 | 0.679 | 93.83 | -30.34% | 2.096 |
 | 9 | ANT | 2 | 2 | 0.451 | 91.88 | n/a | n/a |
-| 10 | SOXX | 2 | 2 | -0.452 | 134.07 | -22.94% | 4.380 |
+| 10 | IREN | 2 | 2 | 0.772 | 13.61 | -52.81% | 2.938 |
 
 ### Aggregate Charts
 
@@ -190,10 +190,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
 
-#### TTWO
-
-![TTWO Dashboard](outputs/latest_wsb_analysis/charts/ttwo_dashboard.png)
-
 #### AMZN
 
 ![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
@@ -210,6 +206,10 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
+#### BTC
+
+![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
+
 #### RDDT
 
 ![RDDT Dashboard](outputs/latest_wsb_analysis/charts/rddt_dashboard.png)
@@ -218,7 +218,7 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
-#### SOXX
+#### IREN
 
-![SOXX Dashboard](outputs/latest_wsb_analysis/charts/soxx_dashboard.png)
+![IREN Dashboard](outputs/latest_wsb_analysis/charts/iren_dashboard.png)
 <!-- AUTO_TOP10_END -->
