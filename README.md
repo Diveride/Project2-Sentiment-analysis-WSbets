@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-01T10:57:43.949713+00:00`
+- Generated at (UTC): `2026-12-02T17:29:25.555641+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 14 | 8 | 0.076 | 152.55 | -28.60% | 13.730 |
-| 2 | SPY | 12 | 4 | -0.152 | 732.92 | -4.74% | 6.872 |
-| 3 | QQQ | 12 | 3 | -0.727 | 658.15 | -7.99% | 13.167 |
-| 4 | VOO | 8 | 2 | 0.017 | 672.84 | -4.87% | 6.318 |
-| 5 | SNDK | 3 | 3 | -0.143 | 94.39 | -45.21% | 8.193 |
-| 6 | AMZN | 3 | 2 | 0.626 | 258.74 | 6.13% | 2.542 |
-| 7 | GOOG | 3 | 2 | 0.626 | 291.78 | 3.35% | 8.542 |
-| 8 | TSLA | 3 | 2 | 0.626 | 413.73 | 2.59% | 4.822 |
-| 9 | BTC | 6 | 1 | -0.854 | 25.75 | -27.81% | 0.921 |
-| 10 | RDDT | 2 | 2 | 0.679 | 95.60 | -26.23% | 2.362 |
+| 1 | NVDA | 9 | 6 | 0.081 | 151.61 | -24.97% | 9.817 |
+| 2 | SPY | 12 | 4 | -0.152 | 739.42 | -1.69% | 7.047 |
+| 3 | QQQ | 10 | 2 | -0.877 | 666.79 | -2.10% | 12.357 |
+| 4 | BTC | 8 | 2 | -0.252 | 26.26 | -22.42% | 0.755 |
+| 5 | HOOD | 4 | 2 | 0.388 | 75.52 | -9.93% | 1.573 |
+| 6 | VOO | 7 | 1 | -0.927 | 679.71 | -1.68% | 6.534 |
+| 7 | AMZN | 3 | 2 | 0.626 | 261.86 | 6.61% | 2.889 |
+| 8 | GOOG | 3 | 2 | 0.626 | 289.74 | 4.21% | 8.614 |
+| 9 | TSLA | 3 | 2 | 0.626 | 422.04 | 4.51% | 4.880 |
+| 10 | SNDK | 2 | 2 | -0.201 | 89.29 | -42.31% | 7.710 |
 
 ### Aggregate Charts
 
@@ -194,13 +194,17 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
+#### BTC
+
+![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
+
+#### HOOD
+
+![HOOD Dashboard](outputs/latest_wsb_analysis/charts/hood_dashboard.png)
+
 #### VOO
 
 ![VOO Dashboard](outputs/latest_wsb_analysis/charts/voo_dashboard.png)
-
-#### SNDK
-
-![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
 
 #### AMZN
 
@@ -214,11 +218,7 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 
-#### BTC
+#### SNDK
 
-![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
-
-#### RDDT
-
-![RDDT Dashboard](outputs/latest_wsb_analysis/charts/rddt_dashboard.png)
+![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
 <!-- AUTO_TOP10_END -->
