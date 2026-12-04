@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-03T21:35:41.027492+00:00`
+- Generated at (UTC): `2026-12-04T11:05:03.062807+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | BTC | 16 | 2 | -0.222 | 23.18 | -32.58% | 0.690 |
+| 1 | BTC | 22 | 3 | -0.373 | 23.18 | -32.58% | 0.690 |
 | 2 | USAR | 18 | 1 | 0.748 | 8.00 | -8.15% | 1.404 |
-| 3 | NVDA | 6 | 4 | -0.053 | 150.57 | -27.15% | 11.276 |
-| 4 | SPY | 7 | 2 | -0.183 | 739.18 | -2.01% | 7.087 |
-| 5 | QQQ | 9 | 1 | -0.927 | 672.16 | -1.91% | 12.580 |
+| 3 | NVDA | 6 | 4 | -0.103 | 150.57 | -27.15% | 11.276 |
+| 4 | MSTR | 7 | 3 | 0.030 | 70.96 | -47.68% | 6.338 |
+| 5 | QQQ | 9 | 1 | -0.927 | 672.16 | -1.91% | 12.581 |
 | 6 | HOOD | 4 | 2 | 0.388 | 73.20 | -14.57% | 2.025 |
 | 7 | VOO | 7 | 1 | -0.927 | 679.48 | -2.03% | 6.445 |
-| 8 | GME | 6 | 1 | 0.748 | 25.43 | 4.78% | 0.280 |
-| 9 | IBIT | 2 | 1 | -0.232 | 29.67 | -32.64% | 0.832 |
-| 10 | SPCX | 2 | 1 | 0.939 | 138.74 | -1.82% | 3.241 |
+| 8 | SPY | 6 | 1 | -0.854 | 739.18 | -2.01% | 7.087 |
+| 9 | GME | 6 | 1 | 0.748 | 25.43 | 4.78% | 0.280 |
+| 10 | MARA | 2 | 2 | -0.363 | 5.82 | -18.72% | 0.230 |
 
 ### Aggregate Charts
 
@@ -194,9 +194,9 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### SPY
+#### MSTR
 
-![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
+![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
 #### QQQ
 
@@ -210,15 +210,15 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![VOO Dashboard](outputs/latest_wsb_analysis/charts/voo_dashboard.png)
 
+#### SPY
+
+![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
+
 #### GME
 
 ![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
 
-#### IBIT
+#### MARA
 
-![IBIT Dashboard](outputs/latest_wsb_analysis/charts/ibit_dashboard.png)
-
-#### SPCX
-
-![SPCX Dashboard](outputs/latest_wsb_analysis/charts/spcx_dashboard.png)
+![MARA Dashboard](outputs/latest_wsb_analysis/charts/mara_dashboard.png)
 <!-- AUTO_TOP10_END -->
