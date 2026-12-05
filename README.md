@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-04T11:05:03.062807+00:00`
+- Generated at (UTC): `2026-12-05T03:40:55.347592+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | BTC | 22 | 3 | -0.373 | 23.18 | -32.58% | 0.690 |
-| 2 | USAR | 18 | 1 | 0.748 | 8.00 | -8.15% | 1.404 |
-| 3 | NVDA | 6 | 4 | -0.103 | 150.57 | -27.15% | 11.276 |
-| 4 | MSTR | 7 | 3 | 0.030 | 70.96 | -47.68% | 6.338 |
-| 5 | QQQ | 9 | 1 | -0.927 | 672.16 | -1.91% | 12.581 |
-| 6 | HOOD | 4 | 2 | 0.388 | 73.20 | -14.57% | 2.025 |
-| 7 | VOO | 7 | 1 | -0.927 | 679.48 | -2.03% | 6.445 |
-| 8 | SPY | 6 | 1 | -0.854 | 739.18 | -2.01% | 7.087 |
-| 9 | GME | 6 | 1 | 0.748 | 25.43 | 4.78% | 0.280 |
-| 10 | MARA | 2 | 2 | -0.363 | 5.82 | -18.72% | 0.230 |
+| 1 | BTC | 18 | 3 | 0.064 | 21.54 | -39.14% | 0.752 |
+| 2 | USAR | 18 | 1 | 0.748 | 7.51 | -8.41% | 1.386 |
+| 3 | NVDA | 6 | 4 | -0.324 | 138.81 | -30.64% | 15.927 |
+| 4 | QQQ | 10 | 2 | -0.896 | 654.41 | -5.43% | 10.983 |
+| 5 | MSTR | 4 | 3 | 0.313 | 64.40 | -54.82% | 5.184 |
+| 6 | HOOD | 4 | 2 | 0.388 | 69.06 | -20.99% | 1.274 |
+| 7 | VOO | 7 | 1 | -0.927 | 669.37 | -5.02% | 5.780 |
+| 8 | SPY | 6 | 1 | -0.854 | 728.08 | -5.05% | 6.535 |
+| 9 | GME | 6 | 1 | 0.748 | 25.20 | 0.24% | 0.307 |
+| 10 | DJT | 5 | 1 | 0.728 | 3.94 | -12.25% | 0.356 |
 
 ### Aggregate Charts
 
@@ -194,13 +194,13 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### MSTR
-
-![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
-
 #### QQQ
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+
+#### MSTR
+
+![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
 #### HOOD
 
@@ -218,7 +218,7 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
 
-#### MARA
+#### DJT
 
-![MARA Dashboard](outputs/latest_wsb_analysis/charts/mara_dashboard.png)
+![DJT Dashboard](outputs/latest_wsb_analysis/charts/djt_dashboard.png)
 <!-- AUTO_TOP10_END -->
