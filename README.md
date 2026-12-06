@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-05T03:40:55.347592+00:00`
+- Generated at (UTC): `2026-12-06T03:17:00.512994+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | BTC | 18 | 3 | 0.064 | 21.54 | -39.14% | 0.752 |
+| 1 | BTC | 13 | 3 | 0.349 | 21.54 | -39.14% | 0.752 |
 | 2 | USAR | 18 | 1 | 0.748 | 7.51 | -8.41% | 1.386 |
-| 3 | NVDA | 6 | 4 | -0.324 | 138.81 | -30.64% | 15.927 |
+| 3 | MSTR | 5 | 4 | 0.235 | 64.40 | -54.82% | 5.184 |
 | 4 | QQQ | 10 | 2 | -0.896 | 654.41 | -5.43% | 10.983 |
-| 5 | MSTR | 4 | 3 | 0.313 | 64.40 | -54.82% | 5.184 |
+| 5 | NVDA | 5 | 3 | -0.262 | 138.81 | -30.64% | 15.927 |
 | 6 | HOOD | 4 | 2 | 0.388 | 69.06 | -20.99% | 1.274 |
 | 7 | VOO | 7 | 1 | -0.927 | 669.37 | -5.02% | 5.780 |
-| 8 | SPY | 6 | 1 | -0.854 | 728.08 | -5.05% | 6.535 |
-| 9 | GME | 6 | 1 | 0.748 | 25.20 | 0.24% | 0.307 |
-| 10 | DJT | 5 | 1 | 0.728 | 3.94 | -12.25% | 0.356 |
+| 8 | GME | 6 | 1 | 0.748 | 25.20 | 0.24% | 0.307 |
+| 9 | DJT | 5 | 1 | 0.728 | 3.94 | -12.25% | 0.356 |
+| 10 | GLD | 4 | 1 | -0.962 | 346.91 | -6.87% | 5.937 |
 
 ### Aggregate Charts
 
@@ -190,17 +190,17 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![USAR Dashboard](outputs/latest_wsb_analysis/charts/usar_dashboard.png)
 
-#### NVDA
+#### MSTR
 
-![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
+![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
 #### QQQ
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
-#### MSTR
+#### NVDA
 
-![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
+![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
 #### HOOD
 
@@ -210,10 +210,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![VOO Dashboard](outputs/latest_wsb_analysis/charts/voo_dashboard.png)
 
-#### SPY
-
-![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
-
 #### GME
 
 ![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
@@ -221,4 +217,8 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### DJT
 
 ![DJT Dashboard](outputs/latest_wsb_analysis/charts/djt_dashboard.png)
+
+#### GLD
+
+![GLD Dashboard](outputs/latest_wsb_analysis/charts/gld_dashboard.png)
 <!-- AUTO_TOP10_END -->
