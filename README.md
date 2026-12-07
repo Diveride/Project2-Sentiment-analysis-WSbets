@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-06T03:17:00.512994+00:00`
+- Generated at (UTC): `2026-12-07T03:32:10.927351+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | BTC | 13 | 3 | 0.349 | 21.54 | -39.14% | 0.752 |
-| 2 | USAR | 18 | 1 | 0.748 | 7.51 | -8.41% | 1.386 |
-| 3 | MSTR | 5 | 4 | 0.235 | 64.40 | -54.82% | 5.184 |
-| 4 | QQQ | 10 | 2 | -0.896 | 654.41 | -5.43% | 10.983 |
-| 5 | NVDA | 5 | 3 | -0.262 | 138.81 | -30.64% | 15.927 |
-| 6 | HOOD | 4 | 2 | 0.388 | 69.06 | -20.99% | 1.274 |
-| 7 | VOO | 7 | 1 | -0.927 | 669.37 | -5.02% | 5.780 |
-| 8 | GME | 6 | 1 | 0.748 | 25.20 | 0.24% | 0.307 |
-| 9 | DJT | 5 | 1 | 0.728 | 3.94 | -12.25% | 0.356 |
-| 10 | GLD | 4 | 1 | -0.962 | 346.91 | -6.87% | 5.937 |
+| 1 | USAR | 18 | 1 | 0.748 | 7.51 | -8.41% | 1.386 |
+| 2 | MSTR | 5 | 4 | 0.235 | 64.40 | -54.82% | 5.184 |
+| 3 | HOOD | 4 | 2 | 0.388 | 69.06 | -20.99% | 1.274 |
+| 4 | NVDA | 3 | 2 | 0.070 | 138.81 | -30.64% | 15.927 |
+| 5 | GME | 6 | 1 | 0.748 | 25.20 | 0.24% | 0.307 |
+| 6 | BTC | 2 | 2 | 0.159 | 21.54 | -39.14% | 0.752 |
+| 7 | GLD | 4 | 1 | -0.962 | 346.91 | -6.87% | 5.937 |
+| 8 | BWEN | 2 | 1 | 0.141 | 2.34 | -21.74% | 0.109 |
+| 9 | NKTR | 2 | 1 | 0.141 | 32.67 | -15.10% | 2.525 |
+| 10 | SMRT | 2 | 1 | 0.141 | 1.76 | 8.64% | 0.025 |
 
 ### Aggregate Charts
 
@@ -182,10 +182,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ### Per-Ticker Dashboards
 
-#### BTC
-
-![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
-
 #### USAR
 
 ![USAR Dashboard](outputs/latest_wsb_analysis/charts/usar_dashboard.png)
@@ -194,31 +190,35 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
-#### QQQ
+#### HOOD
 
-![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+![HOOD Dashboard](outputs/latest_wsb_analysis/charts/hood_dashboard.png)
 
 #### NVDA
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### HOOD
-
-![HOOD Dashboard](outputs/latest_wsb_analysis/charts/hood_dashboard.png)
-
-#### VOO
-
-![VOO Dashboard](outputs/latest_wsb_analysis/charts/voo_dashboard.png)
-
 #### GME
 
 ![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
 
-#### DJT
+#### BTC
 
-![DJT Dashboard](outputs/latest_wsb_analysis/charts/djt_dashboard.png)
+![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
 
 #### GLD
 
 ![GLD Dashboard](outputs/latest_wsb_analysis/charts/gld_dashboard.png)
+
+#### BWEN
+
+![BWEN Dashboard](outputs/latest_wsb_analysis/charts/bwen_dashboard.png)
+
+#### NKTR
+
+![NKTR Dashboard](outputs/latest_wsb_analysis/charts/nktr_dashboard.png)
+
+#### SMRT
+
+![SMRT Dashboard](outputs/latest_wsb_analysis/charts/smrt_dashboard.png)
 <!-- AUTO_TOP10_END -->
