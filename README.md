@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-08T07:45:51.616304+00:00`
+- Generated at (UTC): `2026-12-09T06:47:22.055794+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | MSTR | 6 | 5 | 0.247 | 65.07 | -49.68% | 5.357 |
-| 2 | USAR | 18 | 1 | 0.748 | 6.70 | -9.70% | 1.360 |
-| 3 | ANT | 6 | 1 | 0.359 | 115.68 | n/a | n/a |
-| 4 | GME | 6 | 1 | 0.748 | 25.70 | 6.33% | 0.286 |
-| 5 | BTC | 2 | 2 | 0.159 | 21.06 | -37.38% | 0.753 |
-| 6 | NVDA | 2 | 2 | -0.449 | 130.87 | -27.94% | 12.572 |
-| 7 | GLD | 4 | 1 | -0.962 | 346.38 | -7.75% | 5.458 |
-| 8 | SATA | 3 | 1 | -0.718 | 73.14 | -23.76% | 1.137 |
-| 9 | SPY | 2 | 1 | -0.829 | 721.14 | -1.62% | 7.149 |
-| 10 | EOD | 2 | 1 | -0.440 | 5.88 | -2.81% | 0.043 |
+| 1 | NVDA | 6 | 5 | 0.259 | 129.86 | -30.42% | 12.220 |
+| 2 | MSTR | 6 | 5 | 0.247 | 64.40 | -50.05% | 6.290 |
+| 3 | ANT | 6 | 1 | 0.359 | 116.80 | n/a | n/a |
+| 4 | BTC | 2 | 2 | 0.159 | 20.98 | -37.37% | 0.650 |
+| 5 | TSLA | 2 | 2 | 0.494 | 364.70 | 1.81% | 5.024 |
+| 6 | QQQ | 2 | 2 | 0.061 | 649.73 | -0.97% | 12.939 |
+| 7 | AMZN | 2 | 2 | 0.123 | 259.43 | 0.05% | 2.376 |
+| 8 | NBIS | 2 | 2 | 0.905 | 92.54 | -28.54% | 8.569 |
+| 9 | GLD | 4 | 1 | -0.962 | 344.61 | -7.49% | 5.295 |
+| 10 | SATA | 3 | 1 | -0.718 | 71.42 | -26.02% | 1.239 |
 
 ### Aggregate Charts
 
@@ -182,29 +182,37 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ### Per-Ticker Dashboards
 
+#### NVDA
+
+![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
+
 #### MSTR
 
 ![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
-
-#### USAR
-
-![USAR Dashboard](outputs/latest_wsb_analysis/charts/usar_dashboard.png)
 
 #### ANT
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
-#### GME
-
-![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
-
 #### BTC
 
 ![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
 
-#### NVDA
+#### TSLA
 
-![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
+![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
+
+#### QQQ
+
+![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+
+#### AMZN
+
+![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
+
+#### NBIS
+
+![NBIS Dashboard](outputs/latest_wsb_analysis/charts/nbis_dashboard.png)
 
 #### GLD
 
@@ -213,12 +221,4 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### SATA
 
 ![SATA Dashboard](outputs/latest_wsb_analysis/charts/sata_dashboard.png)
-
-#### SPY
-
-![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
-
-#### EOD
-
-![EOD Dashboard](outputs/latest_wsb_analysis/charts/eod_dashboard.png)
 <!-- AUTO_TOP10_END -->

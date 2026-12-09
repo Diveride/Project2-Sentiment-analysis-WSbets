@@ -3,22 +3,22 @@
 - Data source: `reddit_authenticated_api`
 - Subreddit: `wallstreetbets`
 - Price lookback: `1y`
-- Generated at (UTC): `2026-12-08T07:45:51.618338+00:00`
+- Generated at (UTC): `2026-12-09T06:47:22.057946+00:00`
 
 ## Top tickers
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment |
 | --- | --- | ---: | ---: | ---: |
-| 1 | MSTR | 6 | 5 | 0.247 |
-| 2 | USAR | 18 | 1 | 0.748 |
+| 1 | NVDA | 6 | 5 | 0.259 |
+| 2 | MSTR | 6 | 5 | 0.247 |
 | 3 | ANT | 6 | 1 | 0.359 |
-| 4 | GME | 6 | 1 | 0.748 |
-| 5 | BTC | 2 | 2 | 0.159 |
-| 6 | NVDA | 2 | 2 | -0.449 |
-| 7 | GLD | 4 | 1 | -0.962 |
-| 8 | SATA | 3 | 1 | -0.718 |
-| 9 | SPY | 2 | 1 | -0.829 |
-| 10 | EOD | 2 | 1 | -0.440 |
+| 4 | BTC | 2 | 2 | 0.159 |
+| 5 | TSLA | 2 | 2 | 0.494 |
+| 6 | QQQ | 2 | 2 | 0.061 |
+| 7 | AMZN | 2 | 2 | 0.123 |
+| 8 | NBIS | 2 | 2 | 0.905 |
+| 9 | GLD | 4 | 1 | -0.962 |
+| 10 | SATA | 3 | 1 | -0.718 |
 
 ## Reddit fetch diagnostics
 
@@ -36,13 +36,13 @@
 
 ## Market snapshot
 
-- **MSTR**: close `65.07`, 1M return `-49.68%` if available, RSI `25.71` and regression RMSE `5.357`
-- **USAR**: close `6.70`, 1M return `-9.70%` if available, RSI `39.04` and regression RMSE `1.360`
-- **ANT**: close `115.68`, 1M return `nan%` if available, RSI `32.29`
-- **GME**: close `25.70`, 1M return `6.33%` if available, RSI `50.30` and regression RMSE `0.286`
-- **BTC**: close `21.06`, 1M return `-37.38%` if available, RSI `18.92` and regression RMSE `0.753`
-- **NVDA**: close `130.87`, 1M return `-27.94%` if available, RSI `31.81` and regression RMSE `12.572`
-- **GLD**: close `346.38`, 1M return `-7.75%` if available, RSI `48.22` and regression RMSE `5.458`
-- **SATA**: close `73.14`, 1M return `-23.76%` if available, RSI `19.95` and regression RMSE `1.137`
-- **SPY**: close `721.14`, 1M return `-1.62%` if available, RSI `41.96` and regression RMSE `7.149`
-- **EOD**: close `5.88`, 1M return `-2.81%` if available, RSI `41.03` and regression RMSE `0.043`
+- **NVDA**: close `129.86`, 1M return `-30.42%` if available, RSI `31.47` and regression RMSE `12.220`
+- **MSTR**: close `64.40`, 1M return `-50.05%` if available, RSI `25.45` and regression RMSE `6.290`
+- **ANT**: close `116.80`, 1M return `nan%` if available, RSI `33.08`
+- **BTC**: close `20.98`, 1M return `-37.37%` if available, RSI `18.79` and regression RMSE `0.650`
+- **TSLA**: close `364.70`, 1M return `1.81%` if available, RSI `42.19` and regression RMSE `5.024`
+- **QQQ**: close `649.73`, 1M return `-0.97%` if available, RSI `44.47` and regression RMSE `12.939`
+- **AMZN**: close `259.43`, 1M return `0.05%` if available, RSI `51.79` and regression RMSE `2.376`
+- **NBIS**: close `92.54`, 1M return `-28.54%` if available, RSI `39.42` and regression RMSE `8.569`
+- **GLD**: close `344.61`, 1M return `-7.49%` if available, RSI `46.95` and regression RMSE `5.295`
+- **SATA**: close `71.42`, 1M return `-26.02%` if available, RSI `18.80` and regression RMSE `1.239`
