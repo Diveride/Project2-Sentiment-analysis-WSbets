@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-09T06:47:22.055794+00:00`
+- Generated at (UTC): `2026-12-10T10:25:59.744995+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 6 | 5 | 0.259 | 129.86 | -30.42% | 12.220 |
-| 2 | MSTR | 6 | 5 | 0.247 | 64.40 | -50.05% | 6.290 |
-| 3 | ANT | 6 | 1 | 0.359 | 116.80 | n/a | n/a |
-| 4 | BTC | 2 | 2 | 0.159 | 20.98 | -37.37% | 0.650 |
-| 5 | TSLA | 2 | 2 | 0.494 | 364.70 | 1.81% | 5.024 |
-| 6 | QQQ | 2 | 2 | 0.061 | 649.73 | -0.97% | 12.939 |
-| 7 | AMZN | 2 | 2 | 0.123 | 259.43 | 0.05% | 2.376 |
-| 8 | NBIS | 2 | 2 | 0.905 | 92.54 | -28.54% | 8.569 |
-| 9 | GLD | 4 | 1 | -0.962 | 344.61 | -7.49% | 5.295 |
-| 10 | SATA | 3 | 1 | -0.718 | 71.42 | -26.02% | 1.239 |
+| 1 | NVDA | 10 | 9 | -0.021 | 132.82 | -25.66% | 10.584 |
+| 2 | MSTR | 6 | 5 | 0.247 | 70.10 | -44.18% | 6.181 |
+| 3 | QQQ | 4 | 3 | -0.170 | 653.69 | -3.78% | 11.028 |
+| 4 | ANT | 6 | 1 | 0.359 | 118.47 | n/a | n/a |
+| 5 | BTC | 2 | 2 | 0.159 | 22.17 | -32.92% | 0.659 |
+| 6 | TSLA | 2 | 2 | 0.494 | 349.02 | -7.68% | 6.343 |
+| 7 | AMZN | 2 | 2 | 0.123 | 257.55 | -3.51% | 2.615 |
+| 8 | NBIS | 2 | 2 | 0.905 | 100.11 | -29.23% | 7.869 |
+| 9 | GLD | 4 | 1 | -0.962 | 352.71 | -7.07% | 4.976 |
+| 10 | SATA | 3 | 1 | -0.718 | 73.73 | -24.59% | 1.064 |
 
 ### Aggregate Charts
 
@@ -190,6 +190,10 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
+#### QQQ
+
+![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+
 #### ANT
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
@@ -201,10 +205,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### TSLA
 
 ![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
-
-#### QQQ
-
-![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
 #### AMZN
 
