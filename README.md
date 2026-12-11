@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-10T10:25:59.744995+00:00`
+- Generated at (UTC): `2026-12-11T11:36:02.603821+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 10 | 9 | -0.021 | 132.82 | -25.66% | 10.584 |
-| 2 | MSTR | 6 | 5 | 0.247 | 70.10 | -44.18% | 6.181 |
-| 3 | QQQ | 4 | 3 | -0.170 | 653.69 | -3.78% | 11.028 |
-| 4 | ANT | 6 | 1 | 0.359 | 118.47 | n/a | n/a |
-| 5 | BTC | 2 | 2 | 0.159 | 22.17 | -32.92% | 0.659 |
-| 6 | TSLA | 2 | 2 | 0.494 | 349.02 | -7.68% | 6.343 |
-| 7 | AMZN | 2 | 2 | 0.123 | 257.55 | -3.51% | 2.615 |
-| 8 | NBIS | 2 | 2 | 0.905 | 100.11 | -29.23% | 7.869 |
-| 9 | GLD | 4 | 1 | -0.962 | 352.71 | -7.07% | 4.976 |
-| 10 | SATA | 3 | 1 | -0.718 | 73.73 | -24.59% | 1.064 |
+| 1 | NVDA | 12 | 9 | -0.018 | 125.57 | -25.65% | 8.332 |
+| 2 | MSTR | 3 | 3 | 0.158 | 64.33 | -46.87% | 6.406 |
+| 3 | GME | 5 | 2 | -0.340 | 25.23 | -0.79% | 0.292 |
+| 4 | ANT | 6 | 1 | 0.359 | 116.20 | n/a | n/a |
+| 5 | BTC | 2 | 2 | 0.159 | 20.91 | -35.82% | 0.651 |
+| 6 | TSLA | 2 | 2 | 0.494 | 347.87 | -8.40% | 4.864 |
+| 7 | QQQ | 2 | 2 | 0.061 | 632.60 | -6.25% | 8.261 |
+| 8 | AMZN | 2 | 2 | 0.123 | 249.89 | -7.75% | 2.683 |
+| 9 | NBIS | 2 | 2 | 0.905 | 90.23 | -32.66% | 8.979 |
+| 10 | CMG | 5 | 1 | 0.993 | 39.40 | 9.69% | 0.325 |
 
 ### Aggregate Charts
 
@@ -190,9 +190,9 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
-#### QQQ
+#### GME
 
-![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
 
 #### ANT
 
@@ -206,6 +206,10 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 
+#### QQQ
+
+![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+
 #### AMZN
 
 ![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
@@ -214,11 +218,7 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NBIS Dashboard](outputs/latest_wsb_analysis/charts/nbis_dashboard.png)
 
-#### GLD
+#### CMG
 
-![GLD Dashboard](outputs/latest_wsb_analysis/charts/gld_dashboard.png)
-
-#### SATA
-
-![SATA Dashboard](outputs/latest_wsb_analysis/charts/sata_dashboard.png)
+![CMG Dashboard](outputs/latest_wsb_analysis/charts/cmg_dashboard.png)
 <!-- AUTO_TOP10_END -->
