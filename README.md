@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-11T11:36:02.603821+00:00`
+- Generated at (UTC): `2026-12-12T11:53:26.325997+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 12 | 9 | -0.018 | 125.57 | -25.65% | 8.332 |
-| 2 | MSTR | 3 | 3 | 0.158 | 64.33 | -46.87% | 6.406 |
-| 3 | GME | 5 | 2 | -0.340 | 25.23 | -0.79% | 0.292 |
-| 4 | ANT | 6 | 1 | 0.359 | 116.20 | n/a | n/a |
-| 5 | BTC | 2 | 2 | 0.159 | 20.91 | -35.82% | 0.651 |
-| 6 | TSLA | 2 | 2 | 0.494 | 347.87 | -8.40% | 4.864 |
-| 7 | QQQ | 2 | 2 | 0.061 | 632.60 | -6.25% | 8.261 |
-| 8 | AMZN | 2 | 2 | 0.123 | 249.89 | -7.75% | 2.683 |
-| 9 | NBIS | 2 | 2 | 0.905 | 90.23 | -32.66% | 8.979 |
-| 10 | CMG | 5 | 1 | 0.993 | 39.40 | 9.69% | 0.325 |
+| 1 | NVDA | 15 | 11 | -0.174 | 127.53 | -26.59% | 17.826 |
+| 2 | TSLA | 6 | 3 | 0.658 | 349.17 | -10.66% | 5.046 |
+| 3 | IQMX | 11 | 1 | 0.993 | 9.36 | 24.97% | 0.309 |
+| 4 | ANT | 7 | 2 | 0.588 | 121.64 | n/a | n/a |
+| 5 | GME | 5 | 2 | -0.340 | 20.80 | -18.59% | 0.514 |
+| 6 | CRWV | 5 | 2 | 0.895 | 40.75 | -32.94% | 2.317 |
+| 7 | RKLB | 4 | 2 | 0.025 | 55.84 | -15.59% | 3.956 |
+| 8 | AMD | 3 | 2 | 0.012 | 420.28 | -23.99% | 27.673 |
+| 9 | PSQL | 6 | 1 | 0.993 | 4.81 | 6.42% | 0.501 |
+| 10 | MSTR | 2 | 2 | 0.148 | 60.16 | -50.83% | 6.393 |
 
 ### Aggregate Charts
 
@@ -186,39 +186,39 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### MSTR
+#### TSLA
 
-![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
+![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 
-#### GME
+#### IQMX
 
-![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
+![IQMX Dashboard](outputs/latest_wsb_analysis/charts/iqmx_dashboard.png)
 
 #### ANT
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
-#### BTC
+#### GME
 
-![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
+![GME Dashboard](outputs/latest_wsb_analysis/charts/gme_dashboard.png)
 
-#### TSLA
+#### CRWV
 
-![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
+![CRWV Dashboard](outputs/latest_wsb_analysis/charts/crwv_dashboard.png)
 
-#### QQQ
+#### RKLB
 
-![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+![RKLB Dashboard](outputs/latest_wsb_analysis/charts/rklb_dashboard.png)
 
-#### AMZN
+#### AMD
 
-![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
+![AMD Dashboard](outputs/latest_wsb_analysis/charts/amd_dashboard.png)
 
-#### NBIS
+#### PSQL
 
-![NBIS Dashboard](outputs/latest_wsb_analysis/charts/nbis_dashboard.png)
+![PSQL Dashboard](outputs/latest_wsb_analysis/charts/psql_dashboard.png)
 
-#### CMG
+#### MSTR
 
-![CMG Dashboard](outputs/latest_wsb_analysis/charts/cmg_dashboard.png)
+![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 <!-- AUTO_TOP10_END -->
