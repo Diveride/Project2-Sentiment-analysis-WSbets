@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-13T09:42:29.863855+00:00`
+- Generated at (UTC): `2026-12-14T10:01:33.072103+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 16 | 11 | -0.262 | 127.53 | -26.59% | 17.826 |
-| 2 | TSLA | 7 | 3 | 0.659 | 349.17 | -10.66% | 5.046 |
-| 3 | RKLB | 6 | 3 | -0.304 | 55.84 | -15.59% | 3.956 |
+| 1 | NVDA | 23 | 13 | -0.138 | 127.53 | -26.59% | 17.826 |
+| 2 | RKLB | 7 | 4 | -0.371 | 55.84 | -15.59% | 3.956 |
+| 3 | TSLA | 7 | 3 | 0.659 | 349.17 | -10.66% | 5.046 |
 | 4 | IQMX | 11 | 1 | 0.993 | 9.36 | 24.97% | 0.309 |
 | 5 | ANT | 7 | 2 | 0.588 | 121.64 | n/a | n/a |
 | 6 | GME | 5 | 2 | -0.340 | 20.80 | -18.59% | 0.514 |
 | 7 | CRWV | 5 | 2 | 0.895 | 40.75 | -32.94% | 2.317 |
-| 8 | AMD | 3 | 2 | 0.012 | 420.28 | -23.99% | 27.673 |
-| 9 | ORCL | 3 | 2 | 0.842 | 97.18 | -24.30% | 4.564 |
-| 10 | PSQL | 6 | 1 | 0.993 | 4.81 | 6.42% | 0.501 |
+| 8 | ORCL | 3 | 2 | 0.842 | 97.18 | -24.30% | 4.564 |
+| 9 | PSQL | 6 | 1 | 0.993 | 4.81 | 6.42% | 0.501 |
+| 10 | QQQ | 2 | 2 | 0.849 | 640.57 | -7.21% | 11.565 |
 
 ### Aggregate Charts
 
@@ -186,13 +186,13 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### TSLA
-
-![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
-
 #### RKLB
 
 ![RKLB Dashboard](outputs/latest_wsb_analysis/charts/rklb_dashboard.png)
+
+#### TSLA
+
+![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 
 #### IQMX
 
@@ -210,10 +210,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![CRWV Dashboard](outputs/latest_wsb_analysis/charts/crwv_dashboard.png)
 
-#### AMD
-
-![AMD Dashboard](outputs/latest_wsb_analysis/charts/amd_dashboard.png)
-
 #### ORCL
 
 ![ORCL Dashboard](outputs/latest_wsb_analysis/charts/orcl_dashboard.png)
@@ -221,4 +217,8 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### PSQL
 
 ![PSQL Dashboard](outputs/latest_wsb_analysis/charts/psql_dashboard.png)
+
+#### QQQ
+
+![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 <!-- AUTO_TOP10_END -->

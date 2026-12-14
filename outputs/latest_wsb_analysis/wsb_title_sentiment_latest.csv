@@ -1,4 +1,18 @@
 created_utc,title,clean_title,title_sentiment,title_label
+2026-12-14 08:26:20+00:00,Bought in Oct. 8th. Its been an interesting 3 months.,bought in oct th its been an interesting months,0.4019,positive
+2026-12-14 04:52:09+00:00,Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal.,baker hughes agrees to sell subsea unit to expro in billion deal,0.2023,positive
+2026-12-14 03:24:47+00:00,Cracker Barrel (CBRL) stock YTD,cracker barrel cbrl stock ytd,0.0,neutral
+2026-12-14 02:55:55+00:00,OpenAI has bad revenue on 12/11,openai has bad revenue on,-0.5423,negative
+2026-12-14 02:55:02+00:00,My Grindr ($GRND) price target remains $69/ share (You can get Grindr Premium for free through insurance),my grindr grnd price target remains share you can get grindr premium for free through insurance,0.6705,positive
+2026-12-14 01:19:17+00:00,"Who are the dark horse AI winners nobody's talking about? (No, not NVDA. Your granny already owns NVDA.)",who are the dark horse ai winners nobody s talking about no not nvda your granny already owns nvda,0.2263,positive
+2026-12-14 00:34:23+00:00,Inverse 100x speedrun,inverse x speedrun,0.0,neutral
+2026-12-13 23:09:34+00:00,"Zitron, Doctorow and the other AI skeptics",zitron doctorow and the other ai skeptics,-0.1027,negative
+2026-12-13 21:18:45+00:00,Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode,chewy wants to build a billion pet health business as google searches for pet insurance explode,0.0,neutral
+2026-12-13 21:00:37+00:00,"What Are Your Moves Tomorrow, December 14, 2026",what are your moves tomorrow december,0.0,neutral
+2026-12-13 18:15:07+00:00,AI Needs More Money Than Ever… So Why Are We Bullish Monday?,ai needs more money than ever so why are we bullish monday,0.0,neutral
+2026-12-13 16:48:49+00:00,"Hair Dryers, Fake Server Rooms and a $2.5 Billion Nvidia Smuggling Scheme With Ties to China’s Military",hair dryers fake server rooms and a billion nvidia smuggling scheme with ties to china s military,-0.7351,negative
+2026-12-13 14:17:32+00:00,$NVDA 136.5K Yolo Expiring Tomorrow,nvda k yolo expiring tomorrow,0.2732,positive
+2026-12-13 13:41:39+00:00,Potential AI Cyberattack - Distribute Investments Over Multiple Platforms?,potential ai cyberattack distribute investments over multiple platforms,0.0,neutral
 2026-12-13 08:47:00+00:00,Are you brave enough to buy Costco LEAPs?,are you brave enough to buy costco leaps,0.5267,positive
 2026-12-13 00:13:59+00:00,"It’s fine, everything is fine",it s fine everything is fine,0.3818,positive
 2026-12-12 23:27:42+00:00,$RKLB 100K 0DTE Follow Up Mom,rklb k dte follow up mom,0.0,neutral
@@ -9,7 +23,6 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-12 13:14:44+00:00,"Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",nissan to invest billion in u s plants for new hybrid suvs trucks,0.0,neutral
 2026-12-12 08:07:14+00:00,New Strategy: Shorting every company with a Rotating Auditor,new strategy shorting every company with a rotating auditor,0.0,neutral
 2026-12-12 05:36:35+00:00,CoreWeave $CRWV to be kicked out of Nasdaq 100 effective December 21,coreweave crwv to be kicked out of nasdaq effective december,0.4767,positive
-2026-12-12 04:52:18+00:00,The Bottom is In. Rainbow and Butterflies Ahead 🌈🦋,the bottom is in rainbow and butterflies ahead,0.0,neutral
 2026-12-12 04:07:27+00:00,Do we still do Gain Porn here?,do we still do gain porn here,0.5267,positive
 2026-12-12 04:04:43+00:00,Trading after 9pm Eastern on a Friday night?,trading after pm eastern on a friday night,0.0,neutral
 2026-12-12 02:48:58+00:00,OpenAI misses product revenue goals by 42%,openai misses product revenue goals by,-0.2263,negative
@@ -40,7 +53,6 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-10 21:00:37+00:00,"What Are Your Moves Tomorrow, December 11, 2026",what are your moves tomorrow december,0.0,neutral
 2026-12-10 20:31:29+00:00,Wake me up at SPX 6000,wake me up at spx,0.0,neutral
 2026-12-10 19:35:35+00:00,A company like Whirlpool (WHR) trading at 2009 levels means what exactly?,a company like whirlpool whr trading at levels means what exactly,0.3612,positive
-2026-12-10 19:09:45+00:00,"Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",jensen huang apologizes to congress for affair says nvidia will overhaul chip sales,0.3612,positive
 2026-12-10 18:35:30+00:00,"ITS BEAR SEASON, WE AINT HIBERNATING 2k->70k",its bear season we aint hibernating k k,0.0,neutral
 2026-12-10 17:06:14+00:00,Black Friday (Nvidia),black friday nvidia,0.0,neutral
 2026-12-10 16:23:24+00:00,"Fed hikes, CPI stuck at 3.7%, and an AI data center just ran out of money. All in 24 hours",fed hikes cpi stuck at and an ai data center just ran out of money all in hours,-0.25,negative
@@ -82,7 +94,6 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-08 21:00:38+00:00,"What Are Your Moves Tomorrow, December 9, 2026",what are your moves tomorrow december,0.0,neutral
 2026-12-08 20:59:54+00:00,"Finally not an option play, see yall in the summer",finally not an option play see yall in the summer,-0.2584,negative
 2026-12-08 20:50:48+00:00,NVDA at $130 makes no fundamental sense. The market is overreacting.,nvda at makes no fundamental sense the market is overreacting,-0.296,negative
-2026-12-08 20:30:39+00:00,DOJ charges three tech executives in Nvidia chip smuggling scheme involving Megaspeed,doj charges three tech executives in nvidia chip smuggling scheme involving megaspeed,-0.6369,negative
 2026-12-08 19:43:03+00:00,NBIS call yolo,nbis call yolo,0.2732,positive
 2026-12-08 19:33:33+00:00,"Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor.",nvidia s auditor of years pricewaterhousecoopers is reportedly considering resigning as nvda s auditor,-0.2263,negative
 2026-12-08 19:30:22+00:00,48 months of AI gains vs 48 months of the dotcom bubble,months of ai gains vs months of the dotcom bubble,0.34,positive
@@ -90,7 +101,6 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-08 16:37:20+00:00,Chinese CEO charged in conspiracy to divert Nvidia tech to China,chinese ceo charged in conspiracy to divert nvidia tech to china,-0.6369,negative
 2026-12-08 13:38:06+00:00,Reddit's 2026 Recommendations are Real Bad,reddit s recommendations are real bad,-0.5423,negative
 2026-12-08 11:42:55+00:00,Japan’s biggest IPO of year shelved because of data leak,japan s biggest ipo of year shelved because of data leak,-0.34,negative
-2026-12-08 11:22:07+00:00,Huang on - don’t let amodei win…,huang on don t let amodei win,0.5859,positive
 2026-12-08 11:00:48+00:00,"Daily Discussion Thread for December 8, 2026",daily discussion thread for december,0.0,neutral
 2026-12-08 02:03:36+00:00,I think the problem with technical analysis is that nobody is accounting for the birth charts of the CEOs,i think the problem with technical analysis is that nobody is accounting for the birth charts of the ceos,-0.4019,negative
 2026-12-08 01:57:03+00:00,23 hour trading is going to create a serious staffing issue at Wendy’s,hour trading is going to create a serious staffing issue at wendy s,0.2023,positive
@@ -108,14 +118,3 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-07 13:09:57+00:00,New York Times Co. to Buy Letterboxd for $330 Million,new york times co to buy letterboxd for million,0.0,neutral
 2026-12-07 11:49:55+00:00,Tesla (TSLA) and SpaceX (SPCX) terminate business combination talks,tesla tsla and spacex spcx terminate business combination talks,0.0,neutral
 2026-12-07 11:00:38+00:00,"Daily Discussion Thread for December 7, 2026",daily discussion thread for december,0.0,neutral
-2026-12-07 00:54:01+00:00,How does it make sense that these 4 companies are valued about the same? A range of 75B net income for Meta vs 120B net loss for Anthropic!,how does it make sense that these companies are valued about the same a range of b net income for meta vs b net loss for anthropic,0.1531,positive
-2026-12-06 21:00:38+00:00,"What Are Your Moves Tomorrow, December 7, 2026",what are your moves tomorrow december,0.0,neutral
-2026-12-06 20:47:17+00:00,Potential Yen carry trade unwind,potential yen carry trade unwind,0.0,neutral
-2026-12-06 18:24:56+00:00,Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here’s What That Means for Alphabet,waymo shareholders may get to sell at a billion valuation here s what that means for alphabet,0.0,neutral
-2026-12-06 17:23:12+00:00,"U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",u s stock exchanges begin trading moving ever closer to continuous equity market,0.0,neutral
-2026-12-06 17:10:41+00:00,Eli Lilly’s new weight loss drug.,eli lilly s new weight loss drug,-0.3182,negative
-2026-12-06 16:31:32+00:00,A breakdown in the Uncrustable supply chain could cause catastrophic downstream effects in the Pentagon,a breakdown in the uncrustable supply chain could cause catastrophic downstream effects in the pentagon,-0.4939,negative
-2026-12-06 16:12:35+00:00,LOL! I love what GPU-powered AI can do about GPU-Powered AI!,lol i love what gpu powered ai can do about gpu powered ai,0.7906,positive
-2026-12-06 14:35:30+00:00,A US government stake in Nvidia would cost more than $300 billion,a us government stake in nvidia would cost more than billion,0.0,neutral
-2026-12-06 14:20:45+00:00,"Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime",blanche justice department has absolutely no evidence huang nvidia committed crime,-0.1263,negative
-2026-12-06 13:13:40+00:00,Perma Casino,perma casino,0.0,neutral
