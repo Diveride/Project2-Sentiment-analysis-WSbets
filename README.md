@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-14T10:01:33.072103+00:00`
+- Generated at (UTC): `2026-12-15T16:03:36.686389+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 23 | 13 | -0.138 | 127.53 | -26.59% | 17.826 |
-| 2 | RKLB | 7 | 4 | -0.371 | 55.84 | -15.59% | 3.956 |
-| 3 | TSLA | 7 | 3 | 0.659 | 349.17 | -10.66% | 5.046 |
-| 4 | IQMX | 11 | 1 | 0.993 | 9.36 | 24.97% | 0.309 |
-| 5 | ANT | 7 | 2 | 0.588 | 121.64 | n/a | n/a |
-| 6 | GME | 5 | 2 | -0.340 | 20.80 | -18.59% | 0.514 |
-| 7 | CRWV | 5 | 2 | 0.895 | 40.75 | -32.94% | 2.317 |
-| 8 | ORCL | 3 | 2 | 0.842 | 97.18 | -24.30% | 4.564 |
-| 9 | PSQL | 6 | 1 | 0.993 | 4.81 | 6.42% | 0.501 |
-| 10 | QQQ | 2 | 2 | 0.849 | 640.57 | -7.21% | 11.565 |
+| 1 | NVDA | 24 | 13 | -0.190 | 121.23 | -25.56% | 18.322 |
+| 2 | IQMX | 17 | 2 | 0.927 | 11.98 | 77.82% | 0.367 |
+| 3 | PSQL | 10 | 2 | 0.927 | 6.45 | 72.59% | 0.677 |
+| 4 | RKLB | 6 | 3 | -0.824 | 59.80 | -2.81% | 3.621 |
+| 5 | ORCL | 4 | 3 | 0.620 | 107.32 | -14.39% | 2.390 |
+| 6 | QTUM | 7 | 2 | 0.927 | 122.21 | -6.06% | 2.694 |
+| 7 | TSLA | 6 | 2 | 0.495 | 368.05 | -5.68% | 5.602 |
+| 8 | GME | 5 | 2 | -0.340 | 20.84 | -19.36% | 0.379 |
+| 9 | CRWV | 5 | 2 | 0.895 | 41.42 | -22.04% | 2.177 |
+| 10 | ANT | 2 | 2 | 0.853 | 128.41 | n/a | n/a |
 
 ### Aggregate Charts
 
@@ -186,21 +186,29 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### RKLB
-
-![RKLB Dashboard](outputs/latest_wsb_analysis/charts/rklb_dashboard.png)
-
-#### TSLA
-
-![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
-
 #### IQMX
 
 ![IQMX Dashboard](outputs/latest_wsb_analysis/charts/iqmx_dashboard.png)
 
-#### ANT
+#### PSQL
 
-![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
+![PSQL Dashboard](outputs/latest_wsb_analysis/charts/psql_dashboard.png)
+
+#### RKLB
+
+![RKLB Dashboard](outputs/latest_wsb_analysis/charts/rklb_dashboard.png)
+
+#### ORCL
+
+![ORCL Dashboard](outputs/latest_wsb_analysis/charts/orcl_dashboard.png)
+
+#### QTUM
+
+![QTUM Dashboard](outputs/latest_wsb_analysis/charts/qtum_dashboard.png)
+
+#### TSLA
+
+![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 
 #### GME
 
@@ -210,15 +218,7 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![CRWV Dashboard](outputs/latest_wsb_analysis/charts/crwv_dashboard.png)
 
-#### ORCL
+#### ANT
 
-![ORCL Dashboard](outputs/latest_wsb_analysis/charts/orcl_dashboard.png)
-
-#### PSQL
-
-![PSQL Dashboard](outputs/latest_wsb_analysis/charts/psql_dashboard.png)
-
-#### QQQ
-
-![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
+![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 <!-- AUTO_TOP10_END -->
