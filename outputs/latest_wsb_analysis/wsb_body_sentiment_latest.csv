@@ -1,4 +1,83 @@
 created_utc,body,clean_body,body_sentiment,body_label
+2026-12-16 09:27:03+00:00,,nan,0.0,neutral
+2026-12-16 06:44:37+00:00,,nan,0.0,neutral
+2026-12-16 05:57:00+00:00,,nan,0.0,neutral
+2026-12-16 05:21:44+00:00,,nan,0.0,neutral
+2026-12-16 04:24:37+00:00,,nan,0.0,neutral
+2026-12-16 03:42:08+00:00,,nan,0.0,neutral
+2026-12-16 02:30:39+00:00,"The Nvidia collapse has been a long time coming. Nvidia has held roughly 90% of the AI accelerator market since throughout the AI boom, and AI-specific spending has grown to about $900B in 2026. At that share, Nvidia can only grow if the entire market grows with it, which means spending has to rise by hundreds of billions of dollars.
+
+Finding that money is proving difficult. Hyperscalers are growing operating cash flow at only about 20% per year. The current buildout is more cash-funded than most people think, but the debt-funded portion is growing much faster than the cash-funded portion. That can't last for long.
+
+Meanwhile, Nvidia is facing meaningful competition for the first time since the boom started. Its 75% gross margins have drawn in AMD, Broadcom, MediaTek, and Marvell, all looking to undercut it and offer customers better value.
+
+But weakness at Nvidia does not mean weakness across AI or semiconductors. In many ways, it helps. Nvidia's near-monopoly gave it enormous pricing power: if demand dropped, it could hold prices steady because customers had no real alternative. Now they do. If demand falls, or customers decide prices are too high, prices can actually come down. Competition shifts pricing power from the producer to the buyer.
+
+So who benefits from Nvidia's downfall? Its suppliers and the end users of AI tools. At a 75% gross margin, only about $25 of every $100 spent on Nvidia hardware goes toward the cost of making it. If competition pushes that margin down to 60%, the share rises to $40. At constant unit costs, the same budget now buys 60% more hardware, and the companies supplying it collect 60% more revenue. Spending doesn't have to grow for suppliers to win. Margin just has to move from the chip designer to everyone else.
+
+TSMC is the best positioned. It manufactures for Nvidia and most of its challengers, so it wins no matter who takes share. Its near-monopoly on cutting-edge nodes means it can hold its own prices while its customers compete theirs away. And by my estimate, only about 8% of datacenter spending reaches TSMC, so it can raise prices without meaningfully changing what customers pay.
+
+ASML is another clear winner, with a monopoly on the EUV machines required to make those nodes. Although TSMC's lack of competition gives it less urgency to buy more of them in the near term. That is where Intel comes in. If its foundry business reaches full scale, Intel benefits directly, and ASML gains a second major customer racing for capacity.
+
+Memory should benefit too, and I think MU is a safer bet than people assume. But I prefer the foundry names. Memory already takes roughly 30% of datacenter capex, up from about 8% in 2023–24, and much of that increase came from higher prices. Its upside depends on how quickly competition forces accelerator prices down, and on memory prices holding up in the meantime.
+
+I believe we are heading toward fully commoditized AI processors. It won't happen instantly, but each step down in accelerator margins creates incremental demand for suppliers, even if total AI spending is flat. Spending could even decline modestly and suppliers could still grow.
+
+The worst-positioned names if funding slows are the chip designers: Nvidia, AMD, Broadcom, and their competitors. They are racing to commoditize their own product. AMD and Broadcom will likely grow significantly over the next two years, but ask how much of that is already priced in, and what happens when competition reaches their margins too. OEM server providers would also be one of the worst affected. 
+
+My call: TSMC, ASML, and eventually Intel outperform the broader market over the next five years.  
+However if datacenter spending does actually continue to increase incrementally, then we could see everyone win in the short term",the nvidia collapse has been a long time coming nvidia has held roughly of the ai accelerator market since throughout the ai boom and ai specific spending has grown to about b in at that share nvidia can only grow if the entire market grows with it which means spending has to rise by hundreds of billions of dollars finding that money is proving difficult hyperscalers are growing operating cash flow at only about per year the current buildout is more cash funded than most people think but the debt funded portion is growing much faster than the cash funded portion that can t last for long meanwhile nvidia is facing meaningful competition for the first time since the boom started its gross margins have drawn in amd broadcom mediatek and marvell all looking to undercut it and offer customers better value but weakness at nvidia does not mean weakness across ai or semiconductors in many ways it helps nvidia s near monopoly gave it enormous pricing power if demand dropped it could hold prices steady because customers had no real alternative now they do if demand falls or customers decide prices are too high prices can actually come down competition shifts pricing power from the producer to the buyer so who benefits from nvidia s downfall its suppliers and the end users of ai tools at a gross margin only about of every spent on nvidia hardware goes toward the cost of making it if competition pushes that margin down to the share rises to at constant unit costs the same budget now buys more hardware and the companies supplying it collect more revenue spending doesn t have to grow for suppliers to win margin just has to move from the chip designer to everyone else tsmc is the best positioned it manufactures for nvidia and most of its challengers so it wins no matter who takes share its near monopoly on cutting edge nodes means it can hold its own prices while its customers compete theirs away and by my estimate only about of datacenter spending reaches tsmc so it can raise prices without meaningfully changing what customers pay asml is another clear winner with a monopoly on the euv machines required to make those nodes although tsmc s lack of competition gives it less urgency to buy more of them in the near term that is where intel comes in if its foundry business reaches full scale intel benefits directly and asml gains a second major customer racing for capacity memory should benefit too and i think mu is a safer bet than people assume but i prefer the foundry names memory already takes roughly of datacenter capex up from about in and much of that increase came from higher prices its upside depends on how quickly competition forces accelerator prices down and on memory prices holding up in the meantime i believe we are heading toward fully commoditized ai processors it won t happen instantly but each step down in accelerator margins creates incremental demand for suppliers even if total ai spending is flat spending could even decline modestly and suppliers could still grow the worst positioned names if funding slows are the chip designers nvidia amd broadcom and their competitors they are racing to commoditize their own product amd and broadcom will likely grow significantly over the next two years but ask how much of that is already priced in and what happens when competition reaches their margins too oem server providers would also be one of the worst affected my call tsmc asml and eventually intel outperform the broader market over the next five years however if datacenter spending does actually continue to increase incrementally then we could see everyone win in the short term,0.9913,positive
+2026-12-16 00:23:07+00:00,,nan,0.0,neutral
+2026-12-15 22:29:53+00:00,"What are some of notable post-COVID crashed out IPOs? Did you know it was a blatant insider cashout when they did IPO? Name some other good examples!
+
+| Company | Decline |
+|:--|--:|
+| Beyond Meat | -99% |
+| Oatly | -98% |
+| Bumble | -92% |
+| Figma | -88% |
+| Newsmax | -85% |
+| Snapchat | -80% |
+| Peloton | -79% |
+| Fiverr | -77% |
+| StubHub | -75% |
+| Coinbase | -73% |
+| Warby Parker | -62% |",what are some of notable post covid crashed out ipos did you know it was a blatant insider cashout when they did ipo name some other good examples company decline beyond meat oatly bumble figma newsmax snapchat peloton fiverr stubhub coinbase warby parker,0.4404,positive
+2026-12-15 22:27:35+00:00,,nan,0.0,neutral
+2026-12-15 22:05:21+00:00,"[Image 1: Recent Relief and Reset Dips\/Pops in SPX](https://preview.redd.it/19x8mj9mos7i1.png?width=1685&format=png&auto=webp&s=0b082fad537fbb01eaae497bd64d94bec7c4a0b8)
+
+[Image 2: Market Rate of Growth trends](https://preview.redd.it/x8dl7usqos7i1.png?width=2765&format=png&auto=webp&s=ae779ff4e629438fdbfc0e0dbebfaa9edd167f8e)
+
+[Image 3: Current SPX levels and Support](https://preview.redd.it/sb8a36j6qs7i1.png?width=1413&format=png&auto=webp&s=62e26114e18ab49710ae963a58d80cc35575e941)
+
+Observing SPX's last 3 major dips \[Image 1\], the thing that worries me here is the double touch at the bottom were currently at today 12/15/2026. 
+
+Box 3- Jan through March '26 had no sequential attempts to crack the support, just a bounce and pop right back up.
+
+Box 2- Feb through April '25 had the same thing, a single touch at the bottom, then a minor attempt before going right back up. You could argue there was a small bounce and drop in the middle. 
+
+But..
+
+Box 1- Jan '21 through Oct '22 did. It cracked its support numerous times leading to a near 2 years of a bear market. It continued all the way until it got close to the '09 through '20 rate of growth \[Image 2\]. 
+
+I fear we're about to enter a new bear market. If we crack the supports at 6880 \[Image 3\], not even Santa can turn this sleigh of our account around. 
+
+Thoughts below, would love to be wrong.",image recent relief and reset dips pops in spx image market rate of growth trends image current spx levels and support observing spx s last major dips image the thing that worries me here is the double touch at the bottom were currently at today box jan through march had no sequential attempts to crack the support just a bounce and pop right back up box feb through april had the same thing a single touch at the bottom then a minor attempt before going right back up you could argue there was a small bounce and drop in the middle but box jan through oct did it cracked its support numerous times leading to a near years of a bear market it continued all the way until it got close to the through rate of growth image i fear we re about to enter a new bear market if we crack the supports at image not even santa can turn this sleigh of our account around thoughts below would love to be wrong,0.8537,positive
+2026-12-15 21:29:20+00:00,,nan,0.0,neutral
+2026-12-15 21:03:17+00:00,,nan,0.0,neutral
+2026-12-15 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ylr7vs),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-15 20:49:37+00:00,,nan,0.0,neutral
+2026-12-15 20:49:36+00:00,"Every time I think we've hit the bottom, the market finds a new basement. 
+
+My portfolio is officially a long-term hostage situation.
+
+See you at the next dip, regards. ",every time i think we ve hit the bottom the market finds a new basement my portfolio is officially a long term hostage situation see you at the next dip regards,0.0,neutral
+2026-12-15 20:11:24+00:00,,nan,0.0,neutral
+2026-12-15 19:35:20+00:00,So this is a followup to the last post. Many thought the liquidity was too low on Smith and Wesson to offload these. That wasn’t the case. I decided to offload some of my January 2027 calls. Easy money out!! Ill save 200 January 2027 contracts for now. ,so this is a followup to the last post many thought the liquidity was too low on smith and wesson to offload these that wasn t the case i decided to offload some of my january calls easy money out ill save january contracts for now,0.296,positive
+2026-12-15 19:14:28+00:00,,nan,0.0,neutral
+2026-12-15 19:07:26+00:00,,nan,0.0,neutral
+2026-12-15 18:56:03+00:00,,nan,0.0,neutral
+2026-12-15 18:10:41+00:00,,nan,0.0,neutral
 2026-12-15 15:30:17+00:00,,nan,0.0,neutral
 2026-12-15 15:28:03+00:00,,nan,0.0,neutral
 2026-12-15 13:40:39+00:00,,nan,0.0,neutral
@@ -595,6 +674,95 @@ Look at what happened immediately after: Nvidia-backed neocloud Nscale started w
 For the past year, Nvidia has essentially acted as both the arms dealer and the central bank for the AI buildout, using equity stakes, capacity backstops, and lease guarantees so smaller neoclouds could raise debt and keep ordering GPUs. The second Nvidia gets tied up in an export-control audit while credit markets tighten on debt-heavy neoclouds, that entire downstream funding chain hits friction.
 
 That is why Caterpillar ($CAT), GE Vernova ($GEV), and server makers got dumped right alongside semis today. Selling GPUs is one thing, finding leveraged buyers who can still afford to finance billions in concrete and power infrastructure when borrowing costs jump is another.",half the sub is acting like today s selloff was purely about rate hikes and cpi which tells me nobody actually read the filing nvidia quietly dropped right before the flush nvidia finally released its delayed q fy q and buried inside was a disclosure that it s reviewing shipments of controlled products to an unnamed customer in taiwan for potential u s export control violations nothing is confirmed yet and they can t estimate the cost but management flat out warned that potential fines could be material right as they re also flagging that emerging ai cloud providers are running into financing delays look at what happened immediately after nvidia backed neocloud nscale started winding down construction at its massive west virginia monarch campus for anthropic a site tied to a reported billion compute deal because full project financing still hasn t closed pushing any restart out toward q for the past year nvidia has essentially acted as both the arms dealer and the central bank for the ai buildout using equity stakes capacity backstops and lease guarantees so smaller neoclouds could raise debt and keep ordering gpus the second nvidia gets tied up in an export control audit while credit markets tighten on debt heavy neoclouds that entire downstream funding chain hits friction that is why caterpillar cat ge vernova gev and server makers got dumped right alongside semis today selling gpus is one thing finding leveraged buyers who can still afford to finance billions in concrete and power infrastructure when borrowing costs jump is another,-0.8765,negative
+2026-12-11 04:41:50+00:00,"I’ve been watching CMG for a while, and I think we’re approaching a pretty attractive opportunity to short this glorified burrito company.
+
+The stock just rallied 7% to $40.80, its highest close since January, and is up nearly 46% from its $28 low. Meanwhile, earnings expectations are declining, margins are compressing, and its own customers are increasingly pissed off.
+
+What exactly are we celebrating here?
+
+1. **The stock is getting ahead of the fundamentals**
+
+CMG is currently trading at roughly 37x estimated 2026 earnings.
+
+According to 24/7 Wall St., in the last 30 days:
+
+* 33 analysts lowered their earnings forecasts.
+* Zero analysts raised their forecasts.
+* Q3 margins declined from 16% to 14%.
+
+Yet the stock is ripping.
+
+I think the recent rally is setting up a potential correction. You’re paying a premium growth multiple for a restaurant chain that is experiencing margin compression and downward earnings revisions.
+
+2. **Chipotle is actively messing with the one thing that made it successful**
+
+For those who haven’t been paying attention, Chipotle is introducing dual-sided grills to cook its meat.
+
+Go spend five minutes on r/Chipotle or TikTok and do your own DD. The backlash is all over social media.  
+Customers are complaining about the texture, taste, and quality of the chicken, with some outright saying they won’t be returning.
+
+Then there’s the reported use of Teflon-coated surfaces on these new grills. Nonstick coatings require proper handling, cleaning, and maintenance to prevent deterioration, and overheating Teflon can release harmful fumes.
+
+Now we’re expecting thousands of restaurants, many staffed by inexperienced employees and teenagers, to consistently handle and maintain this equipment with care?
+
+Some of these locations can barely keep their countertops clean.
+
+Regardless of whether these concerns materialize into actual health issues, it’s an unnecessary reputational risk for a company that built its entire brand around fresh ingredients and food integrity.
+
+Imagine building a multibillion-dollar restaurant empire around freshly grilled meat and then finding a way to piss off your customers by changing how you grill meat.
+
+Corporate efficiency at its finest.
+
+**3. The Chipotle experience has become a lottery**
+
+One location gives you a great burrito bowl. Another gives you half a scoop of chicken, cold rice, and a dining room that looks like it hasn’t been cleaned since the pandemic.
+
+The inconsistency between locations is ridiculous.  
+I’ve personally had what I suspect was food poisoning after eating Chipotle, unrelated to the new grills. 
+
+Obviously, my experience isn’t representative of the entire company, but food safety and cleanliness are particularly sensitive issues for a brand with Chipotle’s history.
+
+Now add customers complaining about portion sizes, pricing, food quality, and changes to how their favorite protein is cooked.
+
+At what point does brand loyalty start to deteriorate?  
+You can optimize labor costs and increase throughput all you want, but none of that matters if customers stop coming back.
+
+**4. I think Chipotle is past its peak**
+
+Chipotle used to offer a pretty compelling value proposition: fresh, relatively healthy, affordable food that was consistently good.
+
+Now it’s increasingly expensive, inconsistent, and potentially sacrificing food quality in pursuit of operational efficiency.
+
+My thesis is that Chipotle is gradually eroding the competitive advantage that justified its premium valuation in the first place.
+
+The market is pricing in a recovery. I’m questioning whether the underlying brand deserves that level of optimism.
+
+If customer dissatisfaction eventually translates into weaker transaction growth, disappointing comparable sales, or further earnings revisions, that 37x multiple could compress pretty quickly.
+
+**5. The final indicator: Jim Cramer**  
+Jim Cramer has officially declared that Chipotle is back.
+
+This man called the bottom at $32, watched it fall to $28, and is now bullish again after a nearly 46% rebound.
+
+Gentlemen, we have confirmation…
+
+**The play**
+
+CMG is trading near its reported 52-week high of $41.42, with a 52-week low of $27.31. I think there’s a reasonable opportunity for the stock to retrace a significant portion of its recent rally over the next several months.
+
+I’m eyeing puts across staggered expirations:
+
+* January 2027 – $35 puts: Near-term correction and profit-taking.
+* March 2027 – $30 puts: Potential earnings disappointment and valuation compression.
+* June 2027 – $28 puts: A potential retest of the 52-week low as the broader thesis plays out.
+
+I’d favor longer-dated puts. Customer dissatisfaction doesn’t show up on a balance sheet overnight.  
+No need to YOLO into weeklies and lose money being right too early. Even longer-dated puts could expire worthless.
+
+Let’s see if the stock holds up better than the Teflon.
+
+**TL;DR:** Stock is ripping, earnings estimates are getting slashed, margins are compressing, customers are pissed, management is cooking chicken on a glorified George Foreman grill, and Cramer is bullish.  
+Puts on burritos. Calls on Wendy’s employment applications if I’m wrong.",i ve been watching cmg for a while and i think we re approaching a pretty attractive opportunity to short this glorified burrito company the stock just rallied to its highest close since january and is up nearly from its low meanwhile earnings expectations are declining margins are compressing and its own customers are increasingly pissed off what exactly are we celebrating here the stock is getting ahead of the fundamentals cmg is currently trading at roughly x estimated earnings according to wall st in the last days analysts lowered their earnings forecasts zero analysts raised their forecasts q margins declined from to yet the stock is ripping i think the recent rally is setting up a potential correction you re paying a premium growth multiple for a restaurant chain that is experiencing margin compression and downward earnings revisions chipotle is actively messing with the one thing that made it successful for those who haven t been paying attention chipotle is introducing dual sided grills to cook its meat go spend five minutes on r chipotle or tiktok and do your own dd the backlash is all over social media customers are complaining about the texture taste and quality of the chicken with some outright saying they won t be returning then there s the reported use of teflon coated surfaces on these new grills nonstick coatings require proper handling cleaning and maintenance to prevent deterioration and overheating teflon can release harmful fumes now we re expecting thousands of restaurants many staffed by inexperienced employees and teenagers to consistently handle and maintain this equipment with care some of these locations can barely keep their countertops clean regardless of whether these concerns materialize into actual health issues it s an unnecessary reputational risk for a company that built its entire brand around fresh ingredients and food integrity imagine building a multibillion dollar restaurant empire around freshly grilled meat and then finding a way to piss off your customers by changing how you grill meat corporate efficiency at its finest the chipotle experience has become a lottery one location gives you a great burrito bowl another gives you half a scoop of chicken cold rice and a dining room that looks like it hasn t been cleaned since the pandemic the inconsistency between locations is ridiculous i ve personally had what i suspect was food poisoning after eating chipotle unrelated to the new grills obviously my experience isn t representative of the entire company but food safety and cleanliness are particularly sensitive issues for a brand with chipotle s history now add customers complaining about portion sizes pricing food quality and changes to how their favorite protein is cooked at what point does brand loyalty start to deteriorate you can optimize labor costs and increase throughput all you want but none of that matters if customers stop coming back i think chipotle is past its peak chipotle used to offer a pretty compelling value proposition fresh relatively healthy affordable food that was consistently good now it s increasingly expensive inconsistent and potentially sacrificing food quality in pursuit of operational efficiency my thesis is that chipotle is gradually eroding the competitive advantage that justified its premium valuation in the first place the market is pricing in a recovery i m questioning whether the underlying brand deserves that level of optimism if customer dissatisfaction eventually translates into weaker transaction growth disappointing comparable sales or further earnings revisions that x multiple could compress pretty quickly the final indicator jim cramer jim cramer has officially declared that chipotle is back this man called the bottom at watched it fall to and is now bullish again after a nearly rebound gentlemen we have confirmation the play cmg is trading near its reported week high of with a week low of i think there s a reasonable opportunity for the stock to retrace a significant portion of its recent rally over the next several months i m eyeing puts across staggered expirations january puts near term correction and profit taking march puts potential earnings disappointment and valuation compression june puts a potential retest of the week low as the broader thesis plays out i d favor longer dated puts customer dissatisfaction doesn t show up on a balance sheet overnight no need to yolo into weeklies and lose money being right too early even longer dated puts could expire worthless let s see if the stock holds up better than the teflon tl dr stock is ripping earnings estimates are getting slashed margins are compressing customers are pissed management is cooking chicken on a glorified george foreman grill and cramer is bullish puts on burritos calls on wendy s employment applications if i m wrong,0.9948,positive
 2026-12-11 00:37:38+00:00,,nan,0.0,neutral
 2026-12-11 00:16:35+00:00,"I don’t understand how people haven’t understood what is happening currently. The market is pricing in the fact NVDA guidance isn’t going to happen.
 
@@ -682,30 +850,6 @@ This might be the biggest exit liquidity operation of our lifetime!",somehow one
 2026-12-09 19:04:46+00:00,,nan,0.0,neutral
 2026-12-09 19:02:31+00:00,,nan,0.0,neutral
 2026-12-09 18:45:25+00:00,,nan,0.0,neutral
-2026-12-09 18:16:46+00:00,Sold too early 😭,sold too early,0.0,neutral
-2026-12-09 14:05:32+00:00,"Some quick googling told me the following,
-
-China has about 30 GW of data center capacity. 75ish % of it came online in last 2 years. US has about 60. 50 ish % came online in last 2 years. Globally there’s about 110, 25% of it built in last 2 years. 
-
-So China has about 30 ish % of the worlds dada centers, but its share is growing. Most of them built in 2025 and 2026.
-
-80-90% of the chips that build them are made in Taiwan. 
-
-80-90% of the main chips worldwide are made by Nvidia. 
-
-Nvidia’s filings show a lot of high ranking finance and lawyers selling their stock in 2025 and 2026. 
-
-Nvidia’s filings show 25% of its chips being sold to Taiwanese firms during the last 2 years, but Taiwan has built a negligible amount of data centers (<1% the world market.) 
-
-So where’s China getting these chips? 
-
-And if the flow stops, how hard does it hit Nvidia’s revenue? 
-
-The quarterly profit statement from August shows \~100 bil in revenue on \~25 bil in cost, but if 30% of that was chips to China for the last 2 years, that revenue chunk is going to go away. Further there maybe theoretically be fines. (Politicians keep comparing this to the manhattan project. There were a couple people who sold info on that project to the Soviets, they got hung.)
-
-Nvidia’s filings also show a lot of high ranking finance and legal officers selling tens of millions in stock in 2025 and 2026. 
-
-So what did they know that we weren’t told?",some quick googling told me the following china has about gw of data center capacity ish of it came online in last years us has about ish came online in last years globally there s about of it built in last years so china has about ish of the worlds dada centers but its share is growing most of them built in and of the chips that build them are made in taiwan of the main chips worldwide are made by nvidia nvidia s filings show a lot of high ranking finance and lawyers selling their stock in and nvidia s filings show of its chips being sold to taiwanese firms during the last years but taiwan has built a negligible amount of data centers the world market so where s china getting these chips and if the flow stops how hard does it hit nvidia s revenue the quarterly profit statement from august shows bil in revenue on bil in cost but if of that was chips to china for the last years that revenue chunk is going to go away further there maybe theoretically be fines politicians keep comparing this to the manhattan project there were a couple people who sold info on that project to the soviets they got hung nvidia s filings also show a lot of high ranking finance and legal officers selling tens of millions in stock in and so what did they know that we weren t told,0.7876,positive
 2026-12-09 12:50:25+00:00,,nan,0.0,neutral
 2026-12-09 11:52:18+00:00,,nan,0.0,neutral
 2026-12-09 11:28:03+00:00,"Institutions seem terrified of the events unfolding lately. 
@@ -725,31 +869,3 @@ https://preview.redd.it/pftqa9z3qi6i1.png?width=1254&format=png&auto=webp&s=6348
 
 ",meet rambo he s unemployed has zero financial knowledge owns no stocks and somehow has a better portfolio performance than me this year made him a little red headband because at least someone needs to look prepared for this market he s officially my new financial advisor,0.3818,positive
 2026-12-09 11:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ygnf4v),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-09 09:19:52+00:00,"got these at spy’s bottom today, sold early at 1.54 but cons ended up going around 4.00 a piece around market close🥲. ",got these at spy s bottom today sold early at but cons ended up going around a piece around market close,0.0,neutral
-2026-12-09 09:03:10+00:00,,nan,0.0,neutral
-2026-12-09 08:59:41+00:00,,nan,0.0,neutral
-2026-12-09 01:48:46+00:00,,nan,0.0,neutral
-2026-12-09 00:55:28+00:00,,nan,0.0,neutral
-2026-12-09 00:28:06+00:00,"Here's the entirety (3:22) of Jim Cramer's epic on-air meltdown this morning over Jensen Huang's disastrous congressional testimony, which concludes with him throwing stuff at another host
-
-It starts getting good at 0:36 and 2:45.
-
-[Credit: u/gooblefrump](https://www.reddit.com/r/PublicFreakout/comments/1yg9qif/jim_cramer_freaks_out_about_nvidia_live_on_air/)",here s the entirety of jim cramer s epic on air meltdown this morning over jensen huang s disastrous congressional testimony which concludes with him throwing stuff at another host it starts getting good at and credit u gooblefrump,0.1531,positive
-2026-12-09 00:08:42+00:00,,nan,0.0,neutral
-2026-12-08 23:48:09+00:00,,nan,0.0,neutral
-2026-12-08 22:43:07+00:00,,nan,0.0,neutral
-2026-12-08 21:43:31+00:00,,nan,0.0,neutral
-2026-12-08 21:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yg86um),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-08 20:59:54+00:00,,nan,0.0,neutral
-2026-12-08 19:33:33+00:00,That will be quite the development if true.,that will be quite the development if true,0.4215,positive
-2026-12-08 19:30:22+00:00,"anyone curious whether we're actually ""in 1999"" like everyone keeps saying? I lined up the Nasdaq from Netscape's IPO (Aug '95) against ChatGPT's launch (Nov '22) and compared them month by month.
-
-We're 48 months in. The Nasdaq is up about 113% since ChatGPT dropped. At the same point in the dot-com run (Aug '99), it was up 169%. So we're actually behind the bubble pace, not ahead of it.
-
-The bigger difference is the last 6 months. In '99 it was ripping, up 20% and pretty much vertical. This time we're down about 9% from the May high.
-
-For reference, after Aug '99 the dot-com Nasdaq ran another 72% in 6 months to the Feb 2000 top. Then it dumped 75% into 2002.
-
-Not saying it can't crash. Just saying the chart doesn't line up as cleanly as the ""it's 1999"" crowd thinks. We’re way off from the dotcom bubble. ",anyone curious whether we re actually in like everyone keeps saying i lined up the nasdaq from netscape s ipo aug against chatgpt s launch nov and compared them month by month we re months in the nasdaq is up about since chatgpt dropped at the same point in the dot com run aug it was up so we re actually behind the bubble pace not ahead of it the bigger difference is the last months in it was ripping up and pretty much vertical this time we re down about from the may high for reference after aug the dot com nasdaq ran another in months to the feb top then it dumped into not saying it can t crash just saying the chart doesn t line up as cleanly as the it s crowd thinks we re way off from the dotcom bubble,0.5267,positive
-2026-12-08 19:27:33+00:00,,nan,0.0,neutral
-2026-12-08 16:37:20+00:00,,nan,0.0,neutral

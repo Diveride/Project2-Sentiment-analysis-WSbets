@@ -1,4 +1,26 @@
 created_utc,title,clean_title,title_sentiment,title_label
+2026-12-16 09:27:03+00:00,This is reasonable…,this is reasonable,0.0,neutral
+2026-12-16 06:44:37+00:00,No 'fish head' wife. JPMorgan 'sex slave' Chirayu Rana admits that's he's never been married in new court documents.,no fish head wife jpmorgan sex slave chirayu rana admits that s he s never been married in new court documents,0.0,neutral
+2026-12-16 05:57:00+00:00,"New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",new york ag probes nvidia board s knowledge of huang affairs customer dealings wsj reports,0.0,neutral
+2026-12-16 05:21:44+00:00,"“Call or Put, either way we lose”",call or put either way we lose,-0.4019,negative
+2026-12-16 04:24:37+00:00,Jensen admitted to more affair with foreign women,jensen admitted to more affair with foreign women,0.1027,positive
+2026-12-16 03:42:08+00:00,I was tempted to buy but didn't. Did you buy?.,i was tempted to buy but didn t did you buy,0.0,neutral
+2026-12-16 02:30:39+00:00,Nvidia collapse was a long time coming but the AI trade is far from over,nvidia collapse was a long time coming but the ai trade is far from over,-0.2732,negative
+2026-12-16 00:23:07+00:00,"Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns (Gift Article)",jensen huang admitted sex with more foreign women prompting concerns gift article,0.5106,positive
+2026-12-15 22:29:53+00:00,Can we make a big list of post-COVID IPO crash-outs (and what you've learned)?,can we make a big list of post covid ipo crash outs and what you ve learned,-0.4019,negative
+2026-12-15 22:27:35+00:00,Why does Anthropic have such a high valuation when there is a better agent every month?,why does anthropic have such a high valuation when there is a better agent every month,0.4404,positive
+2026-12-15 22:05:21+00:00,SPX Return to baseline,spx return to baseline,0.0,neutral
+2026-12-15 21:29:20+00:00,"Nvidia stock sinks further, erases 50% of its market cap value since October peak",nvidia stock sinks further erases of its market cap value since october peak,0.34,positive
+2026-12-15 21:03:17+00:00,I hope I’m right…,i hope i m right,0.4404,positive
+2026-12-15 21:00:37+00:00,"What Are Your Moves Tomorrow, December 16, 2026",what are your moves tomorrow december,0.0,neutral
+2026-12-15 20:49:37+00:00,Michael Saylor says Bitcoin is 'on sale' at 33% below its 200-week moving average,michael saylor says bitcoin is on sale at below its week moving average,0.0,neutral
+2026-12-15 20:49:36+00:00,“Just buy the dip” Brother this is the 1059th dip of the year,just buy the dip brother this is the th dip of the year,0.0,neutral
+2026-12-15 20:11:24+00:00,"30 day suspension for trying to pick up chicks on IB CHAT, wtf",day suspension for trying to pick up chicks on ib chat wtf,-0.5859,negative
+2026-12-15 19:35:20+00:00,$SWBI Leaps. Banging!,swbi leaps banging,0.0,neutral
+2026-12-15 19:14:28+00:00,I finally found Alpha and there is no argument against it,i finally found alpha and there is no argument against it,-0.5719,negative
+2026-12-15 19:07:26+00:00,"New York Fed President Williams points to more rate hikes, cites AI's impact",new york fed president williams points to more rate hikes cites ai s impact,0.0,neutral
+2026-12-15 18:56:03+00:00,AstraZeneca moves into obesity drugs with $11B acquisition,astrazeneca moves into obesity drugs with b acquisition,0.0,neutral
+2026-12-15 18:10:41+00:00,My big old Sandik keeps growing,my big old sandik keeps growing,0.1779,positive
 2026-12-15 15:30:17+00:00,"Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",wholesale prices fell in november but core excluding food and energy rose,0.3919,positive
 2026-12-15 15:28:03+00:00,Chip-backed AI debt deals surpass $200 billion dollars,chip backed ai debt deals surpass billion dollars,-0.34,negative
 2026-12-15 13:40:39+00:00,Apple starts shipping first U.S.-made Mac minis from Houston,apple starts shipping first u s made mac minis from houston,0.0,neutral
@@ -66,6 +88,7 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-11 05:31:05+00:00,Me go short,me go short,0.0,neutral
 2026-12-11 05:05:41+00:00,WTF 😳,wtf,-0.5859,negative
 2026-12-11 04:52:09+00:00,"Everyone is blaming the Fed for Today’s red candles, while completely ignoring the time bomb in Nvidia's delayed 10-Q",everyone is blaming the fed for today s red candles while completely ignoring the time bomb in nvidia s delayed q,-0.8832,negative
+2026-12-11 04:41:50+00:00,"$CMG – Chipotle is cooked, and so is your chicken.",cmg chipotle is cooked and so is your chicken,0.0,neutral
 2026-12-11 00:37:38+00:00,Novo to invest over $260 million in UK obesity and diabetes research,novo to invest over million in uk obesity and diabetes research,0.0,neutral
 2026-12-11 00:16:35+00:00,"This semi cycle is over, get over it",this semi cycle is over get over it,0.0,neutral
 2026-12-10 23:38:41+00:00,Ryan Cohen Just Put Up A New eBay Listing!!!,ryan cohen just put up a new ebay listing,0.0,neutral
@@ -94,26 +117,8 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-09 19:04:46+00:00,Fed Approves Rate Hike,fed approves rate hike,0.4019,positive
 2026-12-09 19:02:31+00:00,Federal Reserve issues FOMC statement,federal reserve issues fomc statement,0.0,neutral
 2026-12-09 18:45:25+00:00,GameStop exits its entire bitcoin position at nearly 20% below purchase price,gamestop exits its entire bitcoin position at nearly below purchase price,0.0,neutral
-2026-12-09 18:16:46+00:00,CHWY earnings,chwy earnings,0.0,neutral
-2026-12-09 14:05:32+00:00,Where China gets its chips,where china gets its chips,0.0,neutral
 2026-12-09 12:50:25+00:00,S&P 500 investors acting like it's 1929 because we're only up 6% this year instead of 20%,s p investors acting like it s because we re only up this year instead of,0.3612,positive
 2026-12-09 11:52:18+00:00,"Spotify to cut 5% of its workforce, sees more reductions in 2027",spotify to cut of its workforce sees more reductions in,-0.2732,negative
 2026-12-09 11:28:03+00:00,NVDA - how it's going,nvda how it s going,0.0,neutral
 2026-12-09 11:20:10+00:00,My Chihuahua is handling the bear market better than I am.,my chihuahua is handling the bear market better than i am,0.4404,positive
 2026-12-09 11:00:38+00:00,"Daily Discussion Thread for December 9, 2026",daily discussion thread for december,0.0,neutral
-2026-12-09 09:19:52+00:00,little spy win before fomc,little spy win before fomc,0.5456,positive
-2026-12-09 09:03:10+00:00,*Liquidates last VOO position to buy more NVDA*,liquidates last voo position to buy more nvda,0.0,neutral
-2026-12-09 08:59:41+00:00,Story of my 2026 in the market,story of my in the market,0.0,neutral
-2026-12-09 01:48:46+00:00,Uncle Nearest whiskey founders charged in $250 million fraud,uncle nearest whiskey founders charged in million fraud,-0.6808,negative
-2026-12-09 00:55:28+00:00,New York Stock Exchange puts out video hyping up the new 23/5 stock market,new york stock exchange puts out video hyping up the new stock market,0.0,neutral
-2026-12-09 00:28:06+00:00,Jim Cramer freaks out about Nvidia live on air,jim cramer freaks out about nvidia live on air,-0.1027,negative
-2026-12-09 00:08:42+00:00,Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling,samsung to acquire modexus solutions in billion cash deal for ai cooling,0.1779,positive
-2026-12-08 23:48:09+00:00,US Department of Labor finalizes landmark investment selection rule for 401(k) plan fiduciaries,us department of labor finalizes landmark investment selection rule for k plan fiduciaries,0.0772,positive
-2026-12-08 22:43:07+00:00,Rio Tinto Plans $2.9 Billion Expansion of Giant Utah Copper Mine,rio tinto plans billion expansion of giant utah copper mine,0.0,neutral
-2026-12-08 21:43:31+00:00,"Lululemon says it will exit footwear category, reports declining sales",lululemon says it will exit footwear category reports declining sales,0.0,neutral
-2026-12-08 21:00:38+00:00,"What Are Your Moves Tomorrow, December 9, 2026",what are your moves tomorrow december,0.0,neutral
-2026-12-08 20:59:54+00:00,"Finally not an option play, see yall in the summer",finally not an option play see yall in the summer,-0.2584,negative
-2026-12-08 19:33:33+00:00,"Nvidia's auditor of 22 years, PricewaterhouseCoopers, is reportedly considering resigning as $NVDA's auditor.",nvidia s auditor of years pricewaterhousecoopers is reportedly considering resigning as nvda s auditor,-0.2263,negative
-2026-12-08 19:30:22+00:00,48 months of AI gains vs 48 months of the dotcom bubble,months of ai gains vs months of the dotcom bubble,0.34,positive
-2026-12-08 19:27:33+00:00,Anthropic Donors Backed 14 out of 23 Senators Who Grilled Jensen Huang,anthropic donors backed out of senators who grilled jensen huang,0.0258,neutral
-2026-12-08 16:37:20+00:00,Chinese CEO charged in conspiracy to divert Nvidia tech to China,chinese ceo charged in conspiracy to divert nvidia tech to china,-0.6369,negative

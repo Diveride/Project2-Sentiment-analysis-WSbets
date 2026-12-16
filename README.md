@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-15T16:03:36.686389+00:00`
+- Generated at (UTC): `2026-12-16T09:52:21.710189+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 24 | 13 | -0.190 | 121.23 | -25.56% | 18.322 |
-| 2 | IQMX | 17 | 2 | 0.927 | 11.98 | 77.82% | 0.367 |
-| 3 | PSQL | 10 | 2 | 0.927 | 6.45 | 72.59% | 0.677 |
-| 4 | RKLB | 6 | 3 | -0.824 | 59.80 | -2.81% | 3.621 |
-| 5 | ORCL | 4 | 3 | 0.620 | 107.32 | -14.39% | 2.390 |
-| 6 | QTUM | 7 | 2 | 0.927 | 122.21 | -6.06% | 2.694 |
-| 7 | TSLA | 6 | 2 | 0.495 | 368.05 | -5.68% | 5.602 |
-| 8 | GME | 5 | 2 | -0.340 | 20.84 | -19.36% | 0.379 |
-| 9 | CRWV | 5 | 2 | 0.895 | 41.42 | -22.04% | 2.177 |
-| 10 | ANT | 2 | 2 | 0.853 | 128.41 | n/a | n/a |
+| 1 | NVDA | 21 | 11 | -0.245 | 123.62 | -25.62% | 9.204 |
+| 2 | IQMX | 17 | 2 | 0.927 | 11.25 | 58.01% | 0.341 |
+| 3 | PSQL | 10 | 2 | 0.927 | 6.24 | 54.46% | 0.594 |
+| 4 | RKLB | 6 | 3 | -0.824 | 56.92 | -11.16% | 3.673 |
+| 5 | ORCL | 4 | 3 | 0.620 | 98.60 | -22.43% | 5.225 |
+| 6 | QTUM | 7 | 2 | 0.927 | 121.01 | -8.66% | 2.658 |
+| 7 | TSLA | 6 | 2 | 0.495 | 362.57 | -8.78% | 9.073 |
+| 8 | GME | 5 | 2 | -0.340 | 20.17 | -21.27% | 0.447 |
+| 9 | CRWV | 5 | 2 | 0.895 | 39.55 | -30.12% | 2.089 |
+| 10 | ANT | 2 | 2 | 0.853 | 123.21 | n/a | n/a |
 
 ### Aggregate Charts
 

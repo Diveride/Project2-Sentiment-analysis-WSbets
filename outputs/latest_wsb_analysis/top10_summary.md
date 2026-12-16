@@ -3,13 +3,13 @@
 - Data source: `reddit_authenticated_api`
 - Subreddit: `wallstreetbets`
 - Price lookback: `1y`
-- Generated at (UTC): `2026-12-15T16:03:36.687958+00:00`
+- Generated at (UTC): `2026-12-16T09:52:21.711969+00:00`
 
 ## Top tickers
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment |
 | --- | --- | ---: | ---: | ---: |
-| 1 | NVDA | 24 | 13 | -0.190 |
+| 1 | NVDA | 21 | 11 | -0.245 |
 | 2 | IQMX | 17 | 2 | 0.927 |
 | 3 | PSQL | 10 | 2 | 0.927 |
 | 4 | RKLB | 6 | 3 | -0.824 |
@@ -36,13 +36,13 @@
 
 ## Market snapshot
 
-- **NVDA**: close `121.23`, 1M return `-25.56%` if available, RSI `30.16` and regression RMSE `18.322`
-- **IQMX**: close `11.98`, 1M return `77.82%` if available, RSI `75.72` and regression RMSE `0.367`
-- **PSQL**: close `6.45`, 1M return `72.59%` if available, RSI `67.42` and regression RMSE `0.677`
-- **RKLB**: close `59.80`, 1M return `-2.81%` if available, RSI `55.65` and regression RMSE `3.621`
-- **ORCL**: close `107.32`, 1M return `-14.39%` if available, RSI `48.58` and regression RMSE `2.390`
-- **QTUM**: close `122.21`, 1M return `-6.06%` if available, RSI `44.97` and regression RMSE `2.694`
-- **TSLA**: close `368.05`, 1M return `-5.68%` if available, RSI `46.05` and regression RMSE `5.602`
-- **GME**: close `20.84`, 1M return `-19.36%` if available, RSI `27.67` and regression RMSE `0.379`
-- **CRWV**: close `41.42`, 1M return `-22.04%` if available, RSI `40.92` and regression RMSE `2.177`
-- **ANT**: close `128.41`, 1M return `nan%` if available, RSI `42.77`
+- **NVDA**: close `123.62`, 1M return `-25.62%` if available, RSI `31.08` and regression RMSE `9.204`
+- **IQMX**: close `11.25`, 1M return `58.01%` if available, RSI `72.73` and regression RMSE `0.341`
+- **PSQL**: close `6.24`, 1M return `54.46%` if available, RSI `66.04` and regression RMSE `0.594`
+- **RKLB**: close `56.92`, 1M return `-11.16%` if available, RSI `51.54` and regression RMSE `3.673`
+- **ORCL**: close `98.60`, 1M return `-22.43%` if available, RSI `39.12` and regression RMSE `5.225`
+- **QTUM**: close `121.01`, 1M return `-8.66%` if available, RSI `43.39` and regression RMSE `2.658`
+- **TSLA**: close `362.57`, 1M return `-8.78%` if available, RSI `43.97` and regression RMSE `9.073`
+- **GME**: close `20.17`, 1M return `-21.27%` if available, RSI `21.85` and regression RMSE `0.447`
+- **CRWV**: close `39.55`, 1M return `-30.12%` if available, RSI `38.14` and regression RMSE `2.089`
+- **ANT**: close `123.21`, 1M return `nan%` if available, RSI `38.83`
