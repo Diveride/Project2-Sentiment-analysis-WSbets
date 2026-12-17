@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-16T09:52:21.710189+00:00`
+- Generated at (UTC): `2026-12-17T02:28:49.143110+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 21 | 11 | -0.245 | 123.62 | -25.62% | 9.204 |
-| 2 | IQMX | 17 | 2 | 0.927 | 11.25 | 58.01% | 0.341 |
-| 3 | PSQL | 10 | 2 | 0.927 | 6.24 | 54.46% | 0.594 |
-| 4 | RKLB | 6 | 3 | -0.824 | 56.92 | -11.16% | 3.673 |
-| 5 | ORCL | 4 | 3 | 0.620 | 98.60 | -22.43% | 5.225 |
-| 6 | QTUM | 7 | 2 | 0.927 | 121.01 | -8.66% | 2.658 |
-| 7 | TSLA | 6 | 2 | 0.495 | 362.57 | -8.78% | 9.073 |
-| 8 | GME | 5 | 2 | -0.340 | 20.17 | -21.27% | 0.447 |
-| 9 | CRWV | 5 | 2 | 0.895 | 39.55 | -30.12% | 2.089 |
-| 10 | ANT | 2 | 2 | 0.853 | 123.21 | n/a | n/a |
+| 1 | NVDA | 19 | 9 | -0.204 | 123.28 | -21.05% | 20.624 |
+| 2 | IQMX | 17 | 2 | 0.927 | 12.84 | 100.00% | 0.452 |
+| 3 | ANT | 8 | 3 | 0.883 | 131.40 | n/a | n/a |
+| 4 | PSQL | 10 | 2 | 0.927 | 6.77 | 107.67% | 0.798 |
+| 5 | RKLB | 6 | 3 | -0.824 | 53.79 | -6.24% | 3.508 |
+| 6 | ORCL | 4 | 3 | 0.620 | 112.42 | -5.60% | 2.925 |
+| 7 | QTUM | 7 | 2 | 0.927 | 124.76 | 0.23% | 2.790 |
+| 8 | TSLA | 6 | 2 | 0.495 | 363.56 | -4.26% | 5.615 |
+| 9 | GME | 5 | 2 | -0.340 | 20.85 | -18.55% | 0.357 |
+| 10 | CRWV | 5 | 2 | 0.895 | 47.16 | -5.45% | 3.216 |
 
 ### Aggregate Charts
 
@@ -189,6 +189,10 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### IQMX
 
 ![IQMX Dashboard](outputs/latest_wsb_analysis/charts/iqmx_dashboard.png)
+
+#### ANT
+
+![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
 #### PSQL
 
@@ -217,8 +221,4 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### CRWV
 
 ![CRWV Dashboard](outputs/latest_wsb_analysis/charts/crwv_dashboard.png)
-
-#### ANT
-
-![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 <!-- AUTO_TOP10_END -->

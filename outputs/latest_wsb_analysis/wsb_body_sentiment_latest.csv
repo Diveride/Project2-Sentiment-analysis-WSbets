@@ -1,6 +1,89 @@
 created_utc,body,clean_body,body_sentiment,body_label
-2026-12-16 09:27:03+00:00,,nan,0.0,neutral
-2026-12-16 06:44:37+00:00,,nan,0.0,neutral
+2026-12-17 01:31:06+00:00,,nan,0.0,neutral
+2026-12-16 22:40:37+00:00,"It's a common sentiment I see on here, both from ANT bulls and bears, that ANT isn't leading solely because their models are performing better at code. That Codex/Neon have already caught/surpassed it and (from the ANT bulls) that ANT is still leading in revenue because it's becoming sticky like cloud or is releasing crazy good products.
+
+So am wondering how much merit there is to this benchmark from Cognition measuring actual code performance in an enterprise scenario, where Claude is still very much in the lead (although Codex and Neon are not bad on cost): https://cognition.com/frontiercode
+
+Imo ANT's only claim to continued growth is if Claude remains in the lead. The fact is that it's still nowhere near as sticky as Cloud and companies *will* switch if a better model is out there",it s a common sentiment i see on here both from ant bulls and bears that ant isn t leading solely because their models are performing better at code that codex neon have already caught surpassed it and from the ant bulls that ant is still leading in revenue because it s becoming sticky like cloud or is releasing crazy good products so am wondering how much merit there is to this benchmark from cognition measuring actual code performance in an enterprise scenario where claude is still very much in the lead although codex and neon are not bad on cost imo ant s only claim to continued growth is if claude remains in the lead the fact is that it s still nowhere near as sticky as cloud and companies will switch if a better model is out there,0.9437,positive
+2026-12-16 22:14:27+00:00,,nan,0.0,neutral
+2026-12-16 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ymkibw),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-16 20:57:48+00:00,,nan,0.0,neutral
+2026-12-16 20:03:28+00:00,"Lattice Semiconductor is being priced as an AI infrastructure winner, especially after the post quantum cryptography push.
+
+They are now trading at $172 a share, up from just above $90 at the end of October even as semiconductor stocks have for the most part dropped in valuation during this same time period. Lattice Semiconductor closed below $100 as late as November 25, 2026, when it closed at $98.23. Since then, the stock has rose roughly 75% in just 14 trading days. Their high valuation is pricing in years of future growth since Lattice trades at roughly a 28 times price to sales ratio, an EV/EBITDA of 140, a 90 times price to free cash flow ratio, a trailing P/E ratio of 496x, and a forward P/E of around 40 at a price of $172 a share.
+
+These are extraordinary high multiples for a semiconductor company and are still high even if we assume that aggressive AI infrastructure spending continues.
+
+Investors are pricing in years of extraordinary growth based on the assumption there will be a huge amount of growth in earnings and cash flow.
+
+Also, the quality of their earnings matter too. In Q3 2026, Lattice reported GAAP diluted EPS of just $0.08 compared with a non GAAP diluted EPS of $0.72. GAAP net income was approximately $11.2 million, while non GAAP net income was $103.7 million. Stock based compensation alone was approximately $50.7 million. These discrepancies between GAAP profitability and adjusted earnings are large.
+
+Valuation multiples should factor more than just adjusted earnings since significant recurring compensation expenses can distort these numbers.
+
+One risk for Lattice as I have mentioned is the sustainability of AI infrastructure spending. Lattice is benefiting from increased demand for data center infrastructure, but hyperscaler capital expenditure might not grow indefinitely without generating retuns on investments. A slowdown in AI infrastructure investment would reduce demand for semiconductors as well as the forward price to earnings for Lattice.
+
+Lattice is different from other semiconductor companies because of their push into post quantum cryptography (PQC). The company has positioned itself as an early beneficiary of the transition toward quantum resistant cybersecurity with products such as its MachXO5-NX TDQ and Mach-N2 FPGA families, alongside its Lattice Sentry platform. These opportunities are long term opportunities, but the commercial potential for Lattice from this is not certain yet. The transition to post quantum cryptography will likely take years, and it isn’t guaranteed that adoption will automatically mean that Lattice benefits enough to justify their multiples.
+
+It is also important to note that PQC relies on standardized cryptographic algorithms that can be implemented across competing hardware and software platforms. Lattice may have an early mover advantage, but that does not guarantee that they will have any lasting moat and therefore pricing power.
+
+Even if demand increases significantly and even that isn’t guaranteed, Lattice would need a strong moat and strong pricing power to justify what the market is valuing them for at $172 a share. While they are benefiting from the recent news about the post quantum cryptography push, they still have to generate a lot more profits in the future to justify their 496x trailing earnings or else they might face a big compression in multiples.
+
+Here are their current financials: [https://www.tradingview.com/symbols/NASDAQ-LSCC/financials-statistics-and-ratios/](https://www.tradingview.com/symbols/NASDAQ-LSCC/financials-statistics-and-ratios/)
+
+What do you guys think? Should we short the stock or buy long term in the money puts on it?",lattice semiconductor is being priced as an ai infrastructure winner especially after the post quantum cryptography push they are now trading at a share up from just above at the end of october even as semiconductor stocks have for the most part dropped in valuation during this same time period lattice semiconductor closed below as late as november when it closed at since then the stock has rose roughly in just trading days their high valuation is pricing in years of future growth since lattice trades at roughly a times price to sales ratio an ev ebitda of a times price to free cash flow ratio a trailing p e ratio of x and a forward p e of around at a price of a share these are extraordinary high multiples for a semiconductor company and are still high even if we assume that aggressive ai infrastructure spending continues investors are pricing in years of extraordinary growth based on the assumption there will be a huge amount of growth in earnings and cash flow also the quality of their earnings matter too in q lattice reported gaap diluted eps of just compared with a non gaap diluted eps of gaap net income was approximately million while non gaap net income was million stock based compensation alone was approximately million these discrepancies between gaap profitability and adjusted earnings are large valuation multiples should factor more than just adjusted earnings since significant recurring compensation expenses can distort these numbers one risk for lattice as i have mentioned is the sustainability of ai infrastructure spending lattice is benefiting from increased demand for data center infrastructure but hyperscaler capital expenditure might not grow indefinitely without generating retuns on investments a slowdown in ai infrastructure investment would reduce demand for semiconductors as well as the forward price to earnings for lattice lattice is different from other semiconductor companies because of their push into post quantum cryptography pqc the company has positioned itself as an early beneficiary of the transition toward quantum resistant cybersecurity with products such as its machxo nx tdq and mach n fpga families alongside its lattice sentry platform these opportunities are long term opportunities but the commercial potential for lattice from this is not certain yet the transition to post quantum cryptography will likely take years and it isn t guaranteed that adoption will automatically mean that lattice benefits enough to justify their multiples it is also important to note that pqc relies on standardized cryptographic algorithms that can be implemented across competing hardware and software platforms lattice may have an early mover advantage but that does not guarantee that they will have any lasting moat and therefore pricing power even if demand increases significantly and even that isn t guaranteed lattice would need a strong moat and strong pricing power to justify what the market is valuing them for at a share while they are benefiting from the recent news about the post quantum cryptography push they still have to generate a lot more profits in the future to justify their x trailing earnings or else they might face a big compression in multiples here are their current financials what do you guys think should we short the stock or buy long term in the money puts on it,0.9923,positive
+2026-12-16 19:59:03+00:00,"Buy calls always is the mentality, and I am not invested in Antrophic nor shorted  
+  
+However, why on earth would they need 17bn debt if they have 100bn cash pre-IPO, plus just raised 100bn?",buy calls always is the mentality and i am not invested in antrophic nor shorted however why on earth would they need bn debt if they have bn cash pre ipo plus just raised bn,-0.3612,negative
+2026-12-16 18:19:29+00:00,"When opus 5.5 released I found price/performance was so good I was juggling 2 claude pro subscriptions while working on an app
+
+Currently claude pro subscription doesn’t include Fable (their top model) and you have to purchase api credits separately 
+
+However Fable 5.2 now ranks 3rd in many benches, behind Google and OpenAI
+
+So if both google and openAI can compete at the top level while simultaneously being able to offer their best models for cheaper and even include it in $20 subs  
+
+Why is anthropic being priced in as winner of AI race when whichever frontier lab has the best model rotates every 2 months
+
+Am I failing to see what edge anthropic has over frontier labs? ",when opus released i found price performance was so good i was juggling claude pro subscriptions while working on an app currently claude pro subscription doesn t include fable their top model and you have to purchase api credits separately however fable now ranks rd in many benches behind google and openai so if both google and openai can compete at the top level while simultaneously being able to offer their best models for cheaper and even include it in subs why is anthropic being priced in as winner of ai race when whichever frontier lab has the best model rotates every months am i failing to see what edge anthropic has over frontier labs,0.9568,positive
+2026-12-16 18:15:00+00:00,"Closed. I don’t want to hold through OPEX even though that could cause a flush…. I will keep tabs on this trade. It could still be early…
+
+I posted about shorting the generals (and life insurance) around thanksgiving. This defensive bubble rallied while tech fell and seemed extremely overvalued. I followed burry into this trade after I was devastated by a $CHTR long that lost me $100,000. 
+
+Fortunately I recovered most of the money in my retirement account with this. Only down 1% for the year in that now. Down $40,000 in the taxable. Ironically if I had held my $CHTR conviction I would have made like $500,000 🤷 
+
+Not sure what to do next. It feels like we might get a relief rally which could last a while. There could be one more flush before that. I may start research into some longs if the market goes back to bull. I still thing long term it’s going to be a bearish few years…",closed i don t want to hold through opex even though that could cause a flush i will keep tabs on this trade it could still be early i posted about shorting the generals and life insurance around thanksgiving this defensive bubble rallied while tech fell and seemed extremely overvalued i followed burry into this trade after i was devastated by a chtr long that lost me fortunately i recovered most of the money in my retirement account with this only down for the year in that now down in the taxable ironically if i had held my chtr conviction i would have made like not sure what to do next it feels like we might get a relief rally which could last a while there could be one more flush before that i may start research into some longs if the market goes back to bull i still thing long term it s going to be a bearish few years,0.0678,positive
+2026-12-16 17:18:49+00:00,,nan,0.0,neutral
+2026-12-16 15:28:43+00:00,,nan,0.0,neutral
+2026-12-16 14:24:37+00:00,"GRAIL ($GRAL) received FDA approval Tuesday for Galleri, the first blood test approved to screen for approximately 100 different cancer types and subtypes from a single blood draw.  
+The test uses DNA sequencing and machine learning to identify cancer-specific patterns in DNA circulating in the bloodstream, including cancers such as pancreatic, ovarian, liver and esophageal cancer that currently lack widely recommended routine screening.
+
+According to clinical data submitted for FDA approval:
+
+* 0.15% false-positive rate.
+* 77% positive predictive value.
+* 94.3% accuracy in predicting where the cancer originated.
+* 49% of cancers detected were diagnosed at Stage I or II.
+* Approximately 50% of Stage I and 80% of Stage II cancers were detected among 12 selected aggressive cancer types responsible for two-thirds of US cancer deaths.
+
+The test is approved for adults 50 and older and is intended to supplement existing cancer screenings.
+
+GRAIL simultaneously announced an immediate price reduction from $949 to $799 and expects to sell at least 239,000 tests in 2026, representing approximately 28.5% year-over-year volume growth.
+
+Source - https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",grail gral received fda approval tuesday for galleri the first blood test approved to screen for approximately different cancer types and subtypes from a single blood draw the test uses dna sequencing and machine learning to identify cancer specific patterns in dna circulating in the bloodstream including cancers such as pancreatic ovarian liver and esophageal cancer that currently lack widely recommended routine screening according to clinical data submitted for fda approval false positive rate positive predictive value accuracy in predicting where the cancer originated of cancers detected were diagnosed at stage i or ii approximately of stage i and of stage ii cancers were detected among selected aggressive cancer types responsible for two thirds of us cancer deaths the test is approved for adults and older and is intended to supplement existing cancer screenings grail simultaneously announced an immediate price reduction from to and expects to sell at least tests in representing approximately year over year volume growth source,-0.891,negative
+2026-12-16 14:23:28+00:00,,nan,0.0,neutral
+2026-12-16 14:13:03+00:00,"Beijing’s foreign ministry has announced that Trump told [Xi](https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150) that the United States is willing to export more computing chips to China.
+
+The White House did not immediately respond to an inquiry Wednesday morning about the Chinese statement and what Trump may have told Xi.
+
+“President Trump said the United States is willing to export more chips to China. The two sides agreed to work together on chips to the benefit of both sides,” China’s statement read.
+
+That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the [U.S firm Nvidia](https://apnews.com/hub/nvidia-corp) have handled its trade of the proprietary technology, with lawmakers raising national security concerns. Commerce Secretary Howard Lutnick is [scheduled to testify](https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9) Thursday in front of the Senate Banking Committee about how he and his department managed U.S. export rules for the technology.",beijing s foreign ministry has announced that trump told xi that the united states is willing to export more computing chips to china the white house did not immediately respond to an inquiry wednesday morning about the chinese statement and what trump may have told xi president trump said the united states is willing to export more chips to china the two sides agreed to work together on chips to the benefit of both sides china s statement read that possibility comes as congress continues an aggressive and skeptical view of how the trump administration and the u s firm nvidia have handled its trade of the proprietary technology with lawmakers raising national security concerns commerce secretary howard lutnick is scheduled to testify thursday in front of the senate banking committee about how he and his department managed u s export rules for the technology,0.8481,positive
+2026-12-16 11:38:36+00:00,"I analyzed S&P 500 data going back to 1958. For the first time in 68 years, we’ve had three consecutive negative Santa Claus rallies.
+
+Let's see what happens this year!
+
+",i analyzed s p data going back to for the first time in years we ve had three consecutive negative santa claus rallies let s see what happens this year,-0.5719,negative
+2026-12-16 11:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ym6yfz),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
 2026-12-16 05:57:00+00:00,,nan,0.0,neutral
 2026-12-16 05:21:44+00:00,,nan,0.0,neutral
 2026-12-16 04:24:37+00:00,,nan,0.0,neutral
@@ -674,95 +757,6 @@ Look at what happened immediately after: Nvidia-backed neocloud Nscale started w
 For the past year, Nvidia has essentially acted as both the arms dealer and the central bank for the AI buildout, using equity stakes, capacity backstops, and lease guarantees so smaller neoclouds could raise debt and keep ordering GPUs. The second Nvidia gets tied up in an export-control audit while credit markets tighten on debt-heavy neoclouds, that entire downstream funding chain hits friction.
 
 That is why Caterpillar ($CAT), GE Vernova ($GEV), and server makers got dumped right alongside semis today. Selling GPUs is one thing, finding leveraged buyers who can still afford to finance billions in concrete and power infrastructure when borrowing costs jump is another.",half the sub is acting like today s selloff was purely about rate hikes and cpi which tells me nobody actually read the filing nvidia quietly dropped right before the flush nvidia finally released its delayed q fy q and buried inside was a disclosure that it s reviewing shipments of controlled products to an unnamed customer in taiwan for potential u s export control violations nothing is confirmed yet and they can t estimate the cost but management flat out warned that potential fines could be material right as they re also flagging that emerging ai cloud providers are running into financing delays look at what happened immediately after nvidia backed neocloud nscale started winding down construction at its massive west virginia monarch campus for anthropic a site tied to a reported billion compute deal because full project financing still hasn t closed pushing any restart out toward q for the past year nvidia has essentially acted as both the arms dealer and the central bank for the ai buildout using equity stakes capacity backstops and lease guarantees so smaller neoclouds could raise debt and keep ordering gpus the second nvidia gets tied up in an export control audit while credit markets tighten on debt heavy neoclouds that entire downstream funding chain hits friction that is why caterpillar cat ge vernova gev and server makers got dumped right alongside semis today selling gpus is one thing finding leveraged buyers who can still afford to finance billions in concrete and power infrastructure when borrowing costs jump is another,-0.8765,negative
-2026-12-11 04:41:50+00:00,"I’ve been watching CMG for a while, and I think we’re approaching a pretty attractive opportunity to short this glorified burrito company.
-
-The stock just rallied 7% to $40.80, its highest close since January, and is up nearly 46% from its $28 low. Meanwhile, earnings expectations are declining, margins are compressing, and its own customers are increasingly pissed off.
-
-What exactly are we celebrating here?
-
-1. **The stock is getting ahead of the fundamentals**
-
-CMG is currently trading at roughly 37x estimated 2026 earnings.
-
-According to 24/7 Wall St., in the last 30 days:
-
-* 33 analysts lowered their earnings forecasts.
-* Zero analysts raised their forecasts.
-* Q3 margins declined from 16% to 14%.
-
-Yet the stock is ripping.
-
-I think the recent rally is setting up a potential correction. You’re paying a premium growth multiple for a restaurant chain that is experiencing margin compression and downward earnings revisions.
-
-2. **Chipotle is actively messing with the one thing that made it successful**
-
-For those who haven’t been paying attention, Chipotle is introducing dual-sided grills to cook its meat.
-
-Go spend five minutes on r/Chipotle or TikTok and do your own DD. The backlash is all over social media.  
-Customers are complaining about the texture, taste, and quality of the chicken, with some outright saying they won’t be returning.
-
-Then there’s the reported use of Teflon-coated surfaces on these new grills. Nonstick coatings require proper handling, cleaning, and maintenance to prevent deterioration, and overheating Teflon can release harmful fumes.
-
-Now we’re expecting thousands of restaurants, many staffed by inexperienced employees and teenagers, to consistently handle and maintain this equipment with care?
-
-Some of these locations can barely keep their countertops clean.
-
-Regardless of whether these concerns materialize into actual health issues, it’s an unnecessary reputational risk for a company that built its entire brand around fresh ingredients and food integrity.
-
-Imagine building a multibillion-dollar restaurant empire around freshly grilled meat and then finding a way to piss off your customers by changing how you grill meat.
-
-Corporate efficiency at its finest.
-
-**3. The Chipotle experience has become a lottery**
-
-One location gives you a great burrito bowl. Another gives you half a scoop of chicken, cold rice, and a dining room that looks like it hasn’t been cleaned since the pandemic.
-
-The inconsistency between locations is ridiculous.  
-I’ve personally had what I suspect was food poisoning after eating Chipotle, unrelated to the new grills. 
-
-Obviously, my experience isn’t representative of the entire company, but food safety and cleanliness are particularly sensitive issues for a brand with Chipotle’s history.
-
-Now add customers complaining about portion sizes, pricing, food quality, and changes to how their favorite protein is cooked.
-
-At what point does brand loyalty start to deteriorate?  
-You can optimize labor costs and increase throughput all you want, but none of that matters if customers stop coming back.
-
-**4. I think Chipotle is past its peak**
-
-Chipotle used to offer a pretty compelling value proposition: fresh, relatively healthy, affordable food that was consistently good.
-
-Now it’s increasingly expensive, inconsistent, and potentially sacrificing food quality in pursuit of operational efficiency.
-
-My thesis is that Chipotle is gradually eroding the competitive advantage that justified its premium valuation in the first place.
-
-The market is pricing in a recovery. I’m questioning whether the underlying brand deserves that level of optimism.
-
-If customer dissatisfaction eventually translates into weaker transaction growth, disappointing comparable sales, or further earnings revisions, that 37x multiple could compress pretty quickly.
-
-**5. The final indicator: Jim Cramer**  
-Jim Cramer has officially declared that Chipotle is back.
-
-This man called the bottom at $32, watched it fall to $28, and is now bullish again after a nearly 46% rebound.
-
-Gentlemen, we have confirmation…
-
-**The play**
-
-CMG is trading near its reported 52-week high of $41.42, with a 52-week low of $27.31. I think there’s a reasonable opportunity for the stock to retrace a significant portion of its recent rally over the next several months.
-
-I’m eyeing puts across staggered expirations:
-
-* January 2027 – $35 puts: Near-term correction and profit-taking.
-* March 2027 – $30 puts: Potential earnings disappointment and valuation compression.
-* June 2027 – $28 puts: A potential retest of the 52-week low as the broader thesis plays out.
-
-I’d favor longer-dated puts. Customer dissatisfaction doesn’t show up on a balance sheet overnight.  
-No need to YOLO into weeklies and lose money being right too early. Even longer-dated puts could expire worthless.
-
-Let’s see if the stock holds up better than the Teflon.
-
-**TL;DR:** Stock is ripping, earnings estimates are getting slashed, margins are compressing, customers are pissed, management is cooking chicken on a glorified George Foreman grill, and Cramer is bullish.  
-Puts on burritos. Calls on Wendy’s employment applications if I’m wrong.",i ve been watching cmg for a while and i think we re approaching a pretty attractive opportunity to short this glorified burrito company the stock just rallied to its highest close since january and is up nearly from its low meanwhile earnings expectations are declining margins are compressing and its own customers are increasingly pissed off what exactly are we celebrating here the stock is getting ahead of the fundamentals cmg is currently trading at roughly x estimated earnings according to wall st in the last days analysts lowered their earnings forecasts zero analysts raised their forecasts q margins declined from to yet the stock is ripping i think the recent rally is setting up a potential correction you re paying a premium growth multiple for a restaurant chain that is experiencing margin compression and downward earnings revisions chipotle is actively messing with the one thing that made it successful for those who haven t been paying attention chipotle is introducing dual sided grills to cook its meat go spend five minutes on r chipotle or tiktok and do your own dd the backlash is all over social media customers are complaining about the texture taste and quality of the chicken with some outright saying they won t be returning then there s the reported use of teflon coated surfaces on these new grills nonstick coatings require proper handling cleaning and maintenance to prevent deterioration and overheating teflon can release harmful fumes now we re expecting thousands of restaurants many staffed by inexperienced employees and teenagers to consistently handle and maintain this equipment with care some of these locations can barely keep their countertops clean regardless of whether these concerns materialize into actual health issues it s an unnecessary reputational risk for a company that built its entire brand around fresh ingredients and food integrity imagine building a multibillion dollar restaurant empire around freshly grilled meat and then finding a way to piss off your customers by changing how you grill meat corporate efficiency at its finest the chipotle experience has become a lottery one location gives you a great burrito bowl another gives you half a scoop of chicken cold rice and a dining room that looks like it hasn t been cleaned since the pandemic the inconsistency between locations is ridiculous i ve personally had what i suspect was food poisoning after eating chipotle unrelated to the new grills obviously my experience isn t representative of the entire company but food safety and cleanliness are particularly sensitive issues for a brand with chipotle s history now add customers complaining about portion sizes pricing food quality and changes to how their favorite protein is cooked at what point does brand loyalty start to deteriorate you can optimize labor costs and increase throughput all you want but none of that matters if customers stop coming back i think chipotle is past its peak chipotle used to offer a pretty compelling value proposition fresh relatively healthy affordable food that was consistently good now it s increasingly expensive inconsistent and potentially sacrificing food quality in pursuit of operational efficiency my thesis is that chipotle is gradually eroding the competitive advantage that justified its premium valuation in the first place the market is pricing in a recovery i m questioning whether the underlying brand deserves that level of optimism if customer dissatisfaction eventually translates into weaker transaction growth disappointing comparable sales or further earnings revisions that x multiple could compress pretty quickly the final indicator jim cramer jim cramer has officially declared that chipotle is back this man called the bottom at watched it fall to and is now bullish again after a nearly rebound gentlemen we have confirmation the play cmg is trading near its reported week high of with a week low of i think there s a reasonable opportunity for the stock to retrace a significant portion of its recent rally over the next several months i m eyeing puts across staggered expirations january puts near term correction and profit taking march puts potential earnings disappointment and valuation compression june puts a potential retest of the week low as the broader thesis plays out i d favor longer dated puts customer dissatisfaction doesn t show up on a balance sheet overnight no need to yolo into weeklies and lose money being right too early even longer dated puts could expire worthless let s see if the stock holds up better than the teflon tl dr stock is ripping earnings estimates are getting slashed margins are compressing customers are pissed management is cooking chicken on a glorified george foreman grill and cramer is bullish puts on burritos calls on wendy s employment applications if i m wrong,0.9948,positive
 2026-12-11 00:37:38+00:00,,nan,0.0,neutral
 2026-12-11 00:16:35+00:00,"I don’t understand how people haven’t understood what is happening currently. The market is pricing in the fact NVDA guidance isn’t going to happen.
 
@@ -831,41 +825,3 @@ Which broker are you using, what's your biggest complaint about it, and which on
 2026-12-10 11:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yhg2xk),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
 2026-12-10 09:47:16+00:00,,nan,0.0,neutral
 2026-12-10 08:22:39+00:00,Pretty much my entire savings. Wish me luck. ,pretty much my entire savings wish me luck,0.836,positive
-2026-12-10 00:48:09+00:00,"Somehow one of the biggest stories today slipped under the radar. The labor department is opening the door for 401Ks to become the new dumping ground for private credit.
-
-Anyone following private credit knows these funds are already having redemption issues. Every quarter we're seeing more and more big funds cap redemptions and if you ask for your money back they are essentially putting you in a timeout lol 
-
-So what's the solution?
-
-Let's open up the garbage to America's retirement funds and 401Ks.
-
-They're allowing this shit into target date funds which millions of Americans are automatically enrolled in through their employers. And just to make things even better, they're giving fund managers legal protection if things go south. 😂
-
-This might be the biggest exit liquidity operation of our lifetime!",somehow one of the biggest stories today slipped under the radar the labor department is opening the door for ks to become the new dumping ground for private credit anyone following private credit knows these funds are already having redemption issues every quarter we re seeing more and more big funds cap redemptions and if you ask for your money back they are essentially putting you in a timeout lol so what s the solution let s open up the garbage to america s retirement funds and ks they re allowing this shit into target date funds which millions of americans are automatically enrolled in through their employers and just to make things even better they re giving fund managers legal protection if things go south this might be the biggest exit liquidity operation of our lifetime,0.8322,positive
-2026-12-10 00:17:04+00:00,,nan,0.0,neutral
-2026-12-09 21:47:17+00:00,,nan,0.0,neutral
-2026-12-09 21:44:16+00:00,,nan,0.0,neutral
-2026-12-09 21:19:47+00:00,,nan,0.0,neutral
-2026-12-09 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yh0tbs),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-09 19:04:46+00:00,,nan,0.0,neutral
-2026-12-09 19:02:31+00:00,,nan,0.0,neutral
-2026-12-09 18:45:25+00:00,,nan,0.0,neutral
-2026-12-09 12:50:25+00:00,,nan,0.0,neutral
-2026-12-09 11:52:18+00:00,,nan,0.0,neutral
-2026-12-09 11:28:03+00:00,"Institutions seem terrified of the events unfolding lately. 
-
-Are they wrong to be scared?
-
-Opportunity for buying the dip or is this catching a falling knife?
-
-What's WSB's take?",institutions seem terrified of the events unfolding lately are they wrong to be scared opportunity for buying the dip or is this catching a falling knife what s wsb s take,-0.8316,negative
-2026-12-09 11:20:10+00:00,"Meet Rambo. He's unemployed, has zero financial knowledge, owns no stocks and somehow has a better portfolio performance than me this year.
-
-Made him a little red headband because at least someone needs to look prepared for this market.
-
-He's officially my new financial advisor.
-
-https://preview.redd.it/pftqa9z3qi6i1.png?width=1254&format=png&auto=webp&s=63486c87d7f58c63d451d8a98f26ae47d5b55f21
-
-",meet rambo he s unemployed has zero financial knowledge owns no stocks and somehow has a better portfolio performance than me this year made him a little red headband because at least someone needs to look prepared for this market he s officially my new financial advisor,0.3818,positive
-2026-12-09 11:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ygnf4v),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative

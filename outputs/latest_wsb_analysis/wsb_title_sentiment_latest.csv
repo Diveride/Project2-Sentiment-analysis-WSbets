@@ -1,6 +1,20 @@
 created_utc,title,clean_title,title_sentiment,title_label
-2026-12-16 09:27:03+00:00,This is reasonable…,this is reasonable,0.0,neutral
-2026-12-16 06:44:37+00:00,No 'fish head' wife. JPMorgan 'sex slave' Chirayu Rana admits that's he's never been married in new court documents.,no fish head wife jpmorgan sex slave chirayu rana admits that s he s never been married in new court documents,0.0,neutral
+2026-12-17 01:31:06+00:00,Time for Puts,time for puts,0.0,neutral
+2026-12-16 22:40:37+00:00,ANT's current lead is solely due to Claude's coding performance,ant s current lead is solely due to claude s coding performance,0.0,neutral
+2026-12-16 22:14:27+00:00,"All my coworkers hate me, but my calls went ITM!",all my coworkers hate me but my calls went itm,-0.3291,negative
+2026-12-16 21:00:37+00:00,"What Are Your Moves Tomorrow, December 17, 2026",what are your moves tomorrow december,0.0,neutral
+2026-12-16 20:57:48+00:00,Apple announces $8.5 billion deal with Micron for memory,apple announces billion deal with micron for memory,0.0,neutral
+2026-12-16 20:03:28+00:00,Why is Lattice Semiconductor (LSCC)'s valuation so absurd?,why is lattice semiconductor lscc s valuation so absurd,0.0,neutral
+2026-12-16 19:59:03+00:00,Why does Anthropic need $17 Billion debt if they just raised $100bn and has $100bn cash,why does anthropic need billion debt if they just raised bn and has bn cash,-0.3612,negative
+2026-12-16 18:19:29+00:00,Anthropic valuation,anthropic valuation,0.0,neutral
+2026-12-16 18:15:00+00:00,Defensive Generals Short CLOSED,defensive generals short closed,0.0258,neutral
+2026-12-16 17:18:49+00:00,Anthropic in talks to buy $17 billion in Nvidia chips,anthropic in talks to buy billion in nvidia chips,0.0,neutral
+2026-12-16 15:28:43+00:00,FCC Approves Rocket Lab’s Acquisition of Iridium,fcc approves rocket lab s acquisition of iridium,0.4019,positive
+2026-12-16 14:24:37+00:00,GRAIL ($GRAL) Receives FDA Approval for First Blood Test That Screens for 100 Cancer Types,grail gral receives fda approval for first blood test that screens for cancer types,-0.3182,negative
+2026-12-16 14:23:28+00:00,Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round,ramp hits billion valuation in coatue led funding round,0.0,neutral
+2026-12-16 14:13:03+00:00,(Associated Press @ G20 Summit) Xi says Trump told him US could export more computing chips to China,associated press g summit xi says trump told him us could export more computing chips to china,0.0,neutral
+2026-12-16 11:38:36+00:00,Has Santa stopped coming to Wall Street? 🎅,has santa stopped coming to wall street,-0.2263,negative
+2026-12-16 11:00:37+00:00,"Daily Discussion Thread for December 16, 2026",daily discussion thread for december,0.0,neutral
 2026-12-16 05:57:00+00:00,"New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",new york ag probes nvidia board s knowledge of huang affairs customer dealings wsj reports,0.0,neutral
 2026-12-16 05:21:44+00:00,"“Call or Put, either way we lose”",call or put either way we lose,-0.4019,negative
 2026-12-16 04:24:37+00:00,Jensen admitted to more affair with foreign women,jensen admitted to more affair with foreign women,0.1027,positive
@@ -88,7 +102,6 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-11 05:31:05+00:00,Me go short,me go short,0.0,neutral
 2026-12-11 05:05:41+00:00,WTF 😳,wtf,-0.5859,negative
 2026-12-11 04:52:09+00:00,"Everyone is blaming the Fed for Today’s red candles, while completely ignoring the time bomb in Nvidia's delayed 10-Q",everyone is blaming the fed for today s red candles while completely ignoring the time bomb in nvidia s delayed q,-0.8832,negative
-2026-12-11 04:41:50+00:00,"$CMG – Chipotle is cooked, and so is your chicken.",cmg chipotle is cooked and so is your chicken,0.0,neutral
 2026-12-11 00:37:38+00:00,Novo to invest over $260 million in UK obesity and diabetes research,novo to invest over million in uk obesity and diabetes research,0.0,neutral
 2026-12-11 00:16:35+00:00,"This semi cycle is over, get over it",this semi cycle is over get over it,0.0,neutral
 2026-12-10 23:38:41+00:00,Ryan Cohen Just Put Up A New eBay Listing!!!,ryan cohen just put up a new ebay listing,0.0,neutral
@@ -108,17 +121,3 @@ created_utc,title,clean_title,title_sentiment,title_label
 2026-12-10 11:00:38+00:00,"Daily Discussion Thread for December 10, 2026",daily discussion thread for december,0.0,neutral
 2026-12-10 09:47:16+00:00,"Exclusive-DeepSeek weighs $250 billion IPO valuation, filing by early February, people say",exclusive deepseek weighs billion ipo valuation filing by early february people say,0.128,positive
 2026-12-10 08:22:39+00:00,I full ported $AMC.,i full ported amc,0.0,neutral
-2026-12-10 00:48:09+00:00,401K holders officially entered the chat as the next generation of bagholders.,k holders officially entered the chat as the next generation of bagholders,0.0,neutral
-2026-12-10 00:17:04+00:00,Nvidia warns Taiwan export review involving one customer could bring material fines,nvidia warns taiwan export review involving one customer could bring material fines,-0.1027,negative
-2026-12-09 21:47:17+00:00,Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%,broadcom beats on earnings and issues strong guidance as ai chip sales soar,0.5106,positive
-2026-12-09 21:44:16+00:00,Nvidia (NVDA) files 10-Q,nvidia nvda files q,0.0,neutral
-2026-12-09 21:19:47+00:00,this is how you know you had a good trading session,this is how you know you had a good trading session,0.4404,positive
-2026-12-09 21:00:37+00:00,"What Are Your Moves Tomorrow, December 10, 2026",what are your moves tomorrow december,0.0,neutral
-2026-12-09 19:04:46+00:00,Fed Approves Rate Hike,fed approves rate hike,0.4019,positive
-2026-12-09 19:02:31+00:00,Federal Reserve issues FOMC statement,federal reserve issues fomc statement,0.0,neutral
-2026-12-09 18:45:25+00:00,GameStop exits its entire bitcoin position at nearly 20% below purchase price,gamestop exits its entire bitcoin position at nearly below purchase price,0.0,neutral
-2026-12-09 12:50:25+00:00,S&P 500 investors acting like it's 1929 because we're only up 6% this year instead of 20%,s p investors acting like it s because we re only up this year instead of,0.3612,positive
-2026-12-09 11:52:18+00:00,"Spotify to cut 5% of its workforce, sees more reductions in 2027",spotify to cut of its workforce sees more reductions in,-0.2732,negative
-2026-12-09 11:28:03+00:00,NVDA - how it's going,nvda how it s going,0.0,neutral
-2026-12-09 11:20:10+00:00,My Chihuahua is handling the bear market better than I am.,my chihuahua is handling the bear market better than i am,0.4404,positive
-2026-12-09 11:00:38+00:00,"Daily Discussion Thread for December 9, 2026",daily discussion thread for december,0.0,neutral
