@@ -1,4 +1,258 @@
 created_utc,body,clean_body,body_sentiment,body_label
+2026-12-19 21:29:06+00:00,"I use WeBull for charts and just noticed that certain tickers are now displaying ""Wknd"" activity.
+
+In my screenshot, NVDA and PLTR have it under the share price.
+
+Just wondering what this is about...?",i use webull for charts and just noticed that certain tickers are now displaying wknd activity in my screenshot nvda and pltr have it under the share price just wondering what this is about,0.5106,positive
+2026-12-19 20:46:20+00:00,,nan,0.0,neutral
+2026-12-19 17:48:50+00:00,"S&P 500 sector weightings (2007 → 2026)
+
+* Information Technology: 14.27% → 35.64% 
+* Financials: 17.00% → 12.29% 
+* Health Care: 11.97% → 10.33% 
+* Consumer Discretionary: 5.49% → 9.68% 
+* Communication Services: 7.87% → 9.38% 
+* Industrials: 11.82% → 8.36% 
+* Consumer Staples: 10.59% → 5.14% 
+* Energy: 12.86% → 3.42% 
+* Utilities: 3.61% → 2.13% 
+* Real Estate: 1.15% → 1.93% 
+* Materials: 3.38% → 1.69% 
+
+Tech now makes up nearly 36% of the S&P500. when looking at 2007, and really most years, the stock market sector weightings were usually pretty well diversified, expect for some years decades ago when oil was hot and Energy made up over 30%. ",s p sector weightings information technology financials health care consumer discretionary communication services industrials consumer staples energy utilities real estate materials tech now makes up nearly of the s p when looking at and really most years the stock market sector weightings were usually pretty well diversified expect for some years decades ago when oil was hot and energy made up over,0.8934,positive
+2026-12-19 14:42:34+00:00,"I believe SOFI can see an upside of 50%+ over the next 12 months.  
+The stock has really taken a hammering from its ATH of \~$33 (around 60%) and sits at $13 the time I'm writing this. The business itself is expanding into broader markets (home loans, banking, investing and credit cards) not to mention they also provide fintech infrastructure for other businesses. Their bank charter that they had from 2022 also strengthens their position since they can use customer deposits to lend.
+
+This is just a surface level overview, theres still some numbers that really convinced me, in Q3 26 they made a record net revenue of $1.4B, had a net income of $241 million AND management raised their full year outlook.  
+This initial outlook reads an adjusted $6.4B net revenue, $2.24B EBITDA and an EPS of $0.90, thats the number I am focusing on, EPS. Assuming SoFi does achieve an EPS of $0.90 which is in line with analyst estimates, and lets say SoFi gets handed a 22 P/E (which is conservative since its 10% below historical average) that gets me to an implied share price of $19.80.
+
+If you are REALLY optimistic, imagine SoFi actually achieved an EPS of $1.10, investors then are willing to pay a higher P/E of 25, we'd be looking at an implied share price of $27.50. Personally I think we will see something between that $0.90 and $1.10 EPS being achieved.
+
+Another scenario though, SoFi hands out high risk loans, if unemployment rises things might not go as well as expected, so what if EPS comes in at $0.80, and the stock trades at an even lower multiple of say 18P/E, you would still get an implied share price of $14.40, which is still above today's price. I will be watching out for credit quality, SoFi still hands out unsecured personal loans which can get ugly if the economy isn't too hot.
+
+TLDR
+
+SoFi is undervalued, atleast thats what the forecasts say.",i believe sofi can see an upside of over the next months the stock has really taken a hammering from its ath of around and sits at the time i m writing this the business itself is expanding into broader markets home loans banking investing and credit cards not to mention they also provide fintech infrastructure for other businesses their bank charter that they had from also strengthens their position since they can use customer deposits to lend this is just a surface level overview theres still some numbers that really convinced me in q they made a record net revenue of b had a net income of million and management raised their full year outlook this initial outlook reads an adjusted b net revenue b ebitda and an eps of thats the number i am focusing on eps assuming sofi does achieve an eps of which is in line with analyst estimates and lets say sofi gets handed a p e which is conservative since its below historical average that gets me to an implied share price of if you are really optimistic imagine sofi actually achieved an eps of investors then are willing to pay a higher p e of we d be looking at an implied share price of personally i think we will see something between that and eps being achieved another scenario though sofi hands out high risk loans if unemployment rises things might not go as well as expected so what if eps comes in at and the stock trades at an even lower multiple of say p e you would still get an implied share price of which is still above today s price i will be watching out for credit quality sofi still hands out unsecured personal loans which can get ugly if the economy isn t too hot tldr sofi is undervalued atleast thats what the forecasts say,0.6566,positive
+2026-12-19 14:25:24+00:00,"I have a reasonable belief that $ANT will have a 13T market cap by the end of next year.
+
+Now, this implies that Anthropic will be 2-3x larger than the entire 2030 enterprise AI is projected to be, and the highest current 12-month price target is **$300, set by Arete Research with an implied market cap \~$4T.**
+
+Where it's stated ""***Evolves into a Microsoft/NVIDEA-scale platform***"".
+
+Now, let me touch on this.
+
+ANT's implied gross margin (cost of revenue only) went from a negative -94.8% in FY2024 to a positive \~85.5% 9M 2026.
+
+To put this into perspective, NVDA's gross margin is \~75%.
+
+Yeah, but you can't compare a debt driven company against NVDA who's chips power AI, right?
+
+See, that's the thing: creating these AI models can be \~**10x more profitable than creating the chips they run on.**
+
+ANT spent **$18.8B on compute and infrastructure in the first 9 months of 2026, while the actual cost of revenue was \~$4.8B.**
+
+Where the fuck did the other $14B go?
+
+***Training, research, internal workloads, etc.***
+
+Obviously, these are still expenses, and before someone tells me I don't understand financial statements, I'm aware that ANT isn't pocketing 85.5% of its revenue.
+
+However, the economics behind actually providing the product to paying customers are considerably better than I think most people realise.
+
+In the first 9 months of 2026, revenue increased \~1,206% YoY while compute and infrastructure expenses increased \~329%.
+
+Let that sink in for a second. (It's fucking insane I know, and I'm retarded, and even I can understand how insane this is).
+
+Everyone and there nan knows what ChatGPT is. Ask the average person walking down the street what Claude is, and they will probably tell you it's some French baguette.
+
+Yet, according to Menlo Ventures, enterprise LLM API spending is currently distributed as follows.
+
+1. Anthropic **55%, previously 40%**
+2. *OpenAI* ***31%, previously 27%***
+3. *Google* ***9%, previously 21%***
+
+Coding alone accounts for \~$34B of enterprise AI application spending.
+
+You can probably see where I'm going with this. Anyway...
+
+ANT's net revenue retention as of September 2026 was approximately **900%.**
+
+Yes, 900%.
+
+They went from having just over 950 customers generating at least $100k in trailing 12-month revenue to over 11,900 in a year.
+
+Existing customers are spending considerably more money, while the number of large customers is increasing at an absurd rate.
+
+Whether they can maintain anything remotely close to this is another question.
+
+Now, for some tinfoil >:)
+
+Five years ago, if I told you a company that makes virtual fucking bots would be worth $2T shortly after its IPO, you'd probably have told me to lay off whatever the fuck I was smoking.
+
+***Now, something I don't think many people can actually comprehend, myself included, is the rate at which AI is improving.***
+
+Especially when you take into consideration that **AI is actively helping develop AI (which majorly plays into my thesis).**
+
+Anthropic released some interesting information on December 15th.
+
+* Claude agents author over 90% of changes merged into Anthropic's main codebase.
+* Claude went from leading under 1% of their AI R&D in February to 26% in August (absolutely insane rate of scale)
+* Their measured rate of capability improvement has more than doubled since late 2025.
+* Agent working hours increased approximately 500x
+
+Now, what happens when that 26% becomes 50%?
+
+What happens when it becomes 80%?
+
+What happens when the models responsible for developing the next generation of models are considerably more intelligent and efficient than the models that developed them?
+
+***>>This is referred to as recursive self-improvement.<<***
+
+I believe we're approaching a point where our current expectations for technological development could be hilariously fucking wrong.
+
+And the part that's insane to me is that Anthropic gets to use its own product to improve its own product, which it can then sell to other companies to improve their products.
+
+READ THAT AGAIN. IT'S FUCKING RETARDED I KNOW
+
+***Now, let me give you a question to answer yourself.***
+
+**How much is the ability to automate even a fraction of the world's knowledge work actually worth?**
+
+I work in AI myself; now, that doesn't mean I have special knowledge or some insider bullshit; I have just had the pleasure of seeing how sector-wide AI research is going.
+
+Software engineering, financial services, healthcare, pharmaceutical research, manufacturing, customer services, legal services, literally everything you can fucking think of.
+
+# So, where did I pull $13T from??
+
+Partially, my ass, obviously...
+
+Let's look at their quarterly revenue.
+
+|Quarter|Revenue|
+|:-|:-|
+||
+|Q1 2025|$400M|
+|Q2 2025|$800M|
+|Q3 2025|$1.4B|
+|Q4 2025|$2B|
+|Q1 2026|$4.7B|
+|Q2 2026|$11.6B|
+|Q3 2026|$17B|
+
+You see that??
+
+An increase of **$10B in a single fucking month.**
+
+**A SINGLE FUCKING MONTH. -**
+
+That's approximately **14% MoM.**
+
+As of October 31st, Anthropic's annualised revenue run rate was \~$81B.
+
+Now, hypothetically, if we were to compound that $81B at various monthly growth rates until December 2027, we'd have the following.
+
+|Monthly growth|December 2027 annualised revenue|
+|:-|:-|
+||
+|5%|$160B|
+|8%|$238B|
+|10%|$308B|
+|12%|$396B|
+|14%|$507B|
+|16%|$648B|
+|18%|$822B|
+|20%|$1.04T|
+
+Before anyone starts crying, yes, I'm aware annualised revenue isn't actual recognised annual revenue.
+
+I'm also aware that maintaining 14% monthly growth as a company of this size would be absolutely fucking ridiculous.
+
+***That's literally my thesis.***
+
+At a \~$2.1T market cap against October's $81B annualised revenue, ANT is trading at approximately 26x that run rate.
+
+Assuming the market continues pricing ANT at a similar multiple:
+
+**$507B × 26 = $13.18T.**
+
+Now, if you believe revenue growth will fall off a fucking cliff, or that the market will stop assigning ANT such a high multiple, then obviously you'll think I'm retarded (I am).
+
+Now, what works against my thesis??
+
+# Bear case
+
+* The market decides that paying 26x annualised revenue for a company is fucking stupid.
+* I'm retarded
+
+# TLDR
+
+I believe people are severely underestimating the rate at which AI will develop throughout 2027, the amount of money enterprises will be willing to spend on it, and the potential for AI to accelerate its own development.
+
+I believe Anthropic is exceptionally well positioned to capitalise on all three.
+
+I also believe that, similar to TSLA, the market could continue assigning ANT a ridiculous valuation based on future potential.
+
+**Price prediction for EOY 2027 is around $950–$1,000.**
+
+**with an Implied market cap of $13–13.7T, assuming minimal dilution.**
+
+**Big one: minimal dilution. Please lord Dario, don't fuck me :blush\_emoji:**
+
+My position is \~ 23 shares of 3ANT, a 3x daily leveraged Anthropic ETP listed on the LSE.
+
+I will be increasing my position; I will be tripling it on Monday LSE open.
+
+Yes it's not much, but I'm not a complete degenerate like some of you retards (I lied, I am).
+
+You are ***not*** welcome to poke holes in my thesis; I will stay delusional until I am rich.
+
+(This will literally just pay for me to go to Japan, indefinitely.)
+
+Thanks, regards, BandicootFormer3045 OUT!! (That sounded good in my head; I hope it sounds good in yours too).
+
+**P.S. One last note: I believe analyst ratings are forced to be conservative, as otherwise they could lose all credibility. I.e. goldman isn't going to put a $1000 price target as they would get laughed off the face of the earth, but I personally aren't considered cool, so I can give it a $1000 price target.**
+
+^(Repost with position - I imagine my post was removed because someone really wanted to see my \~£200 position lmfaoooooo)
+
+^(Will be adding another £500 to my position on Monday, to put my money where my mouth is.) 
+
+^(Will update once done.) 
+
+https://preview.redd.it/au8237gwzi8i1.png?width=296&format=png&auto=webp&s=668121137e7c0978e5680fdf12f7fe4d2bbaa38b
+
+",i have a reasonable belief that ant will have a t market cap by the end of next year now this implies that anthropic will be x larger than the entire enterprise ai is projected to be and the highest current month price target is set by arete research with an implied market cap t where it s stated evolves into a microsoft nvidea scale platform now let me touch on this ant s implied gross margin cost of revenue only went from a negative in fy to a positive m to put this into perspective nvda s gross margin is yeah but you can t compare a debt driven company against nvda who s chips power ai right see that s the thing creating these ai models can be x more profitable than creating the chips they run on ant spent b on compute and infrastructure in the first months of while the actual cost of revenue was b where the fuck did the other b go training research internal workloads etc obviously these are still expenses and before someone tells me i don t understand financial statements i m aware that ant isn t pocketing of its revenue however the economics behind actually providing the product to paying customers are considerably better than i think most people realise in the first months of revenue increased yoy while compute and infrastructure expenses increased let that sink in for a second it s fucking insane i know and i m retarded and even i can understand how insane this is everyone and there nan knows what chatgpt is ask the average person walking down the street what claude is and they will probably tell you it s some french baguette yet according to menlo ventures enterprise llm api spending is currently distributed as follows anthropic previously openai previously google previously coding alone accounts for b of enterprise ai application spending you can probably see where i m going with this anyway ant s net revenue retention as of september was approximately yes they went from having just over customers generating at least k in trailing month revenue to over in a year existing customers are spending considerably more money while the number of large customers is increasing at an absurd rate whether they can maintain anything remotely close to this is another question now for some tinfoil five years ago if i told you a company that makes virtual fucking bots would be worth t shortly after its ipo you d probably have told me to lay off whatever the fuck i was smoking now something i don t think many people can actually comprehend myself included is the rate at which ai is improving especially when you take into consideration that ai is actively helping develop ai which majorly plays into my thesis anthropic released some interesting information on december th claude agents author over of changes merged into anthropic s main codebase claude went from leading under of their ai r d in february to in august absolutely insane rate of scale their measured rate of capability improvement has more than doubled since late agent working hours increased approximately x now what happens when that becomes what happens when it becomes what happens when the models responsible for developing the next generation of models are considerably more intelligent and efficient than the models that developed them this is referred to as recursive self improvement i believe we re approaching a point where our current expectations for technological development could be hilariously fucking wrong and the part that s insane to me is that anthropic gets to use its own product to improve its own product which it can then sell to other companies to improve their products read that again it s fucking retarded i know now let me give you a question to answer yourself how much is the ability to automate even a fraction of the world s knowledge work actually worth i work in ai myself now that doesn t mean i have special knowledge or some insider bullshit i have just had the pleasure of seeing how sector wide ai research is going software engineering financial services healthcare pharmaceutical research manufacturing customer services legal services literally everything you can fucking think of so where did i pull t from partially my ass obviously let s look at their quarterly revenue quarter revenue q m q m q b q b q b q b q b you see that an increase of b in a single fucking month a single fucking month that s approximately mom as of october st anthropic s annualised revenue run rate was b now hypothetically if we were to compound that b at various monthly growth rates until december we d have the following monthly growth december annualised revenue b b b b b b b t before anyone starts crying yes i m aware annualised revenue isn t actual recognised annual revenue i m also aware that maintaining monthly growth as a company of this size would be absolutely fucking ridiculous that s literally my thesis at a t market cap against october s b annualised revenue ant is trading at approximately x that run rate assuming the market continues pricing ant at a similar multiple b t now if you believe revenue growth will fall off a fucking cliff or that the market will stop assigning ant such a high multiple then obviously you ll think i m retarded i am now what works against my thesis bear case the market decides that paying x annualised revenue for a company is fucking stupid i m retarded tldr i believe people are severely underestimating the rate at which ai will develop throughout the amount of money enterprises will be willing to spend on it and the potential for ai to accelerate its own development i believe anthropic is exceptionally well positioned to capitalise on all three i also believe that similar to tsla the market could continue assigning ant a ridiculous valuation based on future potential price prediction for eoy is around with an implied market cap of t assuming minimal dilution big one minimal dilution please lord dario don t fuck me blush emoji my position is shares of ant a x daily leveraged anthropic etp listed on the lse i will be increasing my position i will be tripling it on monday lse open yes it s not much but i m not a complete degenerate like some of you retards i lied i am you are not welcome to poke holes in my thesis i will stay delusional until i am rich this will literally just pay for me to go to japan indefinitely thanks regards bandicootformer out that sounded good in my head i hope it sounds good in yours too p s one last note i believe analyst ratings are forced to be conservative as otherwise they could lose all credibility i e goldman isn t going to put a price target as they would get laughed off the face of the earth but i personally aren t considered cool so i can give it a price target repost with position i imagine my post was removed because someone really wanted to see my position lmfaoooooo will be adding another to my position on monday to put my money where my mouth is will update once done,0.9764,positive
+2026-12-19 02:08:04+00:00,"Bought and sold Tesla stocks in a week! I think this is my last trade to end off a great year! Thanks if anyone was here to witness my McDonald’s stock adventure, that was probably the craziest part of the year. ",bought and sold tesla stocks in a week i think this is my last trade to end off a great year thanks if anyone was here to witness my mcdonald s stock adventure that was probably the craziest part of the year,0.8442,positive
+2026-12-19 01:26:56+00:00,"Posted a few times this year about having a pretty solid blue chip portfolio and dipping into margin and scalping share of MU/SNDK/SKHY.
+
+https://www.reddit.com/r/wallstreetbets/s/qG2adpvt8r
+
+https://www.reddit.com/r/wallstreetbets/s/GwxqjWep4X
+
+I built up this portfolio of $700k using minimal leverage and just letting compounding do it's thing for the past 15 years. 
+
+After going full regard for 3 months straight (and trading in the middle of night on the Kospi ) I realized $550k in profit in about 3 months from July to September 
+
+ $1.3 mil 🚀 
+
+Posted my success here and most of you told me to stop while I was ahead. I said no and kept going. October rolled around and I got absolutely destroyed. IBKR liquidated my portfolio day and day out. Tried to double down and lost more and more. Didn't put a stop loss on my 13,000 shares of SNXX and it dropped from $13.50 to $3.00. Lost my entire company ESPP that I built up over the past 15 years
+
+November was even more brutal and I lost $60k one day trying to do 0dte  QQQ options. 
+
+On Monday my account was sitting at $265k. Feeling like an absolute failure, I sold off the bulk of my remaining blue chips (surprisingly weren't that beat up from ATHs) and was ready to move everything into cash.
+
+I decided to do one last yolo on NVDA and SNDK call options on Wednesday and made $75k
+
+Doubled down on Thursday with QQQ, MU and NVDA and made $127k
+
+Today did a whopping 575 trades scalping NVDA and MU made another $118k
+
+All together my portfolio is sitting at $623k which is far cry from the $1.3 mil  ATH but an insane improvement from 4 days ago
+
+Taking the bulk out and keeping it as cash and will continue to gamble the rest. If I learned anything is that I never thought I would actually lose and never set a limit. Stocks only go up right? 
+
+My advice, keep your blue chips away from your gambling and seperate accounts.  
+
+See you Monday ",posted a few times this year about having a pretty solid blue chip portfolio and dipping into margin and scalping share of mu sndk skhy i built up this portfolio of k using minimal leverage and just letting compounding do it s thing for the past years after going full regard for months straight and trading in the middle of night on the kospi i realized k in profit in about months from july to september mil posted my success here and most of you told me to stop while i was ahead i said no and kept going october rolled around and i got absolutely destroyed ibkr liquidated my portfolio day and day out tried to double down and lost more and more didn t put a stop loss on my shares of snxx and it dropped from to lost my entire company espp that i built up over the past years november was even more brutal and i lost k one day trying to do dte qqq options on monday my account was sitting at k feeling like an absolute failure i sold off the bulk of my remaining blue chips surprisingly weren t that beat up from aths and was ready to move everything into cash i decided to do one last yolo on nvda and sndk call options on wednesday and made k doubled down on thursday with qqq mu and nvda and made k today did a whopping trades scalping nvda and mu made another k all together my portfolio is sitting at k which is far cry from the mil ath but an insane improvement from days ago taking the bulk out and keeping it as cash and will continue to gamble the rest if i learned anything is that i never thought i would actually lose and never set a limit stocks only go up right my advice keep your blue chips away from your gambling and seperate accounts see you monday,-0.659,negative
 2026-12-19 00:00:30+00:00,,nan,0.0,neutral
 2026-12-18 23:22:06+00:00,"okay, this might be the most degenerate play you will ever see someone doing here.
 
@@ -7,31 +261,7 @@ Might be super cooked next week but you know the WSB practice. You gotta go craz
 For too many of you being too pussy about buying puts for Anthropic. Watch and learn
 
 Set urself a reminder and let’s talk again on Monday!",okay this might be the most degenerate play you will ever see someone doing here might be super cooked next week but you know the wsb practice you gotta go crazy once in a lifetime for too many of you being too pussy about buying puts for anthropic watch and learn set urself a reminder and let s talk again on monday,0.1628,positive
-2026-12-18 22:11:18+00:00,"europoor, in at €129, somehow up 12% (pic 2)
-
-numbers (usd, yahoo/nasdaq):
-
-\- ipo $83 → low $73.85 → $155.07 close today  
-\- first big unlock this week, new high anyway  
-\- joins nasdaq 100 monday  
-\- jpm est. $18B+ index buying
-
-bear case, before you type it:
-
-\- another unlock jan 5  
-\- spacex dumped \~7% on its index day  
-\- still loses money
-
-imo still the AI trade.  
-or i'm your exit liquidity.  
-find out monday.
-
-positions: ANT shares, €129.31 avg",europoor in at somehow up pic numbers usd yahoo nasdaq ipo low close today first big unlock this week new high anyway joins nasdaq monday jpm est b index buying bear case before you type it another unlock jan spacex dumped on its index day still loses money imo still the ai trade or i m your exit liquidity find out monday positions ant shares avg,-0.5994,negative
-2026-12-18 22:07:04+00:00,"One more Jensen case? 
-
-Spotted in a popular Kebab in Berlin",one more jensen case spotted in a popular kebab in berlin,0.4215,positive
 2026-12-18 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo670q),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-18 20:05:27+00:00,,nan,0.0,neutral
 2026-12-18 18:50:49+00:00,Pretty risky trade but honestly it’s beyond me how this unprofitable company is climbing everyday and is worth 2T.,pretty risky trade but honestly it s beyond me how this unprofitable company is climbing everyday and is worth t,0.7935,positive
 2026-12-18 18:37:28+00:00,"**$OPEN up 11% today. Don't miss your chance** 
 
@@ -517,123 +747,3 @@ Realistically, Costco belongs closer to $250\~300. Once sentiment cracks, this t
 
 P.S: I loved Costco, my sentiment cracked when I saw it hit $1k 🤣. $600 was fine albeit excessive but this is full regards.",market saturation they ve already locked down of the best suburban spots fighting zipf s law from here gets a lot harder international limits overseas expansion isn t going to move the needle like the u s market does america will always be the real profit engine pure sentiment at these levels the price is running on vibes and momentum not fundamentals walmart has the edge walmart has a massive dataset to profile customers and beat them on efficiency thin margins we re talking margins there s zero room for error valuation is a joke a stock for selling groceries rate pressure with rates elevated risk free treasuries are competing directly with the return people expect here realistically costco belongs closer to once sentiment cracks this thing is done p s i loved costco my sentiment cracked when i saw it hit k was fine albeit excessive but this is full regards,0.81,positive
 2026-12-13 00:13:59+00:00,,nan,0.0,neutral
-2026-12-12 23:27:42+00:00,"  
-Following up on this post: [https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb\_100k\_0dte\_mother/](https://www.reddit.com/r/wallstreetbets/comments/1yieizw/rklb_100k_0dte_mother/)
-
-**-$50,468.96 Loss, Please** **form an orderly queue and take turns throwing your rotten tomatoes. No pushing, shoving, or cutting in line. Theres plenty of time for everyone.**
-
-Adding insult to injury, MMs literally spit on the position. The literal second the position was closed, they formed the biggest greenest volume dildo of around 2.3M if Im not mistaken… The remaining position could’ve closed with slight gains(The 735 that werent liquidated).
-
-At one point, the position was $50K in the green, but greed and degeneracy are among the worst destructive traits in human nature… Never ever buy 0DTEs even if you’re regarded…That being said, Monday will have an $NVDA YOLO sequel.",following up on this post loss please form an orderly queue and take turns throwing your rotten tomatoes no pushing shoving or cutting in line theres plenty of time for everyone adding insult to injury mms literally spit on the position the literal second the position was closed they formed the biggest greenest volume dildo of around m if im not mistaken the remaining position could ve closed with slight gains the that werent liquidated at one point the position was k in the green but greed and degeneracy are among the worst destructive traits in human nature never ever buy dtes even if you re regarded that being said monday will have an nvda yolo sequel,-0.9574,negative
-2026-12-12 19:57:03+00:00,For ths dude who posted a log scale from the 1900s here's what the log chart actually looks like since the advent of QE. We are now right on the mean.,for ths dude who posted a log scale from the s here s what the log chart actually looks like since the advent of qe we are now right on the mean,0.3612,positive
-2026-12-12 19:07:44+00:00,"I checked the options chain out of curiosity. Almost 27k contracts traded on the $634 puts expiring 12/18 against just 1,342 OI.  
-What I also found interesting is that they apparently paid above the ask. Guess they really wanted those fucking puts.
-
-Could be a hedge, but the timing caught my attention, especially with ORCL and MU earnings coming up next week.
-
-Anyone actually expecting a recovery next week? Or are we calling every leg down a buying opportunity until there’s nothing left to buy with?",i checked the options chain out of curiosity almost k contracts traded on the puts expiring against just oi what i also found interesting is that they apparently paid above the ask guess they really wanted those fucking puts could be a hedge but the timing caught my attention especially with orcl and mu earnings coming up next week anyone actually expecting a recovery next week or are we calling every leg down a buying opportunity until there s nothing left to buy with,0.6757,positive
-2026-12-12 14:48:56+00:00,"I mean, strongest the business has ever been, can’t go belly up, surely. Raised guidance on last earnings call. Maximum FUD. 
-
-In 1003 shares at price $36.96. ",i mean strongest the business has ever been can t go belly up surely raised guidance on last earnings call maximum fud in shares at price,0.7096,positive
-2026-12-12 13:14:44+00:00,,nan,0.0,neutral
-2026-12-12 08:07:14+00:00,"I’m pivoting my entire strategy... You see an auditor resignation, you buy puts. It’s that simple. We’ve seen it with $NVDA, Neometals, $NUBI, and the absolute mess at Grid AI, and we’ve seen the chaos it causes when the big firms pull the plug.
-
-Auditors don't resign because of a 'misunderstanding.' They resign because the accountants don't want to get dragged into the SEC investigation when the balance sheet implodes. 
-
-at this point, their resignation seems like flashing 'GET OUT NOW.'
-
-I’m officially adding 'Auditor Rotation' to my list of red flags alongside 'CEO selling everything' and 'delayed 10-Q.' My portfolio is already bleeding but if my application for omnibus custody is aproved, i should have enough funds to short the market
-
-Who’s next on the chopping block?",i m pivoting my entire strategy you see an auditor resignation you buy puts it s that simple we ve seen it with nvda neometals nubi and the absolute mess at grid ai and we ve seen the chaos it causes when the big firms pull the plug auditors don t resign because of a misunderstanding they resign because the accountants don t want to get dragged into the sec investigation when the balance sheet implodes at this point their resignation seems like flashing get out now i m officially adding auditor rotation to my list of red flags alongside ceo selling everything and delayed q my portfolio is already bleeding but if my application for omnibus custody is aproved i should have enough funds to short the market who s next on the chopping block,-0.9022,negative
-2026-12-12 05:36:35+00:00,"NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Nasdaq(Nasdaq: NDAQ) today announced the results of the annual reconstitution of the Nasdaq-100 Index® (NDX®), which will become effective prior to market open on Monday, December 21, 2026.
-
-The following five companies will be added to the index: Anthropic, PBC (Nasdaq: ANT), General Motors Company (Nasdaq: GM), Hilton Worldwide Holdings Inc. (Nasdaq: HLT), Kimberly-Clark Corporation (Nasdaq: KMB) and Medline Inc. (Nasdaq: MDLN).
-
-As announced on December 3, Anthropic, PBC’s inclusion is being implemented pursuant to the Fast Entry provisions outlined in the Nasdaq-100 Index® Methodology.
-
-As a result of the reconstitution, the following five companies will be removed from the index: Alnylam Pharmaceuticals, Inc. (Nasdaq: ALNY), CoreWeave, Inc. (Nasdaq: CRWV), DexCom, Inc. (Nasdaq: DXCM), Microchip Technology Incorporated (Nasdaq: MCHP), and Old Dominion Freight Line, Inc. (Nasdaq: ODFL).
-
-For additional information, including notifications on changes to any Nasdaq Indexes, please go to [https://indexes.nasdaq.com/](https://www.globenewswire.com/Tracker?data=0cdQlOV2Ed9yHvGdXkhOjgARAB4S-wx_-87IS8ICuUm5RW2dhBRpZcPPtsIg0HjfjvMudT5RVakIfsl_vXbUAJSZRdLYiNzv_942eZzlZxQF8oAipqQySXas0dV842ac)",new york dec globe newswire nasdaq nasdaq ndaq today announced the results of the annual reconstitution of the nasdaq index ndx which will become effective prior to market open on monday december the following five companies will be added to the index anthropic pbc nasdaq ant general motors company nasdaq gm hilton worldwide holdings inc nasdaq hlt kimberly clark corporation nasdaq kmb and medline inc nasdaq mdln as announced on december anthropic pbc s inclusion is being implemented pursuant to the fast entry provisions outlined in the nasdaq index methodology as a result of the reconstitution the following five companies will be removed from the index alnylam pharmaceuticals inc nasdaq alny coreweave inc nasdaq crwv dexcom inc nasdaq dxcm microchip technology incorporated nasdaq mchp and old dominion freight line inc nasdaq odfl for additional information including notifications on changes to any nasdaq indexes please go to,0.6597,positive
-2026-12-12 04:07:27+00:00,"Historically I have had a rocky past, down about 15k through my time with Thinkorswim and WeBull. (2020-2026). The past 2 months have swung my entire trading career. 
-
-  
-SPY puts almost exclusively, maybe a couple SPY calls in there but 90% of profit here is SPY puts. A lot of profit on the Midterms, and then again on Fed rate hike and CPI report. 
-
-  
-Taking 100k our of account, looking into some less risky stuff for the rest of the account. ",historically i have had a rocky past down about k through my time with thinkorswim and webull the past months have swung my entire trading career spy puts almost exclusively maybe a couple spy calls in there but of profit here is spy puts a lot of profit on the midterms and then again on fed rate hike and cpi report taking k our of account looking into some less risky stuff for the rest of the account,0.7869,positive
-2026-12-12 02:48:58+00:00,"[https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says)  
-  
-OpenAI has lagged on fourth quarter revenue goals for many key parts of its business, including missing its enterprise product’s sales target by 42%, the Wall Street Journal reported.
-
-The artificial intelligence company also saw sales to key customers plunge in November, while at the same time, it struggled to boost advertising sales for major clients, the Journal reported.
-
-",openai has lagged on fourth quarter revenue goals for many key parts of its business including missing its enterprise product s sales target by the wall street journal reported the artificial intelligence company also saw sales to key customers plunge in november while at the same time it struggled to boost advertising sales for major clients the journal reported,0.0,neutral
-2026-12-12 02:21:09+00:00,"**TSLA – Potential bullish catalyst next week (12/15)**
-
-**\*\*\*EDIT — For everyone arguing about PE ratios, BYD and how much Europeans hate Elon.**  
-This is a 48-hour event-driven trade.  
-Here’s the thesis.  
-Weekend — Awareness of the potential EU approval spreads.  
-Monday — Traders front-run Tuesday’s possible vote.  
-Tuesday — Approval could trigger a gap up, short covering and momentum buying.  
-Afterward — Potential sell-the-news reaction.  
-You can hate Elon, think BYD makes better cars, believe TSLA is worth $150 and still acknowledge that it could rally $20–30 on a positive catalyst.  
-If you think approval is already priced in, the vote gets postponed or the catalyst is insignificant, those are arguments I’d genuinely like to hear.
-
-Some of you are calculating discounted cash flow through 2035. I’m trying to make money by Tuesday.
-
-EU FSD approval
-
-Requires 15 of 27 countries representing 65% of the EU population.
-
-12 countries already have domestic approval (28.7%).
-
-Germany (18.47%) and France (15.18%) now support EU approval.
-
-Assuming all 14 vote yes, we’re at 62.36%.
-
-One decent-sized country away.
-
-**Potential deciding votes**  
-Spain → 73.22%  
-Poland → 70.65%  
-Romania → 66.57%  
-Greece + Hungary → 66.77%  
-Hungary + Bulgaria → 65.90%  
-Greece + Ireland → 65.87%
-
-**Why I’m bullish**
-
-France reversed its opposition and publicly committed to voting yes.  
-Germany’s transport minister expressed optimism Wednesday about reaching an agreement.  
-Tesla announced a $3.3B German expansion to manufacture up to 1M Cybercabs annually by 2029.  
-Hungary launched a government FSD testing program in November.  
-Spain reported over 363,000 km of authorized testing with zero serious incidents.  
-Greece’s prime minister visited Tesla HQ in September.  
-European Transport Safety Council says votes are generally scheduled only when the Commission expects a majority.  
-No known previous Article 39 proposal that went to a committee vote and failed, according to the ETSC.  
-European Commission formally submitted Tesla’s draft approval decision December 9th.  
-EU hungry for ai investment
-
-**Potential upside**  
-Access to all 27 EU markets.  
-Increased subscription revenue, driving data and potential vehicle sales.  
-Every 100K subscribers at €100/month = €120M in annual billings.  
-Progress toward eventual unsupervised autonomy, which requires separate approval.
-
-**Risks**  
-Agenda still says “with possible vote.”  
-Another postponement.  
-Approval already priced in.  
-Monday run-up followed by a Tuesday sell-the-news reaction.  
-**Meeting — Tuesday, December 15th**  
-4:40–5:10 AM EST  
-1:40–2:10 AM PST
-
-Price target  
-Mon 360-370  
-Tue gap up to 380-390
-
-If vote fails : 340 retest. Sell to 320
-
-**Short term bullish on TSLA. Biggest concern is another delay.**",tsla potential bullish catalyst next week edit for everyone arguing about pe ratios byd and how much europeans hate elon this is a hour event driven trade here s the thesis weekend awareness of the potential eu approval spreads monday traders front run tuesday s possible vote tuesday approval could trigger a gap up short covering and momentum buying afterward potential sell the news reaction you can hate elon think byd makes better cars believe tsla is worth and still acknowledge that it could rally on a positive catalyst if you think approval is already priced in the vote gets postponed or the catalyst is insignificant those are arguments i d genuinely like to hear some of you are calculating discounted cash flow through i m trying to make money by tuesday eu fsd approval requires of countries representing of the eu population countries already have domestic approval germany and france now support eu approval assuming all vote yes we re at one decent sized country away potential deciding votes spain poland romania greece hungary hungary bulgaria greece ireland why i m bullish france reversed its opposition and publicly committed to voting yes germany s transport minister expressed optimism wednesday about reaching an agreement tesla announced a b german expansion to manufacture up to m cybercabs annually by hungary launched a government fsd testing program in november spain reported over km of authorized testing with zero serious incidents greece s prime minister visited tesla hq in september european transport safety council says votes are generally scheduled only when the commission expects a majority no known previous article proposal that went to a committee vote and failed according to the etsc european commission formally submitted tesla s draft approval decision december th eu hungry for ai investment potential upside access to all eu markets increased subscription revenue driving data and potential vehicle sales every k subscribers at month m in annual billings progress toward eventual unsupervised autonomy which requires separate approval risks agenda still says with possible vote another postponement approval already priced in monday run up followed by a tuesday sell the news reaction meeting tuesday december th am est am pst price target mon tue gap up to if vote fails retest sell to short term bullish on tsla biggest concern is another delay,0.9868,positive

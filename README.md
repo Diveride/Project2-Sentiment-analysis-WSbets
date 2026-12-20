@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-19T01:20:27.379261+00:00`
+- Generated at (UTC): `2026-12-20T01:01:07.777893+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 19 | 9 | -0.175 | 137.77 | -11.38% | 19.216 |
-| 2 | ANT | 15 | 7 | 0.514 | 137.50 | n/a | n/a |
-| 3 | TSLA | 6 | 2 | 0.495 | 376.03 | -1.07% | 6.804 |
-| 4 | AMD | 5 | 2 | 0.192 | 507.18 | 0.75% | 24.453 |
-| 5 | SPY | 4 | 2 | 0.593 | 719.14 | -1.82% | 8.156 |
-| 6 | MRNA | 7 | 1 | -0.963 | 242.05 | 17.05% | 19.190 |
-| 7 | RKLB | 3 | 2 | -0.767 | 56.75 | 3.09% | 3.342 |
-| 8 | OPEN | 6 | 1 | -0.710 | 1.00 | -15.25% | 0.137 |
-| 9 | IQMX | 6 | 1 | 0.861 | 13.43 | 106.30% | 0.491 |
-| 10 | OUT | 2 | 2 | 0.102 | 32.42 | -2.00% | 0.346 |
+| 1 | NVDA | 21 | 10 | 0.107 | 141.22 | -6.45% | 19.379 |
+| 2 | ANT | 23 | 6 | 0.716 | 155.07 | n/a | n/a |
+| 3 | AMD | 5 | 2 | 0.192 | 512.84 | -3.26% | 23.210 |
+| 4 | MRNA | 7 | 1 | -0.963 | 240.76 | 22.34% | 21.678 |
+| 5 | QQQ | 3 | 2 | -0.034 | 677.90 | 2.79% | 12.343 |
+| 6 | OPEN | 6 | 1 | -0.710 | 1.16 | -8.66% | 0.133 |
+| 7 | IQMX | 6 | 1 | 0.861 | 14.39 | 110.69% | 0.598 |
+| 8 | OUT | 2 | 2 | 0.957 | 32.69 | -0.49% | 0.337 |
+| 9 | AVGO | 2 | 2 | -0.215 | 391.05 | 10.45% | 6.167 |
+| 10 | TSLA | 2 | 2 | 0.458 | 393.33 | 2.50% | 6.909 |
 
 ### Aggregate Charts
 
@@ -190,25 +190,17 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
-#### TSLA
-
-![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
-
 #### AMD
 
 ![AMD Dashboard](outputs/latest_wsb_analysis/charts/amd_dashboard.png)
-
-#### SPY
-
-![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
 
 #### MRNA
 
 ![MRNA Dashboard](outputs/latest_wsb_analysis/charts/mrna_dashboard.png)
 
-#### RKLB
+#### QQQ
 
-![RKLB Dashboard](outputs/latest_wsb_analysis/charts/rklb_dashboard.png)
+![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
 #### OPEN
 
@@ -221,4 +213,12 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### OUT
 
 ![OUT Dashboard](outputs/latest_wsb_analysis/charts/out_dashboard.png)
+
+#### AVGO
+
+![AVGO Dashboard](outputs/latest_wsb_analysis/charts/avgo_dashboard.png)
+
+#### TSLA
+
+![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 <!-- AUTO_TOP10_END -->
