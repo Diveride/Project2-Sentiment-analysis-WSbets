@@ -1,226 +1,93 @@
 created_utc,body,clean_body,body_sentiment,body_label
+2026-12-21 00:21:53+00:00,,nan,0.0,neutral
+2026-12-20 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ypoxqs),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-20 18:35:50+00:00,"Just listened to a great podcast on Macro Musings interviewing Chris Hughes.  He's a fellow at the Brookings Institution and PhD candidate at Wharton, currently writing a book on plumbing of the Federal Reserve.
+
+One thing striking that I've noticed and they politely hinted at in the episode is the total refusal of people to discuss how important the balance sheet is.  Like Fed doesn't even announce balance sheet expansion anymore.  They literally just started it again ([buried deep in the NY Fed website now](https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details)) and media doesn't even cover it or discuss it.  Policy makers have no serious discussion with the public on whether they should, how much, and why, despite evidence that the balance sheet can be far more powerful than rate actions.
+
+Throughout the episode they discussed numerous central bank structures which I give short summaries of below.  The important thing is not to say \*one system is better than the other\* it's to ask why are we so averse to discussing the most important policy instrument the Fed currently wields?
+
+1\) Ample reserves (also called a ""floor"" system). This is how the Fed runs things now. The Fed keeps a very large supply of reserves in the banking system and steers short-term rates mainly through the interest it pays on reserves. The hope was that this would put rate control on autopilot and separate it from liquidity provision. Hughes says that hasn't happened, pointing to market stress in 2019, 2020, 2023 and late 2025. Reserves are about $3 trillion, versus roughly $30 billion pre-crisis.  Hughes's primary concerns are:
+
+* The balance sheet is large and hard to shrink
+* The Fed gains influence over Treasury markets and over who gets credit
+* The Fed's political independence is weaker.
+
+The interviewer Beckworth adds complacency, a collapsed interbank market, and the central bank becoming lender of first resort.
+
+2) Scared / tiered reserves. Norway's central bank (Norges Bank) is the example. It pays the policy rate only on a bank-specific quota. Quotas sum to 45 billion kroner, but only 35 billion exist, which forces interbank trading. Norway ran an ample-reserves system from 1993 to 2010, which caused problems which made them go back to scarcer reserves. They also noticed that reserves seem to cause an endless hunger for more.  Norges Bank: ""When Norges Bank keeps reserves relatively high for a period, it appears that banks gradually adjust to this level…With ever increasing reserves in the banking system, there is a risk that Norges Bank assumes functions that should be left to the market. It is not Norges Bank’s role to provide funding for banks…If a bank has a deficit of reserves towards the end of the day, banks must be able to deal with this by trading in the interbank market.""  The system quickly adapts to a certain level of liquidity Claudio Borio is described as championing a ""basic scarce reserve"" approach. Duffie is said to favor tiered reserves. This is roughly how the Fed worked before 2008, when reserves were kept scarce and banks traded them with each other.
+
+3) Demand-driven reserves (""fixed-rate, full-allotment"" lending). ECB, Riksbank, and RBA use this. Under this setup, banks borrow as much as they need at a fixed rate, which lets the balance sheet shrink and grow. The advantages are a smaller balance sheet and less hoarding of buffer reserves. The risks are uncertainty about whether it turns into a ceiling system, and the risk that banks keep borrowing and reserves grow.
+
+4) Auction-based supply. Here the central bank sets the quantity of reserves and banks bid for them. Norges Bank also uses this approach.
+
+5) Hughes's proposal: Elastic Reserves. This is a hybrid. The Fed would keep a smaller permanent stock of reserves and supply more through lending facilities when banks need them. Reserves would expand when banks borrow and contract when they repay. Fed lending would be structured so that private lenders would remain banks' first source of funding. It has three tiers of lending:
+
+* A redesigned Standing Repo Facility: overnight, collateralized by Treasuries and MBS, priced about 10 basis points above IOR. Banks would be required to use it, to reduce the stigma of borrowing from the Fed.
+* A new Term Liquidity Facility: weekly auctions of four-month loans against a broader set of collateral, including business loans and mortgages, to help community and regional banks participate. It's modeled on the Fed's 2007 Term Auction Facility.
+* The discount window: largely unchanged, reserved for true emergencies.
+
+TL;DR for WSB -  process of money printer going brrrrr starting up again, how come no one talking about it, SPY calls and chill works no matter what, me ber with the 'tism and fucked asking why",just listened to a great podcast on macro musings interviewing chris hughes he s a fellow at the brookings institution and phd candidate at wharton currently writing a book on plumbing of the federal reserve one thing striking that i ve noticed and they politely hinted at in the episode is the total refusal of people to discuss how important the balance sheet is like fed doesn t even announce balance sheet expansion anymore they literally just started it again buried deep in the ny fed website now and media doesn t even cover it or discuss it policy makers have no serious discussion with the public on whether they should how much and why despite evidence that the balance sheet can be far more powerful than rate actions throughout the episode they discussed numerous central bank structures which i give short summaries of below the important thing is not to say one system is better than the other it s to ask why are we so averse to discussing the most important policy instrument the fed currently wields ample reserves also called a floor system this is how the fed runs things now the fed keeps a very large supply of reserves in the banking system and steers short term rates mainly through the interest it pays on reserves the hope was that this would put rate control on autopilot and separate it from liquidity provision hughes says that hasn t happened pointing to market stress in and late reserves are about trillion versus roughly billion pre crisis hughes s primary concerns are the balance sheet is large and hard to shrink the fed gains influence over treasury markets and over who gets credit the fed s political independence is weaker the interviewer beckworth adds complacency a collapsed interbank market and the central bank becoming lender of first resort scared tiered reserves norway s central bank norges bank is the example it pays the policy rate only on a bank specific quota quotas sum to billion kroner but only billion exist which forces interbank trading norway ran an ample reserves system from to which caused problems which made them go back to scarcer reserves they also noticed that reserves seem to cause an endless hunger for more norges bank when norges bank keeps reserves relatively high for a period it appears that banks gradually adjust to this level with ever increasing reserves in the banking system there is a risk that norges bank assumes functions that should be left to the market it is not norges bank s role to provide funding for banks if a bank has a deficit of reserves towards the end of the day banks must be able to deal with this by trading in the interbank market the system quickly adapts to a certain level of liquidity claudio borio is described as championing a basic scarce reserve approach duffie is said to favor tiered reserves this is roughly how the fed worked before when reserves were kept scarce and banks traded them with each other demand driven reserves fixed rate full allotment lending ecb riksbank and rba use this under this setup banks borrow as much as they need at a fixed rate which lets the balance sheet shrink and grow the advantages are a smaller balance sheet and less hoarding of buffer reserves the risks are uncertainty about whether it turns into a ceiling system and the risk that banks keep borrowing and reserves grow auction based supply here the central bank sets the quantity of reserves and banks bid for them norges bank also uses this approach hughes s proposal elastic reserves this is a hybrid the fed would keep a smaller permanent stock of reserves and supply more through lending facilities when banks need them reserves would expand when banks borrow and contract when they repay fed lending would be structured so that private lenders would remain banks first source of funding it has three tiers of lending a redesigned standing repo facility overnight collateralized by treasuries and mbs priced about basis points above ior banks would be required to use it to reduce the stigma of borrowing from the fed a new term liquidity facility weekly auctions of four month loans against a broader set of collateral including business loans and mortgages to help community and regional banks participate it s modeled on the fed s term auction facility the discount window largely unchanged reserved for true emergencies tl dr for wsb process of money printer going brrrrr starting up again how come no one talking about it spy calls and chill works no matter what me ber with the tism and fucked asking why,-0.4124,negative
+2026-12-20 18:33:41+00:00,"Senate approves chip export control bills amid Nvidia scandal, sends to House",senate approves chip export control bills amid nvidia scandal sends to house,-0.0516,negative
+2026-12-20 13:51:21+00:00,"Almost a year ago user u/littlecomet111 posted [the 2026 Regard (RGRD) index](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/).
+
+Being the financial genius that I am, I decided to skim through the comments myself and get a head start on the sure-to-be winners before you regards could pump them.
+
+Ended up with a slightly different Top 10 and put in my orders on December 26th.  
+  
+[My original comment](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/comment/om05eul/?context=3)
+
+Well here's how that went.
+
+|Ticker|Invested|Current Value|P/L|
+|:-|:-|:-|:-|
+|MU|$100|$283.16|\+183.16%|
+|NBIS|$100|$120.37|\+20.37%|
+|ITUB|$100|$117.00|\+17.00%|
+|RKLB|$100|$82.99|\-17.01%|
+|POET|$100|$63.80|\-36.20%|
+|PATH|$100|$53.34|\-46.66%|
+|SOFI|$100|$47.71|\-52.29%|
+|AST\*|$100|$38.01|\-61.99%|
+|IREN|$100|$34.13|\-65.87%|
+|TMC|$100|$31.86|\-68.14%|
+|**Total**|**$1,000**|**$872.37**|**-12.76%**|
+
+MU was literally the first stock on my list and I proceeded to spend another $900 making sure I wouldn't make any money.
+
+I also went back and checked what would've happened if I'd just waited for the votes to come in.
+
+|$1,000 on Dec 26, 2025|Dec 18, 2026|Return|
+|:-|:-|:-|
+|S&P 500|$1,053.59|\+5.36%|
+|RGRD|$1,006.04|\+0.60%|
+|My picks|$872.37|\-12.76%|
+
+Also whoever the fuck convinced me to buy TMC i hope you're bagholding with me.
+
+2027 index anyone? I'll fucking do it again.",almost a year ago user u littlecomet posted the regard rgrd index being the financial genius that i am i decided to skim through the comments myself and get a head start on the sure to be winners before you regards could pump them ended up with a slightly different top and put in my orders on december th my original comment well here s how that went ticker invested current value p l mu nbis itub rklb poet path sofi ast iren tmc total mu was literally the first stock on my list and i proceeded to spend another making sure i wouldn t make any money i also went back and checked what would ve happened if i d just waited for the votes to come in on dec dec return s p rgrd my picks also whoever the fuck convinced me to buy tmc i hope you re bagholding with me index anyone i ll fucking do it again,0.934,positive
+2026-12-20 08:03:04+00:00,"Planned to buy lotto tickets on CRWD earnings for Dec 1st of this year.... Except CRWD wasn't scheduled to release earnings on that date.... CRDO was. I misread the ticker. 
+
+By a mere stroke of utterly retarded luck, **an NSA warning about encryption** set off a rally in cybersecurity. My next investment will be a set of fucking reading glasses. ",planned to buy lotto tickets on crwd earnings for dec st of this year except crwd wasn t scheduled to release earnings on that date crdo was i misread the ticker by a mere stroke of utterly retarded luck an nsa warning about encryption set off a rally in cybersecurity my next investment will be a set of fucking reading glasses,-0.6387,negative
+2026-12-20 07:58:24+00:00,,nan,0.0,neutral
+2026-12-20 07:38:24+00:00,,nan,0.0,neutral
+2026-12-20 06:03:16+00:00,"Let’s hear your 100>0 fastest loss stories. Not like held bags for years then jumped ship. I mean like lost it all in an hour.  I’ll start. 
+
+Lost 20k in 15 min on XIV after hours volemegeddon (2018)
+
+Lost 90k in 30 min on GME when Thomas Peterffy turned off the buy button on IBKR (2021)",let s hear your fastest loss stories not like held bags for years then jumped ship i mean like lost it all in an hour i ll start lost k in min on xiv after hours volemegeddon lost k in min on gme when thomas peterffy turned off the buy button on ibkr,-0.8865,negative
+2026-12-20 01:33:33+00:00,,nan,0.0,neutral
+2026-12-20 01:05:52+00:00,How should I hedge my inner bull?,how should i hedge my inner bull,0.0,neutral
+2026-12-19 22:20:22+00:00,"I started a little early on Friday, maybe I started way too early but I bought 25 ANT puts, Jan 15 $130 strike, just in case the end of the world ISN'T priced in.  Probably should have given myself more time, if we have time.
+
+https://preview.redd.it/hmxkkhgzcl8i1.jpeg?width=966&format=pjpg&auto=webp&s=7ea17eaa4050629f64fa75add4808be762055115
+
+",i started a little early on friday maybe i started way too early but i bought ant puts jan strike just in case the end of the world isn t priced in probably should have given myself more time if we have time,-0.1901,negative
 2026-12-19 21:29:06+00:00,"I use WeBull for charts and just noticed that certain tickers are now displaying ""Wknd"" activity.
 
 In my screenshot, NVDA and PLTR have it under the share price.
 
 Just wondering what this is about...?",i use webull for charts and just noticed that certain tickers are now displaying wknd activity in my screenshot nvda and pltr have it under the share price just wondering what this is about,0.5106,positive
-2026-12-19 20:46:20+00:00,,nan,0.0,neutral
-2026-12-19 17:48:50+00:00,"S&P 500 sector weightings (2007 → 2026)
-
-* Information Technology: 14.27% → 35.64% 
-* Financials: 17.00% → 12.29% 
-* Health Care: 11.97% → 10.33% 
-* Consumer Discretionary: 5.49% → 9.68% 
-* Communication Services: 7.87% → 9.38% 
-* Industrials: 11.82% → 8.36% 
-* Consumer Staples: 10.59% → 5.14% 
-* Energy: 12.86% → 3.42% 
-* Utilities: 3.61% → 2.13% 
-* Real Estate: 1.15% → 1.93% 
-* Materials: 3.38% → 1.69% 
-
-Tech now makes up nearly 36% of the S&P500. when looking at 2007, and really most years, the stock market sector weightings were usually pretty well diversified, expect for some years decades ago when oil was hot and Energy made up over 30%. ",s p sector weightings information technology financials health care consumer discretionary communication services industrials consumer staples energy utilities real estate materials tech now makes up nearly of the s p when looking at and really most years the stock market sector weightings were usually pretty well diversified expect for some years decades ago when oil was hot and energy made up over,0.8934,positive
-2026-12-19 14:42:34+00:00,"I believe SOFI can see an upside of 50%+ over the next 12 months.  
-The stock has really taken a hammering from its ATH of \~$33 (around 60%) and sits at $13 the time I'm writing this. The business itself is expanding into broader markets (home loans, banking, investing and credit cards) not to mention they also provide fintech infrastructure for other businesses. Their bank charter that they had from 2022 also strengthens their position since they can use customer deposits to lend.
-
-This is just a surface level overview, theres still some numbers that really convinced me, in Q3 26 they made a record net revenue of $1.4B, had a net income of $241 million AND management raised their full year outlook.  
-This initial outlook reads an adjusted $6.4B net revenue, $2.24B EBITDA and an EPS of $0.90, thats the number I am focusing on, EPS. Assuming SoFi does achieve an EPS of $0.90 which is in line with analyst estimates, and lets say SoFi gets handed a 22 P/E (which is conservative since its 10% below historical average) that gets me to an implied share price of $19.80.
-
-If you are REALLY optimistic, imagine SoFi actually achieved an EPS of $1.10, investors then are willing to pay a higher P/E of 25, we'd be looking at an implied share price of $27.50. Personally I think we will see something between that $0.90 and $1.10 EPS being achieved.
-
-Another scenario though, SoFi hands out high risk loans, if unemployment rises things might not go as well as expected, so what if EPS comes in at $0.80, and the stock trades at an even lower multiple of say 18P/E, you would still get an implied share price of $14.40, which is still above today's price. I will be watching out for credit quality, SoFi still hands out unsecured personal loans which can get ugly if the economy isn't too hot.
-
-TLDR
-
-SoFi is undervalued, atleast thats what the forecasts say.",i believe sofi can see an upside of over the next months the stock has really taken a hammering from its ath of around and sits at the time i m writing this the business itself is expanding into broader markets home loans banking investing and credit cards not to mention they also provide fintech infrastructure for other businesses their bank charter that they had from also strengthens their position since they can use customer deposits to lend this is just a surface level overview theres still some numbers that really convinced me in q they made a record net revenue of b had a net income of million and management raised their full year outlook this initial outlook reads an adjusted b net revenue b ebitda and an eps of thats the number i am focusing on eps assuming sofi does achieve an eps of which is in line with analyst estimates and lets say sofi gets handed a p e which is conservative since its below historical average that gets me to an implied share price of if you are really optimistic imagine sofi actually achieved an eps of investors then are willing to pay a higher p e of we d be looking at an implied share price of personally i think we will see something between that and eps being achieved another scenario though sofi hands out high risk loans if unemployment rises things might not go as well as expected so what if eps comes in at and the stock trades at an even lower multiple of say p e you would still get an implied share price of which is still above today s price i will be watching out for credit quality sofi still hands out unsecured personal loans which can get ugly if the economy isn t too hot tldr sofi is undervalued atleast thats what the forecasts say,0.6566,positive
-2026-12-19 14:25:24+00:00,"I have a reasonable belief that $ANT will have a 13T market cap by the end of next year.
-
-Now, this implies that Anthropic will be 2-3x larger than the entire 2030 enterprise AI is projected to be, and the highest current 12-month price target is **$300, set by Arete Research with an implied market cap \~$4T.**
-
-Where it's stated ""***Evolves into a Microsoft/NVIDEA-scale platform***"".
-
-Now, let me touch on this.
-
-ANT's implied gross margin (cost of revenue only) went from a negative -94.8% in FY2024 to a positive \~85.5% 9M 2026.
-
-To put this into perspective, NVDA's gross margin is \~75%.
-
-Yeah, but you can't compare a debt driven company against NVDA who's chips power AI, right?
-
-See, that's the thing: creating these AI models can be \~**10x more profitable than creating the chips they run on.**
-
-ANT spent **$18.8B on compute and infrastructure in the first 9 months of 2026, while the actual cost of revenue was \~$4.8B.**
-
-Where the fuck did the other $14B go?
-
-***Training, research, internal workloads, etc.***
-
-Obviously, these are still expenses, and before someone tells me I don't understand financial statements, I'm aware that ANT isn't pocketing 85.5% of its revenue.
-
-However, the economics behind actually providing the product to paying customers are considerably better than I think most people realise.
-
-In the first 9 months of 2026, revenue increased \~1,206% YoY while compute and infrastructure expenses increased \~329%.
-
-Let that sink in for a second. (It's fucking insane I know, and I'm retarded, and even I can understand how insane this is).
-
-Everyone and there nan knows what ChatGPT is. Ask the average person walking down the street what Claude is, and they will probably tell you it's some French baguette.
-
-Yet, according to Menlo Ventures, enterprise LLM API spending is currently distributed as follows.
-
-1. Anthropic **55%, previously 40%**
-2. *OpenAI* ***31%, previously 27%***
-3. *Google* ***9%, previously 21%***
-
-Coding alone accounts for \~$34B of enterprise AI application spending.
-
-You can probably see where I'm going with this. Anyway...
-
-ANT's net revenue retention as of September 2026 was approximately **900%.**
-
-Yes, 900%.
-
-They went from having just over 950 customers generating at least $100k in trailing 12-month revenue to over 11,900 in a year.
-
-Existing customers are spending considerably more money, while the number of large customers is increasing at an absurd rate.
-
-Whether they can maintain anything remotely close to this is another question.
-
-Now, for some tinfoil >:)
-
-Five years ago, if I told you a company that makes virtual fucking bots would be worth $2T shortly after its IPO, you'd probably have told me to lay off whatever the fuck I was smoking.
-
-***Now, something I don't think many people can actually comprehend, myself included, is the rate at which AI is improving.***
-
-Especially when you take into consideration that **AI is actively helping develop AI (which majorly plays into my thesis).**
-
-Anthropic released some interesting information on December 15th.
-
-* Claude agents author over 90% of changes merged into Anthropic's main codebase.
-* Claude went from leading under 1% of their AI R&D in February to 26% in August (absolutely insane rate of scale)
-* Their measured rate of capability improvement has more than doubled since late 2025.
-* Agent working hours increased approximately 500x
-
-Now, what happens when that 26% becomes 50%?
-
-What happens when it becomes 80%?
-
-What happens when the models responsible for developing the next generation of models are considerably more intelligent and efficient than the models that developed them?
-
-***>>This is referred to as recursive self-improvement.<<***
-
-I believe we're approaching a point where our current expectations for technological development could be hilariously fucking wrong.
-
-And the part that's insane to me is that Anthropic gets to use its own product to improve its own product, which it can then sell to other companies to improve their products.
-
-READ THAT AGAIN. IT'S FUCKING RETARDED I KNOW
-
-***Now, let me give you a question to answer yourself.***
-
-**How much is the ability to automate even a fraction of the world's knowledge work actually worth?**
-
-I work in AI myself; now, that doesn't mean I have special knowledge or some insider bullshit; I have just had the pleasure of seeing how sector-wide AI research is going.
-
-Software engineering, financial services, healthcare, pharmaceutical research, manufacturing, customer services, legal services, literally everything you can fucking think of.
-
-# So, where did I pull $13T from??
-
-Partially, my ass, obviously...
-
-Let's look at their quarterly revenue.
-
-|Quarter|Revenue|
-|:-|:-|
-||
-|Q1 2025|$400M|
-|Q2 2025|$800M|
-|Q3 2025|$1.4B|
-|Q4 2025|$2B|
-|Q1 2026|$4.7B|
-|Q2 2026|$11.6B|
-|Q3 2026|$17B|
-
-You see that??
-
-An increase of **$10B in a single fucking month.**
-
-**A SINGLE FUCKING MONTH. -**
-
-That's approximately **14% MoM.**
-
-As of October 31st, Anthropic's annualised revenue run rate was \~$81B.
-
-Now, hypothetically, if we were to compound that $81B at various monthly growth rates until December 2027, we'd have the following.
-
-|Monthly growth|December 2027 annualised revenue|
-|:-|:-|
-||
-|5%|$160B|
-|8%|$238B|
-|10%|$308B|
-|12%|$396B|
-|14%|$507B|
-|16%|$648B|
-|18%|$822B|
-|20%|$1.04T|
-
-Before anyone starts crying, yes, I'm aware annualised revenue isn't actual recognised annual revenue.
-
-I'm also aware that maintaining 14% monthly growth as a company of this size would be absolutely fucking ridiculous.
-
-***That's literally my thesis.***
-
-At a \~$2.1T market cap against October's $81B annualised revenue, ANT is trading at approximately 26x that run rate.
-
-Assuming the market continues pricing ANT at a similar multiple:
-
-**$507B × 26 = $13.18T.**
-
-Now, if you believe revenue growth will fall off a fucking cliff, or that the market will stop assigning ANT such a high multiple, then obviously you'll think I'm retarded (I am).
-
-Now, what works against my thesis??
-
-# Bear case
-
-* The market decides that paying 26x annualised revenue for a company is fucking stupid.
-* I'm retarded
-
-# TLDR
-
-I believe people are severely underestimating the rate at which AI will develop throughout 2027, the amount of money enterprises will be willing to spend on it, and the potential for AI to accelerate its own development.
-
-I believe Anthropic is exceptionally well positioned to capitalise on all three.
-
-I also believe that, similar to TSLA, the market could continue assigning ANT a ridiculous valuation based on future potential.
-
-**Price prediction for EOY 2027 is around $950–$1,000.**
-
-**with an Implied market cap of $13–13.7T, assuming minimal dilution.**
-
-**Big one: minimal dilution. Please lord Dario, don't fuck me :blush\_emoji:**
-
-My position is \~ 23 shares of 3ANT, a 3x daily leveraged Anthropic ETP listed on the LSE.
-
-I will be increasing my position; I will be tripling it on Monday LSE open.
-
-Yes it's not much, but I'm not a complete degenerate like some of you retards (I lied, I am).
-
-You are ***not*** welcome to poke holes in my thesis; I will stay delusional until I am rich.
-
-(This will literally just pay for me to go to Japan, indefinitely.)
-
-Thanks, regards, BandicootFormer3045 OUT!! (That sounded good in my head; I hope it sounds good in yours too).
-
-**P.S. One last note: I believe analyst ratings are forced to be conservative, as otherwise they could lose all credibility. I.e. goldman isn't going to put a $1000 price target as they would get laughed off the face of the earth, but I personally aren't considered cool, so I can give it a $1000 price target.**
-
-^(Repost with position - I imagine my post was removed because someone really wanted to see my \~£200 position lmfaoooooo)
-
-^(Will be adding another £500 to my position on Monday, to put my money where my mouth is.) 
-
-^(Will update once done.) 
-
-https://preview.redd.it/au8237gwzi8i1.png?width=296&format=png&auto=webp&s=668121137e7c0978e5680fdf12f7fe4d2bbaa38b
-
-",i have a reasonable belief that ant will have a t market cap by the end of next year now this implies that anthropic will be x larger than the entire enterprise ai is projected to be and the highest current month price target is set by arete research with an implied market cap t where it s stated evolves into a microsoft nvidea scale platform now let me touch on this ant s implied gross margin cost of revenue only went from a negative in fy to a positive m to put this into perspective nvda s gross margin is yeah but you can t compare a debt driven company against nvda who s chips power ai right see that s the thing creating these ai models can be x more profitable than creating the chips they run on ant spent b on compute and infrastructure in the first months of while the actual cost of revenue was b where the fuck did the other b go training research internal workloads etc obviously these are still expenses and before someone tells me i don t understand financial statements i m aware that ant isn t pocketing of its revenue however the economics behind actually providing the product to paying customers are considerably better than i think most people realise in the first months of revenue increased yoy while compute and infrastructure expenses increased let that sink in for a second it s fucking insane i know and i m retarded and even i can understand how insane this is everyone and there nan knows what chatgpt is ask the average person walking down the street what claude is and they will probably tell you it s some french baguette yet according to menlo ventures enterprise llm api spending is currently distributed as follows anthropic previously openai previously google previously coding alone accounts for b of enterprise ai application spending you can probably see where i m going with this anyway ant s net revenue retention as of september was approximately yes they went from having just over customers generating at least k in trailing month revenue to over in a year existing customers are spending considerably more money while the number of large customers is increasing at an absurd rate whether they can maintain anything remotely close to this is another question now for some tinfoil five years ago if i told you a company that makes virtual fucking bots would be worth t shortly after its ipo you d probably have told me to lay off whatever the fuck i was smoking now something i don t think many people can actually comprehend myself included is the rate at which ai is improving especially when you take into consideration that ai is actively helping develop ai which majorly plays into my thesis anthropic released some interesting information on december th claude agents author over of changes merged into anthropic s main codebase claude went from leading under of their ai r d in february to in august absolutely insane rate of scale their measured rate of capability improvement has more than doubled since late agent working hours increased approximately x now what happens when that becomes what happens when it becomes what happens when the models responsible for developing the next generation of models are considerably more intelligent and efficient than the models that developed them this is referred to as recursive self improvement i believe we re approaching a point where our current expectations for technological development could be hilariously fucking wrong and the part that s insane to me is that anthropic gets to use its own product to improve its own product which it can then sell to other companies to improve their products read that again it s fucking retarded i know now let me give you a question to answer yourself how much is the ability to automate even a fraction of the world s knowledge work actually worth i work in ai myself now that doesn t mean i have special knowledge or some insider bullshit i have just had the pleasure of seeing how sector wide ai research is going software engineering financial services healthcare pharmaceutical research manufacturing customer services legal services literally everything you can fucking think of so where did i pull t from partially my ass obviously let s look at their quarterly revenue quarter revenue q m q m q b q b q b q b q b you see that an increase of b in a single fucking month a single fucking month that s approximately mom as of october st anthropic s annualised revenue run rate was b now hypothetically if we were to compound that b at various monthly growth rates until december we d have the following monthly growth december annualised revenue b b b b b b b t before anyone starts crying yes i m aware annualised revenue isn t actual recognised annual revenue i m also aware that maintaining monthly growth as a company of this size would be absolutely fucking ridiculous that s literally my thesis at a t market cap against october s b annualised revenue ant is trading at approximately x that run rate assuming the market continues pricing ant at a similar multiple b t now if you believe revenue growth will fall off a fucking cliff or that the market will stop assigning ant such a high multiple then obviously you ll think i m retarded i am now what works against my thesis bear case the market decides that paying x annualised revenue for a company is fucking stupid i m retarded tldr i believe people are severely underestimating the rate at which ai will develop throughout the amount of money enterprises will be willing to spend on it and the potential for ai to accelerate its own development i believe anthropic is exceptionally well positioned to capitalise on all three i also believe that similar to tsla the market could continue assigning ant a ridiculous valuation based on future potential price prediction for eoy is around with an implied market cap of t assuming minimal dilution big one minimal dilution please lord dario don t fuck me blush emoji my position is shares of ant a x daily leveraged anthropic etp listed on the lse i will be increasing my position i will be tripling it on monday lse open yes it s not much but i m not a complete degenerate like some of you retards i lied i am you are not welcome to poke holes in my thesis i will stay delusional until i am rich this will literally just pay for me to go to japan indefinitely thanks regards bandicootformer out that sounded good in my head i hope it sounds good in yours too p s one last note i believe analyst ratings are forced to be conservative as otherwise they could lose all credibility i e goldman isn t going to put a price target as they would get laughed off the face of the earth but i personally aren t considered cool so i can give it a price target repost with position i imagine my post was removed because someone really wanted to see my position lmfaoooooo will be adding another to my position on monday to put my money where my mouth is will update once done,0.9764,positive
 2026-12-19 02:08:04+00:00,"Bought and sold Tesla stocks in a week! I think this is my last trade to end off a great year! Thanks if anyone was here to witness my McDonald’s stock adventure, that was probably the craziest part of the year. ",bought and sold tesla stocks in a week i think this is my last trade to end off a great year thanks if anyone was here to witness my mcdonald s stock adventure that was probably the craziest part of the year,0.8442,positive
 2026-12-19 01:26:56+00:00,"Posted a few times this year about having a pretty solid blue chip portfolio and dipping into margin and scalping share of MU/SNDK/SKHY.
 
@@ -658,92 +525,5 @@ Position:
 
    
  ",my previous post grindr remains incredibly undervalued with massive upside through the recent freddie hiv prep acquisition at the most recent earnings call the ceo outlined the revenue and margin profile for their hiv prep vertical with medium term targets of users m in revenue and m in ebitda this is in addition to the initial guidance of million in revenue and million in ebitda the shareholder letter also outlined the following most eligible patients pay little to nothing out of pocket for prep freddie provides support navigating insurance and staying on treatment under the aca almost all patients are eligible for hiv prevention care with little to no out of pocket cost freddie works with community health clinics participating in the federal b drug pricing program which helps keep costs low and supports care in addition to hiv prep being covered by insurance the ceo stated the following beyond native placements we plan to offer freddie patients premium grindr services and other integrations such as an in app badge with verified date of your last negative hiv test result or prep prescription obtained through freddie information shared only with users consent these we believe will play a vital role in getting a lot more men who have not tried prep before to start the medication premium features help users find connections while verified badges build confidence in profile health information this means that users who decide to subscribe to grindr s hiv prep will not only be able to get it for free or almost nothing they will also get grindr premium annual value for zero cost that s right you can get your grindr premium for free through insurance with million active users management can attract k prep users if they can sell this to out of every users markets are efficient and gay people are smart k subscribers translates to billion in revenue and billion in ebitda in addition to prep the new ai feature edge has already garnered interest from users which is a high margin product with hundreds of millions in ebitda possible with execution in addition to the core business model we are looking at a big growth business with billion in annual ebitda possible within the next few years compared to a current market cap of billion this is a x opportunity depending on growth multiple attached price target position shares in individual account average shares ira average calls expiring january basically worthless,0.9931,positive
-2026-12-14 01:19:17+00:00,"2026 has been a weird year for the AI trade. Hardware printed (DELL and MU up 100%+ YTD even after recent haircuts), while anything that looked ""replaceable by an agent"" got taken out back: SaaS, legal software, tax prep, wealth management, and ….. The market's message was basically:   
-""If a chatbot can do your job, your P/E is now a suggestion.""
-
-But I think everyone's watching the wrong scoreboard. The obvious winners are priced in. I'm looking for second-order winners: companies that don't sell AI, they just quietly get cheaper to run because of it.
-
-A few half-baked theories:
-
-**The boring back office.** Insurers, regional banks, healthcare admin, logistics. Armies of people doing claims, invoices and data entry. If AI cuts that cost 20%, nobody writes a hype article. Margins just go up. The real winner of the SaaSpocalypse might be the customer, not the vendor…
-
-**Stuff you can't download.** Power, transformers, cooling, copper, and the electricians wiring it all. You can't prompt-engineer a substation. Hard to find under the radar names here..,
-
-**Whoever owns the data.** Agents still need a source of truth. Credit files (EFX, TRU, FICO), insurance data (VRSK), ratings and indexes (SPGI, MCO, MSCI). The market dumped a lot of these with the rest of software this year. Either that's a gift, or the market knows something I don't. Which is it?
-
-**The cleanup crew.** Not just cybersecurity but also auditors, liability insurers, and lawyers for the day someone's AI agent confidently wires the company treasury to a phishing email.
-
-So: what's on your list that isn't a Mag 7 name or already up 150%?
-
-Not financial advice. I'm just a guy who's sat through too many earnings calls where the CEO said ""agentic"" 47 times.",has been a weird year for the ai trade hardware printed dell and mu up ytd even after recent haircuts while anything that looked replaceable by an agent got taken out back saas legal software tax prep wealth management and the market s message was basically if a chatbot can do your job your p e is now a suggestion but i think everyone s watching the wrong scoreboard the obvious winners are priced in i m looking for second order winners companies that don t sell ai they just quietly get cheaper to run because of it a few half baked theories the boring back office insurers regional banks healthcare admin logistics armies of people doing claims invoices and data entry if ai cuts that cost nobody writes a hype article margins just go up the real winner of the saaspocalypse might be the customer not the vendor stuff you can t download power transformers cooling copper and the electricians wiring it all you can t prompt engineer a substation hard to find under the radar names here whoever owns the data agents still need a source of truth credit files efx tru fico insurance data vrsk ratings and indexes spgi mco msci the market dumped a lot of these with the rest of software this year either that s a gift or the market knows something i don t which is it the cleanup crew not just cybersecurity but also auditors liability insurers and lawyers for the day someone s ai agent confidently wires the company treasury to a phishing email so what s on your list that isn t a mag name or already up not financial advice i m just a guy who s sat through too many earnings calls where the ceo said agentic times,0.9501,positive
-2026-12-14 00:34:23+00:00,Casino won this round,casino won this round,0.5719,positive
-2026-12-13 23:09:34+00:00,"
-
-I've listened to alot of interviews with Zitron, Doctorow and other AI bears lately. And I actually agree with some of their arguments.
-
-But lets assume they're right about pretty much everything. Nvidia was massively overvalued, the AI industry is full of accounting fuckery, OpenAI has an unsustainable business model and LLMs are a technological dead end, as LeCun seems to think.
-
-Why exactly should this make me bearish on AI long term?
-
-The internet didn't disappear when the dotcom bubble burst. Bitcoin has gone through several bubbles and been declared dead more times than I can remember.
-
-And technological development isnt going to stop just because transformers might be a dead end. Other architectures will emerge. Nvidia might pivot. New markets will emerge.
-
-My impression is that alot of these skeptics are good at identifying structural problems in the current industry, but vastly underestimate the rate of technological progress.
-
-And AI isn't developing in isolation either. You've got quantum computing, photonics, robotics, cybersecurity etc. All these technologies are interconnected to some extent.
-
-Zitron could be absolutely right about the economics of the current AI industry and still be spectacularly wrong about the next five years.
-
-I think the AI bubble could burst, get inflated again, burst again and get inflated to an even more ridiculous size.
-
-Much like bitcoin.
-
-Anyway, I'm still bullish on semiconductors, quantum and cybersecurity.",i ve listened to alot of interviews with zitron doctorow and other ai bears lately and i actually agree with some of their arguments but lets assume they re right about pretty much everything nvidia was massively overvalued the ai industry is full of accounting fuckery openai has an unsustainable business model and llms are a technological dead end as lecun seems to think why exactly should this make me bearish on ai long term the internet didn t disappear when the dotcom bubble burst bitcoin has gone through several bubbles and been declared dead more times than i can remember and technological development isnt going to stop just because transformers might be a dead end other architectures will emerge nvidia might pivot new markets will emerge my impression is that alot of these skeptics are good at identifying structural problems in the current industry but vastly underestimate the rate of technological progress and ai isn t developing in isolation either you ve got quantum computing photonics robotics cybersecurity etc all these technologies are interconnected to some extent zitron could be absolutely right about the economics of the current ai industry and still be spectacularly wrong about the next five years i think the ai bubble could burst get inflated again burst again and get inflated to an even more ridiculous size much like bitcoin anyway i m still bullish on semiconductors quantum and cybersecurity,-0.9714,negative
 2026-12-13 21:18:45+00:00,,nan,0.0,neutral
-2026-12-13 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yk555r),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-13 18:15:07+00:00,"I’m new to this so genuine question: what’s the bull case for Monday?
-
-Anthropic just raised a massive amount through its IPO, but its revenue growth has slowed significantly. OpenAI is missing some of its internal revenue targets while the whole AI/semiconductor ecosystem still needs an insane amount of capital. Nvidia has huge exposure through guarantees to its partners, some data center projects are already getting delayed over financing, and SoftBank’s credit risk has been climbing too.
-
-With all of that going on, what’s the logic behind expecting NVDA/AI stocks to move higher Monday? Is the market basically pricing in future demand regardless of the near-term financing problems, or am I missing something obvious?
-
-Not trying to be bearish just to be bearish. I’m genuinely trying to understand how you guys are looking at it.
-
-**Edit:** I’m also wondering how much weight you guys put on the geopolitical/security side of Nvidia. Now we got the China spy/export-control scandal, restricted Nvidia chips showing up where they weren’t supposed to, and reports of Nvidia components making their way into Russia through intermediaries. CUDA is still a huge part of Nvidia’s moat but do you guys still see NVDA as a strong long-term growth company despite all of this?
-
-or are these risks starting to change the longterm thesis? I’m genuinely trying to understand how experienced investors weigh the technology advantage against the financing, regulatory, and geopolitical risks.
-
-**Second edit:** How are you guys thinking about security and regulation risk? I definitely understand how powerful AI is, but wouldn’t that also make governments more likely to introduce tighter restrictions, export controls, or other regulations that could slow growth for a while? I’m curious how much of that risk is already priced in versus something that could actually hurt the AI/semiconductor trade later.",i m new to this so genuine question what s the bull case for monday anthropic just raised a massive amount through its ipo but its revenue growth has slowed significantly openai is missing some of its internal revenue targets while the whole ai semiconductor ecosystem still needs an insane amount of capital nvidia has huge exposure through guarantees to its partners some data center projects are already getting delayed over financing and softbank s credit risk has been climbing too with all of that going on what s the logic behind expecting nvda ai stocks to move higher monday is the market basically pricing in future demand regardless of the near term financing problems or am i missing something obvious not trying to be bearish just to be bearish i m genuinely trying to understand how you guys are looking at it edit i m also wondering how much weight you guys put on the geopolitical security side of nvidia now we got the china spy export control scandal restricted nvidia chips showing up where they weren t supposed to and reports of nvidia components making their way into russia through intermediaries cuda is still a huge part of nvidia s moat but do you guys still see nvda as a strong long term growth company despite all of this or are these risks starting to change the longterm thesis i m genuinely trying to understand how experienced investors weigh the technology advantage against the financing regulatory and geopolitical risks second edit how are you guys thinking about security and regulation risk i definitely understand how powerful ai is but wouldn t that also make governments more likely to introduce tighter restrictions export controls or other regulations that could slow growth for a while i m curious how much of that risk is already priced in versus something that could actually hurt the ai semiconductor trade later,0.4497,positive
 2026-12-13 16:48:49+00:00,,nan,0.0,neutral
-2026-12-13 14:17:32+00:00,"This is the promised sequel ""Rise of The Mother Play"" after the previous ""Fall of The RKLB  
-Play”
-
-Prequel: [https://www.reddit.com/r/wallstreetbets/comments/1yjgogy/](https://www.reddit.com/r/wallstreetbets/comments/1yjgogy/)  
-rklb\_100k\_Odte\_follow\_up\_mom/
-
-Why? TLDR: $NVDA went the opposite of indexes on Friday decoupling from the broader tape. That divergence, in my degenerate view, marks the bottom.
-
-Disclaimer: This is a regarded gamble, not financial advice or a trade recommendation. Do not copy this regarded trade. You will likely lose 100% of your money. Do whatever the fuck you want with your own money. Your decisions, risks, and losses are entirely your own.",this is the promised sequel rise of the mother play after the previous fall of the rklb play prequel rklb k odte follow up mom why tldr nvda went the opposite of indexes on friday decoupling from the broader tape that divergence in my degenerate view marks the bottom disclaimer this is a regarded gamble not financial advice or a trade recommendation do not copy this regarded trade you will likely lose of your money do whatever the fuck you want with your own money your decisions risks and losses are entirely your own,-0.5267,negative
-2026-12-13 13:41:39+00:00,"Seeing how cryptos getting crushed because their encryption might be compromised with AI, plus all these recent online tech outages everywhere; I am starting to think maybe I need to distribute my portfolio over multiple online brokerage platforms. All my active investments are on RH at the moment since their app is the most intuitive one for me and I like having one consolidated tax statement for all my moves throughout the year.
-
-Is anyone else getting nervous about a cyberattack impacting their digital assets or am I just being paranoid?",seeing how cryptos getting crushed because their encryption might be compromised with ai plus all these recent online tech outages everywhere i am starting to think maybe i need to distribute my portfolio over multiple online brokerage platforms all my active investments are on rh at the moment since their app is the most intuitive one for me and i like having one consolidated tax statement for all my moves throughout the year is anyone else getting nervous about a cyberattack impacting their digital assets or am i just being paranoid,-0.0,neutral
-2026-12-13 08:47:00+00:00,"**1. Market saturation:** They’ve already locked down 80% of the best suburban spots. Fighting Zipf’s law from here gets a lot harder.
-
-**2. International limits:** Overseas expansion isn't going to move the needle like the U.S. market does. America will always be the real profit engine.
-
-**3. Pure sentiment:** At these levels, the price is running on vibes and momentum, not fundamentals.
-
-**4. Walmart has the edge:** Walmart has a massive dataset to profile customers and beat them on efficiency.
-
-**5. Thin margins:** We’re talking 3–4% margins. There’s zero room for error.
-
-**6 Valuation is a joke:** A $1,000+ stock for selling groceries? 🤣
-
-**7. Rate pressure:** With rates elevated, ""risk-free"" Treasuries are competing directly with the 8–10% return people expect here.
-
-Realistically, Costco belongs closer to $250\~300. Once sentiment cracks, this thing is done.
-
-
-P.S: I loved Costco, my sentiment cracked when I saw it hit $1k 🤣. $600 was fine albeit excessive but this is full regards.",market saturation they ve already locked down of the best suburban spots fighting zipf s law from here gets a lot harder international limits overseas expansion isn t going to move the needle like the u s market does america will always be the real profit engine pure sentiment at these levels the price is running on vibes and momentum not fundamentals walmart has the edge walmart has a massive dataset to profile customers and beat them on efficiency thin margins we re talking margins there s zero room for error valuation is a joke a stock for selling groceries rate pressure with rates elevated risk free treasuries are competing directly with the return people expect here realistically costco belongs closer to once sentiment cracks this thing is done p s i loved costco my sentiment cracked when i saw it hit k was fine albeit excessive but this is full regards,0.81,positive
-2026-12-13 00:13:59+00:00,,nan,0.0,neutral

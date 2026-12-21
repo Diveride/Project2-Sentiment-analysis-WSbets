@@ -1,442 +1,168 @@
 id,feed,title,body,score,num_comments,created_utc,permalink,url,text,ticker_counts,candidate_mentions,sentiment,engagement
+1ypt6wx,hot,OpenAI Halts Experimental AI After Agents Pursue Their Own Goals,,478,221,2026-12-21 00:21:53+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ypt6wx/openai_halts_experimental_ai_after_agents_pursue/,https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals,OpenAI Halts Experimental AI After Agents Pursue Their Own Goals,Counter(),0,0.0,11.574377979283195
+1ypoxqs,hot,"What Are Your Moves Tomorrow, December 21, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ypoxqs),74,2513,2026-12-20 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ypoxqs/what_are_your_moves_tomorrow_december_21_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ypoxqs/what_are_your_moves_tomorrow_december_21_2026/,"What Are Your Moves Tomorrow, December 21, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ypoxqs)",Counter(),0,-0.2411,12.147118502686503
+1ypllrr,hot,How come no one in the US wants to talk about the Fed balance sheet?,"Just listened to a great podcast on Macro Musings interviewing Chris Hughes.  He's a fellow at the Brookings Institution and PhD candidate at Wharton, currently writing a book on plumbing of the Federal Reserve.
+
+One thing striking that I've noticed and they politely hinted at in the episode is the total refusal of people to discuss how important the balance sheet is.  Like Fed doesn't even announce balance sheet expansion anymore.  They literally just started it again ([buried deep in the NY Fed website now](https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details)) and media doesn't even cover it or discuss it.  Policy makers have no serious discussion with the public on whether they should, how much, and why, despite evidence that the balance sheet can be far more powerful than rate actions.
+
+Throughout the episode they discussed numerous central bank structures which I give short summaries of below.  The important thing is not to say \*one system is better than the other\* it's to ask why are we so averse to discussing the most important policy instrument the Fed currently wields?
+
+1\) Ample reserves (also called a ""floor"" system). This is how the Fed runs things now. The Fed keeps a very large supply of reserves in the banking system and steers short-term rates mainly through the interest it pays on reserves. The hope was that this would put rate control on autopilot and separate it from liquidity provision. Hughes says that hasn't happened, pointing to market stress in 2019, 2020, 2023 and late 2025. Reserves are about $3 trillion, versus roughly $30 billion pre-crisis.  Hughes's primary concerns are:
+
+* The balance sheet is large and hard to shrink
+* The Fed gains influence over Treasury markets and over who gets credit
+* The Fed's political independence is weaker.
+
+The interviewer Beckworth adds complacency, a collapsed interbank market, and the central bank becoming lender of first resort.
+
+2) Scared / tiered reserves. Norway's central bank (Norges Bank) is the example. It pays the policy rate only on a bank-specific quota. Quotas sum to 45 billion kroner, but only 35 billion exist, which forces interbank trading. Norway ran an ample-reserves system from 1993 to 2010, which caused problems which made them go back to scarcer reserves. They also noticed that reserves seem to cause an endless hunger for more.  Norges Bank: ""When Norges Bank keeps reserves relatively high for a period, it appears that banks gradually adjust to this level…With ever increasing reserves in the banking system, there is a risk that Norges Bank assumes functions that should be left to the market. It is not Norges Bank’s role to provide funding for banks…If a bank has a deficit of reserves towards the end of the day, banks must be able to deal with this by trading in the interbank market.""  The system quickly adapts to a certain level of liquidity Claudio Borio is described as championing a ""basic scarce reserve"" approach. Duffie is said to favor tiered reserves. This is roughly how the Fed worked before 2008, when reserves were kept scarce and banks traded them with each other.
+
+3) Demand-driven reserves (""fixed-rate, full-allotment"" lending). ECB, Riksbank, and RBA use this. Under this setup, banks borrow as much as they need at a fixed rate, which lets the balance sheet shrink and grow. The advantages are a smaller balance sheet and less hoarding of buffer reserves. The risks are uncertainty about whether it turns into a ceiling system, and the risk that banks keep borrowing and reserves grow.
+
+4) Auction-based supply. Here the central bank sets the quantity of reserves and banks bid for them. Norges Bank also uses this approach.
+
+5) Hughes's proposal: Elastic Reserves. This is a hybrid. The Fed would keep a smaller permanent stock of reserves and supply more through lending facilities when banks need them. Reserves would expand when banks borrow and contract when they repay. Fed lending would be structured so that private lenders would remain banks' first source of funding. It has three tiers of lending:
+
+* A redesigned Standing Repo Facility: overnight, collateralized by Treasuries and MBS, priced about 10 basis points above IOR. Banks would be required to use it, to reduce the stigma of borrowing from the Fed.
+* A new Term Liquidity Facility: weekly auctions of four-month loans against a broader set of collateral, including business loans and mortgages, to help community and regional banks participate. It's modeled on the Fed's 2007 Term Auction Facility.
+* The discount window: largely unchanged, reserved for true emergencies.
+
+TL;DR for WSB -  process of money printer going brrrrr starting up again, how come no one talking about it, SPY calls and chill works no matter what, me ber with the 'tism and fucked asking why",88,193,2026-12-20 18:35:50+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ypllrr/how_come_no_one_in_the_us_wants_to_talk_about_the/,https://www.reddit.com/r/wallstreetbets/comments/1ypllrr/how_come_no_one_in_the_us_wants_to_talk_about_the/,"How come no one in the US wants to talk about the Fed balance sheet? Just listened to a great podcast on Macro Musings interviewing Chris Hughes.  He's a fellow at the Brookings Institution and PhD candidate at Wharton, currently writing a book on plumbing of the Federal Reserve.
+
+One thing striking that I've noticed and they politely hinted at in the episode is the total refusal of people to discuss how important the balance sheet is.  Like Fed doesn't even announce balance sheet expansion anymore.  They literally just started it again ([buried deep in the NY Fed website now](https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details)) and media doesn't even cover it or discuss it.  Policy makers have no serious discussion with the public on whether they should, how much, and why, despite evidence that the balance sheet can be far more powerful than rate actions.
+
+Throughout the episode they discussed numerous central bank structures which I give short summaries of below.  The important thing is not to say \*one system is better than the other\* it's to ask why are we so averse to discussing the most important policy instrument the Fed currently wields?
+
+1\) Ample reserves (also called a ""floor"" system). This is how the Fed runs things now. The Fed keeps a very large supply of reserves in the banking system and steers short-term rates mainly through the interest it pays on reserves. The hope was that this would put rate control on autopilot and separate it from liquidity provision. Hughes says that hasn't happened, pointing to market stress in 2019, 2020, 2023 and late 2025. Reserves are about $3 trillion, versus roughly $30 billion pre-crisis.  Hughes's primary concerns are:
+
+* The balance sheet is large and hard to shrink
+* The Fed gains influence over Treasury markets and over who gets credit
+* The Fed's political independence is weaker.
+
+The interviewer Beckworth adds complacency, a collapsed interbank market, and the central bank becoming lender of first resort.
+
+2) Scared / tiered reserves. Norway's central bank (Norges Bank) is the example. It pays the policy rate only on a bank-specific quota. Quotas sum to 45 billion kroner, but only 35 billion exist, which forces interbank trading. Norway ran an ample-reserves system from 1993 to 2010, which caused problems which made them go back to scarcer reserves. They also noticed that reserves seem to cause an endless hunger for more.  Norges Bank: ""When Norges Bank keeps reserves relatively high for a period, it appears that banks gradually adjust to this level…With ever increasing reserves in the banking system, there is a risk that Norges Bank assumes functions that should be left to the market. It is not Norges Bank’s role to provide funding for banks…If a bank has a deficit of reserves towards the end of the day, banks must be able to deal with this by trading in the interbank market.""  The system quickly adapts to a certain level of liquidity Claudio Borio is described as championing a ""basic scarce reserve"" approach. Duffie is said to favor tiered reserves. This is roughly how the Fed worked before 2008, when reserves were kept scarce and banks traded them with each other.
+
+3) Demand-driven reserves (""fixed-rate, full-allotment"" lending). ECB, Riksbank, and RBA use this. Under this setup, banks borrow as much as they need at a fixed rate, which lets the balance sheet shrink and grow. The advantages are a smaller balance sheet and less hoarding of buffer reserves. The risks are uncertainty about whether it turns into a ceiling system, and the risk that banks keep borrowing and reserves grow.
+
+4) Auction-based supply. Here the central bank sets the quantity of reserves and banks bid for them. Norges Bank also uses this approach.
+
+5) Hughes's proposal: Elastic Reserves. This is a hybrid. The Fed would keep a smaller permanent stock of reserves and supply more through lending facilities when banks need them. Reserves would expand when banks borrow and contract when they repay. Fed lending would be structured so that private lenders would remain banks' first source of funding. It has three tiers of lending:
+
+* A redesigned Standing Repo Facility: overnight, collateralized by Treasuries and MBS, priced about 10 basis points above IOR. Banks would be required to use it, to reduce the stigma of borrowing from the Fed.
+* A new Term Liquidity Facility: weekly auctions of four-month loans against a broader set of collateral, including business loans and mortgages, to help community and regional banks participate. It's modeled on the Fed's 2007 Term Auction Facility.
+* The discount window: largely unchanged, reserved for true emergencies.
+
+TL;DR for WSB -  process of money printer going brrrrr starting up again, how come no one talking about it, SPY calls and chill works no matter what, me ber with the 'tism and fucked asking why","Counter({'ECB': 1, 'RBA': 1, 'MBS': 1, 'IOR': 1, 'SPY': 1})",5,-0.1062,9.756494528795468
+1ypljxd,hot,"Senate approves chip export control bills amid Nvidia scandal, sends to House","Senate approves chip export control bills amid Nvidia scandal, sends to House",448,88,2026-12-20 18:33:41+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ypljxd/senate_approves_chip_export_control_bills_amid/,https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html,"Senate approves chip export control bills amid Nvidia scandal, sends to House Senate approves chip export control bills amid Nvidia scandal, sends to House",Counter(),0,-0.1027,10.595659257474395
+1ypf88g,hot,I managed to underperform the 2026 RGRD index,"Almost a year ago user u/littlecomet111 posted [the 2026 Regard (RGRD) index](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/).
+
+Being the financial genius that I am, I decided to skim through the comments myself and get a head start on the sure-to-be winners before you regards could pump them.
+
+Ended up with a slightly different Top 10 and put in my orders on December 26th.  
+  
+[My original comment](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/comment/om05eul/?context=3)
+
+Well here's how that went.
+
+|Ticker|Invested|Current Value|P/L|
+|:-|:-|:-|:-|
+|MU|$100|$283.16|\+183.16%|
+|NBIS|$100|$120.37|\+20.37%|
+|ITUB|$100|$117.00|\+17.00%|
+|RKLB|$100|$82.99|\-17.01%|
+|POET|$100|$63.80|\-36.20%|
+|PATH|$100|$53.34|\-46.66%|
+|SOFI|$100|$47.71|\-52.29%|
+|AST\*|$100|$38.01|\-61.99%|
+|IREN|$100|$34.13|\-65.87%|
+|TMC|$100|$31.86|\-68.14%|
+|**Total**|**$1,000**|**$872.37**|**-12.76%**|
+
+MU was literally the first stock on my list and I proceeded to spend another $900 making sure I wouldn't make any money.
+
+I also went back and checked what would've happened if I'd just waited for the votes to come in.
+
+|$1,000 on Dec 26, 2025|Dec 18, 2026|Return|
+|:-|:-|:-|
+|S&P 500|$1,053.59|\+5.36%|
+|RGRD|$1,006.04|\+0.60%|
+|My picks|$872.37|\-12.76%|
+
+Also whoever the fuck convinced me to buy TMC i hope you're bagholding with me.
+
+2027 index anyone? I'll fucking do it again.",184,43,2026-12-20 13:51:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ypf88g/i_managed_to_underperform_the_2026_rgrd_index/,https://www.reddit.com/r/wallstreetbets/comments/1ypf88g/i_managed_to_underperform_the_2026_rgrd_index/,"I managed to underperform the 2026 RGRD index Almost a year ago user u/littlecomet111 posted [the 2026 Regard (RGRD) index](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/).
+
+Being the financial genius that I am, I decided to skim through the comments myself and get a head start on the sure-to-be winners before you regards could pump them.
+
+Ended up with a slightly different Top 10 and put in my orders on December 26th.  
+  
+[My original comment](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/comment/om05eul/?context=3)
+
+Well here's how that went.
+
+|Ticker|Invested|Current Value|P/L|
+|:-|:-|:-|:-|
+|MU|$100|$283.16|\+183.16%|
+|NBIS|$100|$120.37|\+20.37%|
+|ITUB|$100|$117.00|\+17.00%|
+|RKLB|$100|$82.99|\-17.01%|
+|POET|$100|$63.80|\-36.20%|
+|PATH|$100|$53.34|\-46.66%|
+|SOFI|$100|$47.71|\-52.29%|
+|AST\*|$100|$38.01|\-61.99%|
+|IREN|$100|$34.13|\-65.87%|
+|TMC|$100|$31.86|\-68.14%|
+|**Total**|**$1,000**|**$872.37**|**-12.76%**|
+
+MU was literally the first stock on my list and I proceeded to spend another $900 making sure I wouldn't make any money.
+
+I also went back and checked what would've happened if I'd just waited for the votes to come in.
+
+|$1,000 on Dec 26, 2025|Dec 18, 2026|Return|
+|:-|:-|:-|
+|S&P 500|$1,053.59|\+5.36%|
+|RGRD|$1,006.04|\+0.60%|
+|My picks|$872.37|\-12.76%|
+
+Also whoever the fuck convinced me to buy TMC i hope you're bagholding with me.
+
+2027 index anyone? I'll fucking do it again.","Counter({'RGRD': 3, 'TMC': 2, 'NBIS': 1, 'ITUB': 1, 'RKLB': 1, 'POET': 1, 'PATH': 1, 'SOFI': 1, 'AST': 1, 'IREN': 1})",13,0.8952,9.004545458996587
+1yp9ngs,hot,"Made $4,410 from $113 on CrowdStrike, and I still have no clue what CrowdStrike actually does.","Planned to buy lotto tickets on CRWD earnings for Dec 1st of this year.... Except CRWD wasn't scheduled to release earnings on that date.... CRDO was. I misread the ticker. 
+
+By a mere stroke of utterly retarded luck, **an NSA warning about encryption** set off a rally in cybersecurity. My next investment will be a set of fucking reading glasses. ",673,59,2026-12-20 08:03:04+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yp9ngs/made_4410_from_113_on_crowdstrike_and_i_still/,https://i.redd.it/s54g9vpa8o8i1.jpeg,"Made $4,410 from $113 on CrowdStrike, and I still have no clue what CrowdStrike actually does. Planned to buy lotto tickets on CRWD earnings for Dec 1st of this year.... Except CRWD wasn't scheduled to release earnings on that date.... CRDO was. I misread the ticker. 
+
+By a mere stroke of utterly retarded luck, **an NSA warning about encryption** set off a rally in cybersecurity. My next investment will be a set of fucking reading glasses.","Counter({'CRWD': 2, 'CRDO': 1, 'NSA': 1})",4,-0.7517,10.607574673134408
+1yp9kfc,hot,What Dario means when he says we need to slow down,,24005,392,2026-12-20 07:58:24+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yp9kfc/what_dario_means_when_he_says_we_need_to_slow_down/,https://v.redd.it/eo6n8lk58o8i1,What Dario means when he says we need to slow down,Counter(),0,0.0,16.059868689954552
+1yp99f4,hot,There’s still time left,,6188,90,2026-12-20 07:38:24+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yp99f4/theres_still_time_left/,https://v.redd.it/3z2405bl4o8i1,There’s still time left,Counter(),0,0.0,13.24138830825621
+1yp7ra9,hot,Worst losses over shortest time,"Let’s hear your 100>0 fastest loss stories. Not like held bags for years then jumped ship. I mean like lost it all in an hour.  I’ll start. 
+
+Lost 20k in 15 min on XIV after hours volemegeddon (2018)
+
+Lost 90k in 30 min on GME when Thomas Peterffy turned off the buy button on IBKR (2021)",202,213,2026-12-20 06:03:16+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yp7ra9/worst_losses_over_shortest_time/,https://www.reddit.com/r/wallstreetbets/comments/1yp7ra9/worst_losses_over_shortest_time/,"Worst losses over shortest time Let’s hear your 100>0 fastest loss stories. Not like held bags for years then jumped ship. I mean like lost it all in an hour.  I’ll start. 
+
+Lost 20k in 15 min on XIV after hours volemegeddon (2018)
+
+Lost 90k in 30 min on GME when Thomas Peterffy turned off the buy button on IBKR (2021)","Counter({'XIV': 1, 'GME': 1, 'IBKR': 1})",3,-0.9533,10.679181994063638
+1yp3330,hot,What I am buying Monday,,0,37,2026-12-20 01:33:33+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yp3330/what_i_am_buying_monday/,https://v.redd.it/ub51rgphbm8i1,What I am buying Monday,Counter(),0,0.0,3.6375861597263857
+1yp2l7d,hot,My options too bullish?,How should I hedge my inner bull?,53,28,2026-12-20 01:05:52+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yp2l7d/my_options_too_bullish/,https://www.reddit.com/gallery/1yp2l7d,My options too bullish? How should I hedge my inner bull?,Counter(),0,0.0,7.356279876550749
+1yozbni,hot,Is it really priced in?,"I started a little early on Friday, maybe I started way too early but I bought 25 ANT puts, Jan 15 $130 strike, just in case the end of the world ISN'T priced in.  Probably should have given myself more time, if we have time.
+
+https://preview.redd.it/hmxkkhgzcl8i1.jpeg?width=966&format=pjpg&auto=webp&s=7ea17eaa4050629f64fa75add4808be762055115
+
+",1065,61,2026-12-19 22:20:22+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yozbni/is_it_really_priced_in/,https://i.redd.it/cj67fl6ocl8i1.jpeg,"Is it really priced in? I started a little early on Friday, maybe I started way too early but I bought 25 ANT puts, Jan 15 $130 strike, just in case the end of the world ISN'T priced in.  Probably should have given myself more time, if we have time.
+
+https://preview.redd.it/hmxkkhgzcl8i1.jpeg?width=966&format=pjpg&auto=webp&s=7ea17eaa4050629f64fa75add4808be762055115","Counter({'ANT': 1, 'ISN': 1})",2,-0.2755,11.098802989770881
 1yoy9c6,hot,It appears brokerage(s) are now showing weekend activity?,"I use WeBull for charts and just noticed that certain tickers are now displaying ""Wknd"" activity.
 
 In my screenshot, NVDA and PLTR have it under the share price.
 
-Just wondering what this is about...?",52,32,2026-12-19 21:29:06+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yoy9c6/it_appears_brokerages_are_now_showing_weekend/,https://i.redd.it/dpmzt9wv3l8i1.jpeg,"It appears brokerage(s) are now showing weekend activity? I use WeBull for charts and just noticed that certain tickers are now displaying ""Wknd"" activity.
+Just wondering what this is about...?",204,59,2026-12-19 21:29:06+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yoy9c6/it_appears_brokerages_are_now_showing_weekend/,https://i.redd.it/dpmzt9wv3l8i1.jpeg,"It appears brokerage(s) are now showing weekend activity? I use WeBull for charts and just noticed that certain tickers are now displaying ""Wknd"" activity.
 
 In my screenshot, NVDA and PLTR have it under the share price.
 
-Just wondering what this is about...?","Counter({'NVDA': 1, 'PLTR': 1})",2,0.5661,7.466799475018602
-1yoxco5,hot,AAA,,0,0,2026-12-19 20:46:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yoxco5/aaa/,https://i.redd.it/p80sc3n6wk8i1.jpeg,AAA,Counter({'AAA': 1}),1,0.0,0.0
-1yote7u,hot,Sp500 Heat Map 20 years ago vs today,"S&P 500 sector weightings (2007 → 2026)
-
-* Information Technology: 14.27% → 35.64% 
-* Financials: 17.00% → 12.29% 
-* Health Care: 11.97% → 10.33% 
-* Consumer Discretionary: 5.49% → 9.68% 
-* Communication Services: 7.87% → 9.38% 
-* Industrials: 11.82% → 8.36% 
-* Consumer Staples: 10.59% → 5.14% 
-* Energy: 12.86% → 3.42% 
-* Utilities: 3.61% → 2.13% 
-* Real Estate: 1.15% → 1.93% 
-* Materials: 3.38% → 1.69% 
-
-Tech now makes up nearly 36% of the S&P500. when looking at 2007, and really most years, the stock market sector weightings were usually pretty well diversified, expect for some years decades ago when oil was hot and Energy made up over 30%. ",1072,154,2026-12-19 17:48:50+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yote7u/sp500_heat_map_20_years_ago_vs_today/,https://www.reddit.com/gallery/1yote7u,"Sp500 Heat Map 20 years ago vs today S&P 500 sector weightings (2007 → 2026)
-
-* Information Technology: 14.27% → 35.64% 
-* Financials: 17.00% → 12.29% 
-* Health Care: 11.97% → 10.33% 
-* Consumer Discretionary: 5.49% → 9.68% 
-* Communication Services: 7.87% → 9.38% 
-* Industrials: 11.82% → 8.36% 
-* Consumer Staples: 10.59% → 5.14% 
-* Energy: 12.86% → 3.42% 
-* Utilities: 3.61% → 2.13% 
-* Real Estate: 1.15% → 1.93% 
-* Materials: 3.38% → 1.69% 
-
-Tech now makes up nearly 36% of the S&P500. when looking at 2007, and really most years, the stock market sector weightings were usually pretty well diversified, expect for some years decades ago when oil was hot and Energy made up over 30%.",Counter(),0,0.8934,12.021638859549945
-1yop93m,hot,SOFI 50% upside?,"I believe SOFI can see an upside of 50%+ over the next 12 months.  
-The stock has really taken a hammering from its ATH of \~$33 (around 60%) and sits at $13 the time I'm writing this. The business itself is expanding into broader markets (home loans, banking, investing and credit cards) not to mention they also provide fintech infrastructure for other businesses. Their bank charter that they had from 2022 also strengthens their position since they can use customer deposits to lend.
-
-This is just a surface level overview, theres still some numbers that really convinced me, in Q3 26 they made a record net revenue of $1.4B, had a net income of $241 million AND management raised their full year outlook.  
-This initial outlook reads an adjusted $6.4B net revenue, $2.24B EBITDA and an EPS of $0.90, thats the number I am focusing on, EPS. Assuming SoFi does achieve an EPS of $0.90 which is in line with analyst estimates, and lets say SoFi gets handed a 22 P/E (which is conservative since its 10% below historical average) that gets me to an implied share price of $19.80.
-
-If you are REALLY optimistic, imagine SoFi actually achieved an EPS of $1.10, investors then are willing to pay a higher P/E of 25, we'd be looking at an implied share price of $27.50. Personally I think we will see something between that $0.90 and $1.10 EPS being achieved.
-
-Another scenario though, SoFi hands out high risk loans, if unemployment rises things might not go as well as expected, so what if EPS comes in at $0.80, and the stock trades at an even lower multiple of say 18P/E, you would still get an implied share price of $14.40, which is still above today's price. I will be watching out for credit quality, SoFi still hands out unsecured personal loans which can get ugly if the economy isn't too hot.
-
-TLDR
-
-SoFi is undervalued, atleast thats what the forecasts say.",0,72,2026-12-19 14:42:34+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yop93m/sofi_50_upside/,https://www.reddit.com/r/wallstreetbets/comments/1yop93m/sofi_50_upside/,"SOFI 50% upside? I believe SOFI can see an upside of 50%+ over the next 12 months.  
-The stock has really taken a hammering from its ATH of \~$33 (around 60%) and sits at $13 the time I'm writing this. The business itself is expanding into broader markets (home loans, banking, investing and credit cards) not to mention they also provide fintech infrastructure for other businesses. Their bank charter that they had from 2022 also strengthens their position since they can use customer deposits to lend.
-
-This is just a surface level overview, theres still some numbers that really convinced me, in Q3 26 they made a record net revenue of $1.4B, had a net income of $241 million AND management raised their full year outlook.  
-This initial outlook reads an adjusted $6.4B net revenue, $2.24B EBITDA and an EPS of $0.90, thats the number I am focusing on, EPS. Assuming SoFi does achieve an EPS of $0.90 which is in line with analyst estimates, and lets say SoFi gets handed a 22 P/E (which is conservative since its 10% below historical average) that gets me to an implied share price of $19.80.
-
-If you are REALLY optimistic, imagine SoFi actually achieved an EPS of $1.10, investors then are willing to pay a higher P/E of 25, we'd be looking at an implied share price of $27.50. Personally I think we will see something between that $0.90 and $1.10 EPS being achieved.
-
-Another scenario though, SoFi hands out high risk loans, if unemployment rises things might not go as well as expected, so what if EPS comes in at $0.80, and the stock trades at an even lower multiple of say 18P/E, you would still get an implied share price of $14.40, which is still above today's price. I will be watching out for credit quality, SoFi still hands out unsecured personal loans which can get ugly if the economy isn't too hot.
-
-TLDR
-
-SoFi is undervalued, atleast thats what the forecasts say.","Counter({'SOFI': 2, 'AND': 1})",3,0.7274,4.290459441148391
-1yoovw6,hot,"Shorting $ANT is the equivalent of standing in front of a 30,000 TON freight train (Repost with position).","I have a reasonable belief that $ANT will have a 13T market cap by the end of next year.
-
-Now, this implies that Anthropic will be 2-3x larger than the entire 2030 enterprise AI is projected to be, and the highest current 12-month price target is **$300, set by Arete Research with an implied market cap \~$4T.**
-
-Where it's stated ""***Evolves into a Microsoft/NVIDEA-scale platform***"".
-
-Now, let me touch on this.
-
-ANT's implied gross margin (cost of revenue only) went from a negative -94.8% in FY2024 to a positive \~85.5% 9M 2026.
-
-To put this into perspective, NVDA's gross margin is \~75%.
-
-Yeah, but you can't compare a debt driven company against NVDA who's chips power AI, right?
-
-See, that's the thing: creating these AI models can be \~**10x more profitable than creating the chips they run on.**
-
-ANT spent **$18.8B on compute and infrastructure in the first 9 months of 2026, while the actual cost of revenue was \~$4.8B.**
-
-Where the fuck did the other $14B go?
-
-***Training, research, internal workloads, etc.***
-
-Obviously, these are still expenses, and before someone tells me I don't understand financial statements, I'm aware that ANT isn't pocketing 85.5% of its revenue.
-
-However, the economics behind actually providing the product to paying customers are considerably better than I think most people realise.
-
-In the first 9 months of 2026, revenue increased \~1,206% YoY while compute and infrastructure expenses increased \~329%.
-
-Let that sink in for a second. (It's fucking insane I know, and I'm retarded, and even I can understand how insane this is).
-
-Everyone and there nan knows what ChatGPT is. Ask the average person walking down the street what Claude is, and they will probably tell you it's some French baguette.
-
-Yet, according to Menlo Ventures, enterprise LLM API spending is currently distributed as follows.
-
-1. Anthropic **55%, previously 40%**
-2. *OpenAI* ***31%, previously 27%***
-3. *Google* ***9%, previously 21%***
-
-Coding alone accounts for \~$34B of enterprise AI application spending.
-
-You can probably see where I'm going with this. Anyway...
-
-ANT's net revenue retention as of September 2026 was approximately **900%.**
-
-Yes, 900%.
-
-They went from having just over 950 customers generating at least $100k in trailing 12-month revenue to over 11,900 in a year.
-
-Existing customers are spending considerably more money, while the number of large customers is increasing at an absurd rate.
-
-Whether they can maintain anything remotely close to this is another question.
-
-Now, for some tinfoil >:)
-
-Five years ago, if I told you a company that makes virtual fucking bots would be worth $2T shortly after its IPO, you'd probably have told me to lay off whatever the fuck I was smoking.
-
-***Now, something I don't think many people can actually comprehend, myself included, is the rate at which AI is improving.***
-
-Especially when you take into consideration that **AI is actively helping develop AI (which majorly plays into my thesis).**
-
-Anthropic released some interesting information on December 15th.
-
-* Claude agents author over 90% of changes merged into Anthropic's main codebase.
-* Claude went from leading under 1% of their AI R&D in February to 26% in August (absolutely insane rate of scale)
-* Their measured rate of capability improvement has more than doubled since late 2025.
-* Agent working hours increased approximately 500x
-
-Now, what happens when that 26% becomes 50%?
-
-What happens when it becomes 80%?
-
-What happens when the models responsible for developing the next generation of models are considerably more intelligent and efficient than the models that developed them?
-
-***>>This is referred to as recursive self-improvement.<<***
-
-I believe we're approaching a point where our current expectations for technological development could be hilariously fucking wrong.
-
-And the part that's insane to me is that Anthropic gets to use its own product to improve its own product, which it can then sell to other companies to improve their products.
-
-READ THAT AGAIN. IT'S FUCKING RETARDED I KNOW
-
-***Now, let me give you a question to answer yourself.***
-
-**How much is the ability to automate even a fraction of the world's knowledge work actually worth?**
-
-I work in AI myself; now, that doesn't mean I have special knowledge or some insider bullshit; I have just had the pleasure of seeing how sector-wide AI research is going.
-
-Software engineering, financial services, healthcare, pharmaceutical research, manufacturing, customer services, legal services, literally everything you can fucking think of.
-
-# So, where did I pull $13T from??
-
-Partially, my ass, obviously...
-
-Let's look at their quarterly revenue.
-
-|Quarter|Revenue|
-|:-|:-|
-||
-|Q1 2025|$400M|
-|Q2 2025|$800M|
-|Q3 2025|$1.4B|
-|Q4 2025|$2B|
-|Q1 2026|$4.7B|
-|Q2 2026|$11.6B|
-|Q3 2026|$17B|
-
-You see that??
-
-An increase of **$10B in a single fucking month.**
-
-**A SINGLE FUCKING MONTH. -**
-
-That's approximately **14% MoM.**
-
-As of October 31st, Anthropic's annualised revenue run rate was \~$81B.
-
-Now, hypothetically, if we were to compound that $81B at various monthly growth rates until December 2027, we'd have the following.
-
-|Monthly growth|December 2027 annualised revenue|
-|:-|:-|
-||
-|5%|$160B|
-|8%|$238B|
-|10%|$308B|
-|12%|$396B|
-|14%|$507B|
-|16%|$648B|
-|18%|$822B|
-|20%|$1.04T|
-
-Before anyone starts crying, yes, I'm aware annualised revenue isn't actual recognised annual revenue.
-
-I'm also aware that maintaining 14% monthly growth as a company of this size would be absolutely fucking ridiculous.
-
-***That's literally my thesis.***
-
-At a \~$2.1T market cap against October's $81B annualised revenue, ANT is trading at approximately 26x that run rate.
-
-Assuming the market continues pricing ANT at a similar multiple:
-
-**$507B × 26 = $13.18T.**
-
-Now, if you believe revenue growth will fall off a fucking cliff, or that the market will stop assigning ANT such a high multiple, then obviously you'll think I'm retarded (I am).
-
-Now, what works against my thesis??
-
-# Bear case
-
-* The market decides that paying 26x annualised revenue for a company is fucking stupid.
-* I'm retarded
-
-# TLDR
-
-I believe people are severely underestimating the rate at which AI will develop throughout 2027, the amount of money enterprises will be willing to spend on it, and the potential for AI to accelerate its own development.
-
-I believe Anthropic is exceptionally well positioned to capitalise on all three.
-
-I also believe that, similar to TSLA, the market could continue assigning ANT a ridiculous valuation based on future potential.
-
-**Price prediction for EOY 2027 is around $950–$1,000.**
-
-**with an Implied market cap of $13–13.7T, assuming minimal dilution.**
-
-**Big one: minimal dilution. Please lord Dario, don't fuck me :blush\_emoji:**
-
-My position is \~ 23 shares of 3ANT, a 3x daily leveraged Anthropic ETP listed on the LSE.
-
-I will be increasing my position; I will be tripling it on Monday LSE open.
-
-Yes it's not much, but I'm not a complete degenerate like some of you retards (I lied, I am).
-
-You are ***not*** welcome to poke holes in my thesis; I will stay delusional until I am rich.
-
-(This will literally just pay for me to go to Japan, indefinitely.)
-
-Thanks, regards, BandicootFormer3045 OUT!! (That sounded good in my head; I hope it sounds good in yours too).
-
-**P.S. One last note: I believe analyst ratings are forced to be conservative, as otherwise they could lose all credibility. I.e. goldman isn't going to put a $1000 price target as they would get laughed off the face of the earth, but I personally aren't considered cool, so I can give it a $1000 price target.**
-
-^(Repost with position - I imagine my post was removed because someone really wanted to see my \~£200 position lmfaoooooo)
-
-^(Will be adding another £500 to my position on Monday, to put my money where my mouth is.) 
-
-^(Will update once done.) 
-
-https://preview.redd.it/au8237gwzi8i1.png?width=296&format=png&auto=webp&s=668121137e7c0978e5680fdf12f7fe4d2bbaa38b
-
-",0,124,2026-12-19 14:25:24+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yoovw6/shorting_ant_is_the_equivalent_of_standing_in/,https://www.reddit.com/r/wallstreetbets/comments/1yoovw6/shorting_ant_is_the_equivalent_of_standing_in/,"Shorting $ANT is the equivalent of standing in front of a 30,000 TON freight train (Repost with position). I have a reasonable belief that $ANT will have a 13T market cap by the end of next year.
-
-Now, this implies that Anthropic will be 2-3x larger than the entire 2030 enterprise AI is projected to be, and the highest current 12-month price target is **$300, set by Arete Research with an implied market cap \~$4T.**
-
-Where it's stated ""***Evolves into a Microsoft/NVIDEA-scale platform***"".
-
-Now, let me touch on this.
-
-ANT's implied gross margin (cost of revenue only) went from a negative -94.8% in FY2024 to a positive \~85.5% 9M 2026.
-
-To put this into perspective, NVDA's gross margin is \~75%.
-
-Yeah, but you can't compare a debt driven company against NVDA who's chips power AI, right?
-
-See, that's the thing: creating these AI models can be \~**10x more profitable than creating the chips they run on.**
-
-ANT spent **$18.8B on compute and infrastructure in the first 9 months of 2026, while the actual cost of revenue was \~$4.8B.**
-
-Where the fuck did the other $14B go?
-
-***Training, research, internal workloads, etc.***
-
-Obviously, these are still expenses, and before someone tells me I don't understand financial statements, I'm aware that ANT isn't pocketing 85.5% of its revenue.
-
-However, the economics behind actually providing the product to paying customers are considerably better than I think most people realise.
-
-In the first 9 months of 2026, revenue increased \~1,206% YoY while compute and infrastructure expenses increased \~329%.
-
-Let that sink in for a second. (It's fucking insane I know, and I'm retarded, and even I can understand how insane this is).
-
-Everyone and there nan knows what ChatGPT is. Ask the average person walking down the street what Claude is, and they will probably tell you it's some French baguette.
-
-Yet, according to Menlo Ventures, enterprise LLM API spending is currently distributed as follows.
-
-1. Anthropic **55%, previously 40%**
-2. *OpenAI* ***31%, previously 27%***
-3. *Google* ***9%, previously 21%***
-
-Coding alone accounts for \~$34B of enterprise AI application spending.
-
-You can probably see where I'm going with this. Anyway...
-
-ANT's net revenue retention as of September 2026 was approximately **900%.**
-
-Yes, 900%.
-
-They went from having just over 950 customers generating at least $100k in trailing 12-month revenue to over 11,900 in a year.
-
-Existing customers are spending considerably more money, while the number of large customers is increasing at an absurd rate.
-
-Whether they can maintain anything remotely close to this is another question.
-
-Now, for some tinfoil >:)
-
-Five years ago, if I told you a company that makes virtual fucking bots would be worth $2T shortly after its IPO, you'd probably have told me to lay off whatever the fuck I was smoking.
-
-***Now, something I don't think many people can actually comprehend, myself included, is the rate at which AI is improving.***
-
-Especially when you take into consideration that **AI is actively helping develop AI (which majorly plays into my thesis).**
-
-Anthropic released some interesting information on December 15th.
-
-* Claude agents author over 90% of changes merged into Anthropic's main codebase.
-* Claude went from leading under 1% of their AI R&D in February to 26% in August (absolutely insane rate of scale)
-* Their measured rate of capability improvement has more than doubled since late 2025.
-* Agent working hours increased approximately 500x
-
-Now, what happens when that 26% becomes 50%?
-
-What happens when it becomes 80%?
-
-What happens when the models responsible for developing the next generation of models are considerably more intelligent and efficient than the models that developed them?
-
-***>>This is referred to as recursive self-improvement.<<***
-
-I believe we're approaching a point where our current expectations for technological development could be hilariously fucking wrong.
-
-And the part that's insane to me is that Anthropic gets to use its own product to improve its own product, which it can then sell to other companies to improve their products.
-
-READ THAT AGAIN. IT'S FUCKING RETARDED I KNOW
-
-***Now, let me give you a question to answer yourself.***
-
-**How much is the ability to automate even a fraction of the world's knowledge work actually worth?**
-
-I work in AI myself; now, that doesn't mean I have special knowledge or some insider bullshit; I have just had the pleasure of seeing how sector-wide AI research is going.
-
-Software engineering, financial services, healthcare, pharmaceutical research, manufacturing, customer services, legal services, literally everything you can fucking think of.
-
-# So, where did I pull $13T from??
-
-Partially, my ass, obviously...
-
-Let's look at their quarterly revenue.
-
-|Quarter|Revenue|
-|:-|:-|
-||
-|Q1 2025|$400M|
-|Q2 2025|$800M|
-|Q3 2025|$1.4B|
-|Q4 2025|$2B|
-|Q1 2026|$4.7B|
-|Q2 2026|$11.6B|
-|Q3 2026|$17B|
-
-You see that??
-
-An increase of **$10B in a single fucking month.**
-
-**A SINGLE FUCKING MONTH. -**
-
-That's approximately **14% MoM.**
-
-As of October 31st, Anthropic's annualised revenue run rate was \~$81B.
-
-Now, hypothetically, if we were to compound that $81B at various monthly growth rates until December 2027, we'd have the following.
-
-|Monthly growth|December 2027 annualised revenue|
-|:-|:-|
-||
-|5%|$160B|
-|8%|$238B|
-|10%|$308B|
-|12%|$396B|
-|14%|$507B|
-|16%|$648B|
-|18%|$822B|
-|20%|$1.04T|
-
-Before anyone starts crying, yes, I'm aware annualised revenue isn't actual recognised annual revenue.
-
-I'm also aware that maintaining 14% monthly growth as a company of this size would be absolutely fucking ridiculous.
-
-***That's literally my thesis.***
-
-At a \~$2.1T market cap against October's $81B annualised revenue, ANT is trading at approximately 26x that run rate.
-
-Assuming the market continues pricing ANT at a similar multiple:
-
-**$507B × 26 = $13.18T.**
-
-Now, if you believe revenue growth will fall off a fucking cliff, or that the market will stop assigning ANT such a high multiple, then obviously you'll think I'm retarded (I am).
-
-Now, what works against my thesis??
-
-# Bear case
-
-* The market decides that paying 26x annualised revenue for a company is fucking stupid.
-* I'm retarded
-
-# TLDR
-
-I believe people are severely underestimating the rate at which AI will develop throughout 2027, the amount of money enterprises will be willing to spend on it, and the potential for AI to accelerate its own development.
-
-I believe Anthropic is exceptionally well positioned to capitalise on all three.
-
-I also believe that, similar to TSLA, the market could continue assigning ANT a ridiculous valuation based on future potential.
-
-**Price prediction for EOY 2027 is around $950–$1,000.**
-
-**with an Implied market cap of $13–13.7T, assuming minimal dilution.**
-
-**Big one: minimal dilution. Please lord Dario, don't fuck me :blush\_emoji:**
-
-My position is \~ 23 shares of 3ANT, a 3x daily leveraged Anthropic ETP listed on the LSE.
-
-I will be increasing my position; I will be tripling it on Monday LSE open.
-
-Yes it's not much, but I'm not a complete degenerate like some of you retards (I lied, I am).
-
-You are ***not*** welcome to poke holes in my thesis; I will stay delusional until I am rich.
-
-(This will literally just pay for me to go to Japan, indefinitely.)
-
-Thanks, regards, BandicootFormer3045 OUT!! (That sounded good in my head; I hope it sounds good in yours too).
-
-**P.S. One last note: I believe analyst ratings are forced to be conservative, as otherwise they could lose all credibility. I.e. goldman isn't going to put a $1000 price target as they would get laughed off the face of the earth, but I personally aren't considered cool, so I can give it a $1000 price target.**
-
-^(Repost with position - I imagine my post was removed because someone really wanted to see my \~£200 position lmfaoooooo)
-
-^(Will be adding another £500 to my position on Monday, to put my money where my mouth is.) 
-
-^(Will update once done.) 
-
-https://preview.redd.it/au8237gwzi8i1.png?width=296&format=png&auto=webp&s=668121137e7c0978e5680fdf12f7fe4d2bbaa38b","Counter({'ANT': 12, 'NVDA': 2, 'LSE': 2, 'TON': 1, 'LLM': 1, 'API': 1, 'READ': 1, 'THAT': 1, 'AGAIN': 1, 'KNOW': 1, 'MONTH': 1, 'TSLA': 1, 'EOY': 1, 'ETP': 1, 'OUT': 1})",28,0.9167,4.8283137373023015
-1yochrd,hot,Last trade of the year!,"Bought and sold Tesla stocks in a week! I think this is my last trade to end off a great year! Thanks if anyone was here to witness my McDonald’s stock adventure, that was probably the craziest part of the year. ",103,20,2026-12-19 02:08:04+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yochrd/last_trade_of_the_year/,https://www.reddit.com/gallery/1yochrd,"Last trade of the year! Bought and sold Tesla stocks in a week! I think this is my last trade to end off a great year! Thanks if anyone was here to witness my McDonald’s stock adventure, that was probably the craziest part of the year.",Counter(),0,0.8743,7.688913336864795
+Just wondering what this is about...?","Counter({'NVDA': 1, 'PLTR': 1})",2,0.5661,9.41735454136051
+1yochrd,hot,Last trade of the year!,"Bought and sold Tesla stocks in a week! I think this is my last trade to end off a great year! Thanks if anyone was here to witness my McDonald’s stock adventure, that was probably the craziest part of the year. ",140,25,2026-12-19 02:08:04+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yochrd/last_trade_of_the_year/,https://www.reddit.com/gallery/1yochrd,"Last trade of the year! Bought and sold Tesla stocks in a week! I think this is my last trade to end off a great year! Thanks if anyone was here to witness my McDonald’s stock adventure, that was probably the craziest part of the year.",Counter(),0,0.8743,8.20685642839965
 1yobpvg,hot,$290k week 🚀,"Posted a few times this year about having a pretty solid blue chip portfolio and dipping into margin and scalping share of MU/SNDK/SKHY.
 
 https://www.reddit.com/r/wallstreetbets/s/qG2adpvt8r
@@ -467,7 +193,7 @@ Taking the bulk out and keeping it as cash and will continue to gamble the rest.
 
 My advice, keep your blue chips away from your gambling and seperate accounts.  
 
-See you Monday ",675,115,2026-12-19 01:26:56+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yobpvg/290k_week/,https://i.redd.it/1sq0arpe5f8i1.png,"$290k week 🚀 Posted a few times this year about having a pretty solid blue chip portfolio and dipping into margin and scalping share of MU/SNDK/SKHY.
+See you Monday ",792,131,2026-12-19 01:26:56+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yobpvg/290k_week/,https://i.redd.it/1sq0arpe5f8i1.png,"$290k week 🚀 Posted a few times this year about having a pretty solid blue chip portfolio and dipping into margin and scalping share of MU/SNDK/SKHY.
 
 https://www.reddit.com/r/wallstreetbets/s/qG2adpvt8r
 
@@ -497,23 +223,23 @@ Taking the bulk out and keeping it as cash and will continue to gamble the rest.
 
 My advice, keep your blue chips away from your gambling and seperate accounts.  
 
-See you Monday","Counter({'NVDA': 3, 'SNDK': 2, 'QQQ': 2, 'SKHY': 1, 'IBKR': 1, 'SNXX': 1, 'ESPP': 1})",11,-0.5943,11.269783267149329
-1yo9zh3,hot,Don't forget your annual tax-deductible donations,,1455,75,2026-12-19 00:00:30+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo9zh3/dont_forget_your_annual_taxdeductible_donations/,https://i.redd.it/iwvxemvlpe8i1.jpeg,Don't forget your annual tax-deductible donations,Counter(),0,0.1695,11.614181569042962
+See you Monday","Counter({'NVDA': 3, 'SNDK': 2, 'QQQ': 2, 'SKHY': 1, 'IBKR': 1, 'SNXX': 1, 'ESPP': 1})",11,-0.5943,11.558625144221217
+1yo9zh3,hot,Don't forget your annual tax-deductible donations,,1781,84,2026-12-19 00:00:30+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo9zh3/dont_forget_your_annual_taxdeductible_donations/,https://i.redd.it/iwvxemvlpe8i1.jpeg,Don't forget your annual tax-deductible donations,Counter(),0,0.1695,11.928142864521071
 1yo973k,hot,Anthropic Play,"okay, this might be the most degenerate play you will ever see someone doing here.
 
 Might be super cooked next week but you know the WSB practice. You gotta go crazy once in a lifetime.
 
 For too many of you being too pussy about buying puts for Anthropic. Watch and learn
 
-Set urself a reminder and let’s talk again on Monday!",174,172,2026-12-18 23:22:06+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo973k/anthropic_play/,https://i.redd.it/oodrv6z4je8i1.png,"Anthropic Play okay, this might be the most degenerate play you will ever see someone doing here.
+Set urself a reminder and let’s talk again on Monday!",203,183,2026-12-18 23:22:06+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo973k/anthropic_play/,https://i.redd.it/oodrv6z4je8i1.png,"Anthropic Play okay, this might be the most degenerate play you will ever see someone doing here.
 
 Might be super cooked next week but you know the WSB practice. You gotta go crazy once in a lifetime.
 
 For too many of you being too pussy about buying puts for Anthropic. Watch and learn
 
-Set urself a reminder and let’s talk again on Monday!",Counter(),0,0.3881,10.318077568421295
-1yo670q,hot,Weekend Discussion Thread for the Weekend of December 19-20,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo670q),85,7440,2026-12-18 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo670q/weekend_discussion_thread_for_the_weekend_of/,https://www.reddit.com/r/wallstreetbets/comments/1yo670q/weekend_discussion_thread_for_the_weekend_of/,Weekend Discussion Thread for the Weekend of December 19-20 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo670q),Counter(),0,-0.2411,13.369107823650769
-1yo36j9,hot,Full porting ANT shorts,Pretty risky trade but honestly it’s beyond me how this unprofitable company is climbing everyday and is worth 2T.,549,450,2026-12-18 18:50:49+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo36j9/full_porting_ant_shorts/,https://i.redd.it/fyfxamjq6d8i1.jpeg,Full porting ANT shorts Pretty risky trade but honestly it’s beyond me how this unprofitable company is climbing everyday and is worth 2T.,Counter({'ANT': 1}),1,0.7935,12.421385617729195
+Set urself a reminder and let’s talk again on Monday!",Counter(),0,0.3881,10.533055751453201
+1yo670q,hot,Weekend Discussion Thread for the Weekend of December 19-20,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo670q),102,11417,2026-12-18 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo670q/weekend_discussion_thread_for_the_weekend_of/,https://www.reddit.com/r/wallstreetbets/comments/1yo670q/weekend_discussion_thread_for_the_weekend_of/,Weekend Discussion Thread for the Weekend of December 19-20 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo670q),Counter(),0,-0.2411,13.97767532475384
+1yo36j9,hot,Full porting ANT shorts,Pretty risky trade but honestly it’s beyond me how this unprofitable company is climbing everyday and is worth 2T.,609,466,2026-12-18 18:50:49+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo36j9/full_porting_ant_shorts/,https://i.redd.it/fyfxamjq6d8i1.jpeg,Full porting ANT shorts Pretty risky trade but honestly it’s beyond me how this unprofitable company is climbing everyday and is worth 2T.,Counter({'ANT': 1}),1,0.7935,12.559788214836255
 1yo2v8p,hot,Tried to sell my $OPEN calls. Turns out I was the entire demand,"**$OPEN up 11% today. Don't miss your chance** 
 
 Some of you might remember my OPEN thesis. I believed in idiots.
@@ -524,7 +250,7 @@ I don’t even want the money back. I just want this shit off my screen.
 I still believe in WSB. Nobody needs some shitty lottery tickets?
 
 Apparently, I’m diamond handing against my will.  
-P.S. Originally bought June 2. The November 24 date appeared after the warrant-related position consolidation",240,144,2026-12-18 18:37:28+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo2v8p/tried_to_sell_my_open_calls_turns_out_i_was_the/,https://www.reddit.com/gallery/1yo2v8p,"Tried to sell my $OPEN calls. Turns out I was the entire demand **$OPEN up 11% today. Don't miss your chance** 
+P.S. Originally bought June 2. The November 24 date appeared after the warrant-related position consolidation",288,158,2026-12-18 18:37:28+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo2v8p/tried_to_sell_my_open_calls_turns_out_i_was_the/,https://www.reddit.com/gallery/1yo2v8p,"Tried to sell my $OPEN calls. Turns out I was the entire demand **$OPEN up 11% today. Don't miss your chance** 
 
 Some of you might remember my OPEN thesis. I believed in idiots.
 
@@ -534,8 +260,8 @@ I don’t even want the money back. I just want this shit off my screen.
 I still believe in WSB. Nobody needs some shitty lottery tickets?
 
 Apparently, I’m diamond handing against my will.  
-P.S. Originally bought June 2. The November 24 date appeared after the warrant-related position consolidation",Counter({'OPEN': 6}),6,-0.7101,10.461530675911229
-1yo1z1e,hot,"Weekly Earnings Thread Dec 21 - Dec 25, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo1z1e),13,10,2026-12-18 18:00:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo1z1e/weekly_earnings_thread_dec_21_dec_25_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yo1z1e/weekly_earnings_thread_dec_21_dec_25_2026/,"Weekly Earnings Thread Dec 21 - Dec 25, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo1z1e)",Counter(),0,-0.2411,5.0369526024136295
+P.S. Originally bought June 2. The November 24 date appeared after the warrant-related position consolidation",Counter({'OPEN': 6}),6,-0.7101,10.735330890332664
+1yo1z1e,hot,"Weekly Earnings Thread Dec 21 - Dec 25, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo1z1e),13,14,2026-12-18 18:00:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo1z1e/weekly_earnings_thread_dec_21_dec_25_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yo1z1e/weekly_earnings_thread_dec_21_dec_25_2026/,"Weekly Earnings Thread Dec 21 - Dec 25, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yo1z1e)",Counter(),0,-0.2411,5.347107530717469
 1yo0cya,hot,Shorting ANT = Free Money,"ANT has been rallying due to the NASDAQ inclusion news and market bullshit. It will be added to the NASDAQ index next Monday. The last stock that I remember that was added into the index was Reddit, which experienced heavy buying pressure and then immediately sold off after being added. This shit is already at almost 2T market cap. Next year, there are more potential rate hikes, AI fears still lingering, shares unlocked, profit taking from smart investors and dumbasses who will buy the top and the CEO basically begging handouts from everyone, I think it's basically free money shorting it. I started a short position yesterday. If it's goes above 150, I will double down. I just shorted instead of buying puts since premiums and IV are too high. I also didn't know you need 200% margin maintenance so I can only add another 100 shares. Anyways, my price target is $69 by February.
 
 https://preview.redd.it/pzk6tjh3mc8i1.png?width=1037&format=png&auto=webp&s=38f60ca5659a6e3a0797034347d57460a2a58ea4
@@ -545,16 +271,16 @@ EDIT: I'm all in. I have more BP, but because the maintenance requirement is 200
 
 https://preview.redd.it/56cszjfo2d8i1.png?width=335&format=png&auto=webp&s=6fb597809918dfcece1393b91b681c3e562a521d
 
-",561,563,2026-12-18 16:56:02+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo0cya/shorting_ant_free_money/,https://www.reddit.com/r/wallstreetbets/comments/1yo0cya/shorting_ant_free_money/,"Shorting ANT = Free Money ANT has been rallying due to the NASDAQ inclusion news and market bullshit. It will be added to the NASDAQ index next Monday. The last stock that I remember that was added into the index was Reddit, which experienced heavy buying pressure and then immediately sold off after being added. This shit is already at almost 2T market cap. Next year, there are more potential rate hikes, AI fears still lingering, shares unlocked, profit taking from smart investors and dumbasses who will buy the top and the CEO basically begging handouts from everyone, I think it's basically free money shorting it. I started a short position yesterday. If it's goes above 150, I will double down. I just shorted instead of buying puts since premiums and IV are too high. I also didn't know you need 200% margin maintenance so I can only add another 100 shares. Anyways, my price target is $69 by February.
+",721,628,2026-12-18 16:56:02+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yo0cya/shorting_ant_free_money/,https://www.reddit.com/r/wallstreetbets/comments/1yo0cya/shorting_ant_free_money/,"Shorting ANT = Free Money ANT has been rallying due to the NASDAQ inclusion news and market bullshit. It will be added to the NASDAQ index next Monday. The last stock that I remember that was added into the index was Reddit, which experienced heavy buying pressure and then immediately sold off after being added. This shit is already at almost 2T market cap. Next year, there are more potential rate hikes, AI fears still lingering, shares unlocked, profit taking from smart investors and dumbasses who will buy the top and the CEO basically begging handouts from everyone, I think it's basically free money shorting it. I started a short position yesterday. If it's goes above 150, I will double down. I just shorted instead of buying puts since premiums and IV are too high. I also didn't know you need 200% margin maintenance so I can only add another 100 shares. Anyways, my price target is $69 by February.
 
 https://preview.redd.it/pzk6tjh3mc8i1.png?width=1037&format=png&auto=webp&s=38f60ca5659a6e3a0797034347d57460a2a58ea4
 
   
 EDIT: I'm all in. I have more BP, but because the maintenance requirement is 200%, I can't buy anymore. Next week, I'm expecting a big dip. We'll see what happens.
 
-https://preview.redd.it/56cszjfo2d8i1.png?width=335&format=png&auto=webp&s=6fb597809918dfcece1393b91b681c3e562a521d",Counter({'ANT': 2}),2,0.4329,12.66655610139175
-1ynz3jr,hot,"$621,782 lost in one trade 😎","I’ve become a huge gambling Addict. After making 1M in 2 weeks, it really did destroy my perception on everything. 😅 It didn’t matter what you guys said, nothing that you guys can say would’ve changed what happened. I believe the 621k loss was from 11/30 when they expired. At that time, I would’ve rather watched it go to zero and keep hanging onto the hope that it would go down the end of the day, then to sell for scraps. It was by far my worst trade ever, oopsie! 😇 it was like a game to me. It was so fun, until it wasn’t. 🤣 I didn’t even wanna work anymore. I had lost all will to even do anything But day trade. I was SO obsessed. I knew I had just gotten lucky, but I wanted more and got greedy. Right now I have got about $250k and honestly, I’m ok with that. I am a 25-year-old guy, and now have more money than I ever had dreamed of. As of today I am retired from options. I’ve completely lost interest. I’ve decided this is definitely the time to step away. It really was a fun ride. It wasn’t even about the money at the end of the day, it was about the rush. I don’t regret anything. I had -$600 in my bank account a couple months ago. At the end of the day, I’m up like 250k on the year. That loss definitely hurt, but it definitely was a wake up call, which I really needed. I’m very excited to see how you guys make fun of me, as I definitely deserve it. 🤣 This is my ACTUAL retirement post for options, as I’m probably gonna take the entire next year off of work and enjoy my money and go on vacation. 😁 I will absolutely be lurking though to see what kind of crazy posts you guys make. I love WSB so much. So fun and yall are funny AF. Honestly, I don’t really care about investing that much right now with how manipulated the stock market is. Just gonna be dollar cost averaging from now on, no more timing the market. This game is not for the weak, very stressful. I can’t lie though, I had so much fun. Thank you all for helping me make more money then I could ever dream of. It’s time to actually protect this wealth. No crying in the casino. I love you all. ❤️🎰🤑 Goinginsane29 OUT 😎✌️",2605,1226,2026-12-18 16:04:42+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynz3jr/621782_lost_in_one_trade/,https://www.reddit.com/gallery/1ynz3jr,"$621,782 lost in one trade 😎 I’ve become a huge gambling Addict. After making 1M in 2 weeks, it really did destroy my perception on everything. 😅 It didn’t matter what you guys said, nothing that you guys can say would’ve changed what happened. I believe the 621k loss was from 11/30 when they expired. At that time, I would’ve rather watched it go to zero and keep hanging onto the hope that it would go down the end of the day, then to sell for scraps. It was by far my worst trade ever, oopsie! 😇 it was like a game to me. It was so fun, until it wasn’t. 🤣 I didn’t even wanna work anymore. I had lost all will to even do anything But day trade. I was SO obsessed. I knew I had just gotten lucky, but I wanted more and got greedy. Right now I have got about $250k and honestly, I’m ok with that. I am a 25-year-old guy, and now have more money than I ever had dreamed of. As of today I am retired from options. I’ve completely lost interest. I’ve decided this is definitely the time to step away. It really was a fun ride. It wasn’t even about the money at the end of the day, it was about the rush. I don’t regret anything. I had -$600 in my bank account a couple months ago. At the end of the day, I’m up like 250k on the year. That loss definitely hurt, but it definitely was a wake up call, which I really needed. I’m very excited to see how you guys make fun of me, as I definitely deserve it. 🤣 This is my ACTUAL retirement post for options, as I’m probably gonna take the entire next year off of work and enjoy my money and go on vacation. 😁 I will absolutely be lurking though to see what kind of crazy posts you guys make. I love WSB so much. So fun and yall are funny AF. Honestly, I don’t really care about investing that much right now with how manipulated the stock market is. Just gonna be dollar cost averaging from now on, no more timing the market. This game is not for the weak, very stressful. I can’t lie though, I had so much fun. Thank you all for helping me make more money then I could ever dream of. It’s time to actually protect this wealth. No crying in the casino. I love you all. ❤️🎰🤑 Goinginsane29 OUT 😎✌️",Counter({'OUT': 1}),1,0.997,14.977899202395701
-1ynxluw,hot,"BB beats earnings and revenue expectations Q3 2027, revenue up 15% yoy and QNX software revenue climbs record 35%",,254,45,2026-12-18 15:03:01+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynxluw/bb_beats_earnings_and_revenue_expectations_q3/,https://qz.com/blackberry-raises-outlook-qnx-revenue-growth-121826,"BB beats earnings and revenue expectations Q3 2027, revenue up 15% yoy and QNX software revenue climbs record 35%",Counter({'QNX': 1}),1,0.0,9.36990494164752
+https://preview.redd.it/56cszjfo2d8i1.png?width=335&format=png&auto=webp&s=6fb597809918dfcece1393b91b681c3e562a521d",Counter({'ANT': 2}),2,0.4329,13.026156395593267
+1ynz3jr,hot,"$621,782 lost in one trade 😎","I’ve become a huge gambling Addict. After making 1M in 2 weeks, it really did destroy my perception on everything. 😅 It didn’t matter what you guys said, nothing that you guys can say would’ve changed what happened. I believe the 621k loss was from 11/30 when they expired. At that time, I would’ve rather watched it go to zero and keep hanging onto the hope that it would go down the end of the day, then to sell for scraps. It was by far my worst trade ever, oopsie! 😇 it was like a game to me. It was so fun, until it wasn’t. 🤣 I didn’t even wanna work anymore. I had lost all will to even do anything But day trade. I was SO obsessed. I knew I had just gotten lucky, but I wanted more and got greedy. Right now I have got about $250k and honestly, I’m ok with that. I am a 25-year-old guy, and now have more money than I ever had dreamed of. As of today I am retired from options. I’ve completely lost interest. I’ve decided this is definitely the time to step away. It really was a fun ride. It wasn’t even about the money at the end of the day, it was about the rush. I don’t regret anything. I had -$600 in my bank account a couple months ago. At the end of the day, I’m up like 250k on the year. That loss definitely hurt, but it definitely was a wake up call, which I really needed. I’m very excited to see how you guys make fun of me, as I definitely deserve it. 🤣 This is my ACTUAL retirement post for options, as I’m probably gonna take the entire next year off of work and enjoy my money and go on vacation. 😁 I will absolutely be lurking though to see what kind of crazy posts you guys make. I love WSB so much. So fun and yall are funny AF. Honestly, I don’t really care about investing that much right now with how manipulated the stock market is. Just gonna be dollar cost averaging from now on, no more timing the market. This game is not for the weak, very stressful. I can’t lie though, I had so much fun. Thank you all for helping me make more money then I could ever dream of. It’s time to actually protect this wealth. No crying in the casino. I love you all. ❤️🎰🤑 Goinginsane29 OUT 😎✌️",2874,1289,2026-12-18 16:04:42+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynz3jr/621782_lost_in_one_trade/,https://www.reddit.com/gallery/1ynz3jr,"$621,782 lost in one trade 😎 I’ve become a huge gambling Addict. After making 1M in 2 weeks, it really did destroy my perception on everything. 😅 It didn’t matter what you guys said, nothing that you guys can say would’ve changed what happened. I believe the 621k loss was from 11/30 when they expired. At that time, I would’ve rather watched it go to zero and keep hanging onto the hope that it would go down the end of the day, then to sell for scraps. It was by far my worst trade ever, oopsie! 😇 it was like a game to me. It was so fun, until it wasn’t. 🤣 I didn’t even wanna work anymore. I had lost all will to even do anything But day trade. I was SO obsessed. I knew I had just gotten lucky, but I wanted more and got greedy. Right now I have got about $250k and honestly, I’m ok with that. I am a 25-year-old guy, and now have more money than I ever had dreamed of. As of today I am retired from options. I’ve completely lost interest. I’ve decided this is definitely the time to step away. It really was a fun ride. It wasn’t even about the money at the end of the day, it was about the rush. I don’t regret anything. I had -$600 in my bank account a couple months ago. At the end of the day, I’m up like 250k on the year. That loss definitely hurt, but it definitely was a wake up call, which I really needed. I’m very excited to see how you guys make fun of me, as I definitely deserve it. 🤣 This is my ACTUAL retirement post for options, as I’m probably gonna take the entire next year off of work and enjoy my money and go on vacation. 😁 I will absolutely be lurking though to see what kind of crazy posts you guys make. I love WSB so much. So fun and yall are funny AF. Honestly, I don’t really care about investing that much right now with how manipulated the stock market is. Just gonna be dollar cost averaging from now on, no more timing the market. This game is not for the weak, very stressful. I can’t lie though, I had so much fun. Thank you all for helping me make more money then I could ever dream of. It’s time to actually protect this wealth. No crying in the casino. I love you all. ❤️🎰🤑 Goinginsane29 OUT 😎✌️",Counter({'OUT': 1}),1,0.997,15.126205450587168
+1ynxluw,hot,"BB beats earnings and revenue expectations Q3 2027, revenue up 15% yoy and QNX software revenue climbs record 35%",,287,47,2026-12-18 15:03:01+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynxluw/bb_beats_earnings_and_revenue_expectations_q3/,https://qz.com/blackberry-raises-outlook-qnx-revenue-growth-121826,"BB beats earnings and revenue expectations Q3 2027, revenue up 15% yoy and QNX software revenue climbs record 35%",Counter({'QNX': 1}),1,0.0,9.534161491043836
 1ynvguv,hot,GM'a new business,"According to Bloomberg:  
 General Motors will manufacture precision-engineered components for RTX's Tomahawk cruise missiles, expanding the automaker's defense business.
 
@@ -562,15 +288,15 @@ The partnership aims to ease supply-chain bottlenecks and accelerate U.S. missil
 
 Washington is increasingly recruiting automakers and industrial suppliers to expand domestic weapons manufacturing capacity.
 
-GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.",1262,161,2026-12-18 13:26:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynvguv/gma_new_business/,https://i.redd.it/xnj78cmskb8i1.jpeg,"GM'a new business According to Bloomberg:  
+GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.",1421,170,2026-12-18 13:26:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynvguv/gma_new_business/,https://i.redd.it/xnj78cmskb8i1.jpeg,"GM'a new business According to Bloomberg:  
 General Motors will manufacture precision-engineered components for RTX's Tomahawk cruise missiles, expanding the automaker's defense business.
 
 The partnership aims to ease supply-chain bottlenecks and accelerate U.S. missile production as the Pentagon works to replenish military stockpiles following extensive use in the Iran war.
 
 Washington is increasingly recruiting automakers and industrial suppliers to expand domestic weapons manufacturing capacity.
 
-GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.",Counter({'RTX': 1}),1,-0.25,12.228841457582874
-1ynsxeb,hot,"Daily Discussion Thread for December 18, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ynsxeb),108,10977,2026-12-18 11:05:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynsxeb/daily_discussion_thread_for_december_18_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ynsxeb/daily_discussion_thread_for_december_18_2026/,"Daily Discussion Thread for December 18, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ynsxeb)",Counter(),0,-0.2411,13.994996431338977
+GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.",Counter({'RTX': 1}),1,-0.25,12.401483166865846
+1ynsxeb,hot,"Daily Discussion Thread for December 18, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ynsxeb),108,10969,2026-12-18 11:05:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynsxeb/daily_discussion_thread_for_december_18_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ynsxeb/daily_discussion_thread_for_december_18_2026/,"Daily Discussion Thread for December 18, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ynsxeb)",Counter(),0,-0.2411,13.99426743549842
 1ynq84k,hot,Is Apple going to buy OpenAI?,"No confidential info, just thinking about scenarios.
 
 Allegedly OpenAI has less revenues than ANT, and most probably similar opex/ capex. They will not want to go public at a lower valuation than their main competitor, but they need new capital soon.
@@ -579,7 +305,7 @@ Lot of focus on Apple-specific apps/ products/ integrations (dot in Apple car or
 
 Apple as the only big tech company lagging behind on AI development, with no clear vision/ direction nor killer app in sight. This could be the last (and only) possibility to enter the game at a reasonable price.
 
-Or they’ll just wait for someone to go down to buy them for scraps I don’t know.",0,66,2026-12-18 08:08:59+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynq84k/is_apple_going_to_buy_openai/,https://www.reddit.com/r/wallstreetbets/comments/1ynq84k/is_apple_going_to_buy_openai/,"Is Apple going to buy OpenAI? No confidential info, just thinking about scenarios.
+Or they’ll just wait for someone to go down to buy them for scraps I don’t know.",0,68,2026-12-18 08:08:59+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynq84k/is_apple_going_to_buy_openai/,https://www.reddit.com/r/wallstreetbets/comments/1ynq84k/is_apple_going_to_buy_openai/,"Is Apple going to buy OpenAI? No confidential info, just thinking about scenarios.
 
 Allegedly OpenAI has less revenues than ANT, and most probably similar opex/ capex. They will not want to go public at a lower valuation than their main competitor, but they need new capital soon.
 
@@ -587,25 +313,25 @@ Lot of focus on Apple-specific apps/ products/ integrations (dot in Apple car or
 
 Apple as the only big tech company lagging behind on AI development, with no clear vision/ direction nor killer app in sight. This could be the last (and only) possibility to enter the game at a reasonable price.
 
-Or they’ll just wait for someone to go down to buy them for scraps I don’t know.",Counter({'ANT': 1}),1,0.3187,4.204692619390966
-1ynkymb,hot,What goes up comes down,,6817,430,2026-12-18 02:59:07+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynkymb/what_goes_up_comes_down/,https://i.redd.it/nevta3txg88i1.jpeg,What goes up comes down,Counter(),0,0.0,14.893429542801595
-1ynght4,hot,WTF is this market,,4771,444,2026-12-17 23:13:56+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynght4/wtf_is_this_market/,https://i.redd.it/n9cxje3qc78i1.jpeg,WTF is this market,Counter(),0,-0.6739,14.568595065384049
+Or they’ll just wait for someone to go down to buy them for scraps I don’t know.",Counter({'ANT': 1}),1,0.3187,4.23410650459726
+1ynkymb,hot,What goes up comes down,,7300,434,2026-12-18 02:59:07+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynkymb/what_goes_up_comes_down/,https://i.redd.it/nevta3txg88i1.jpeg,What goes up comes down,Counter(),0,0.0,14.97111263514477
+1ynght4,hot,WTF is this market,,4991,444,2026-12-17 23:13:56+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynght4/wtf_is_this_market/,https://i.redd.it/n9cxje3qc78i1.jpeg,WTF is this market,Counter(),0,-0.6739,14.613666192215504
 1yng342,hot,$80k WOLF YOLO - Enough to get my wife back?,"Context: 34 yo drunken doorman (14 months sober today- but permanently regarded) who really wants to get the love of his life back but is trying to Let Go and Let God one day at a time 
 
 Hoping this is just the beginning of the WOLF 🐺 wave 
 
-Will probably get slaughtered ",183,96,2026-12-17 22:54:52+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yng342/80k_wolf_yolo_enough_to_get_my_wife_back/,https://www.reddit.com/gallery/1yng342,"$80k WOLF YOLO - Enough to get my wife back? Context: 34 yo drunken doorman (14 months sober today- but permanently regarded) who really wants to get the love of his life back but is trying to Let Go and Let God one day at a time 
+Will probably get slaughtered ",203,97,2026-12-17 22:54:52+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yng342/80k_wolf_yolo_enough_to_get_my_wife_back/,https://www.reddit.com/gallery/1yng342,"$80k WOLF YOLO - Enough to get my wife back? Context: 34 yo drunken doorman (14 months sober today- but permanently regarded) who really wants to get the love of his life back but is trying to Let Go and Let God one day at a time 
 
 Hoping this is just the beginning of the WOLF 🐺 wave 
 
-Will probably get slaughtered",Counter({'WOLF': 2}),2,0.9333,9.789646736112369
-1ynexem,hot,Compass Pathways Working Closely With Veteran Affairs,Compass Pathways is days away from an FDA decision. NDA submitted on November 9th. Rolling Review AND CNPV granted. ,55,55,2026-12-17 22:02:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynexem/compass_pathways_working_closely_with_veteran/,https://i.redd.it/f342lwuzz68i1.jpeg,Compass Pathways Working Closely With Veteran Affairs Compass Pathways is days away from an FDA decision. NDA submitted on November 9th. Rolling Review AND CNPV granted.,"Counter({'FDA': 1, 'NDA': 1, 'AND': 1, 'CNPV': 1})",4,0.25,8.0507033814703
-1yndy1t,hot,Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally,,750,174,2026-12-17 21:18:50+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yndy1t/micron_outlook_underwhelms_investors_after/,https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally,Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally,Counter(),0,0.0,11.78619162568765
-1yndrc1,hot,Micron beats on earnings as revenue more than quadruples,,2260,236,2026-12-17 21:10:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yndrc1/micron_beats_on_earnings_as_revenue_more_than/,https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html,Micron beats on earnings as revenue more than quadruples,Counter(),0,0.0,13.191622613413102
-1yndio4,hot,"What Are Your Moves Tomorrow, December 18, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yndio4),131,8239,2026-12-17 21:00:38+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yndio4/what_are_your_moves_tomorrow_december_18_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yndio4/what_are_your_moves_tomorrow_december_18_2026/,"What Are Your Moves Tomorrow, December 18, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yndio4)",Counter(),0,-0.2411,13.899557545489888
+Will probably get slaughtered",Counter({'WOLF': 2}),2,0.9333,9.903087472514787
+1ynexem,hot,Compass Pathways Working Closely With Veteran Affairs,Compass Pathways is days away from an FDA decision. NDA submitted on November 9th. Rolling Review AND CNPV granted. ,62,56,2026-12-17 22:02:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynexem/compass_pathways_working_closely_with_veteran/,https://i.redd.it/f342lwuzz68i1.jpeg,Compass Pathways Working Closely With Veteran Affairs Compass Pathways is days away from an FDA decision. NDA submitted on November 9th. Rolling Review AND CNPV granted.,"Counter({'FDA': 1, 'NDA': 1, 'AND': 1, 'CNPV': 1})",4,0.25,8.186185994226083
+1yndy1t,hot,Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally,,776,173,2026-12-17 21:18:50+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yndy1t/micron_outlook_underwhelms_investors_after/,https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally,Micron Outlook Underwhelms Investors After AI-Fueled Stock Rally,Counter(),0,0.0,11.814495649582177
+1yndrc1,hot,Micron beats on earnings as revenue more than quadruples,,2303,236,2026-12-17 21:10:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yndrc1/micron_beats_on_earnings_as_revenue_more_than/,https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html,Micron beats on earnings as revenue more than quadruples,Counter(),0,0.0,13.210462162950913
+1yndio4,hot,"What Are Your Moves Tomorrow, December 18, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yndio4),138,8236,2026-12-17 21:00:38+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yndio4/what_are_your_moves_tomorrow_december_18_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yndio4/what_are_your_moves_tomorrow_december_18_2026/,"What Are Your Moves Tomorrow, December 18, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yndio4)",Counter(),0,-0.2411,13.95086541207194
 1ynaauz,hot,NVDA Call GAINSSS,"I missed out on my gains for $MSTR puts and ended up selling at a slight loss. I put all that money towards NVDA calls with a month to expiration and NVDA jumped 10% the next day.  
-Finally green all time!",525,97,2026-12-17 18:47:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynaauz/nvda_call_gainsss/,https://www.reddit.com/gallery/1ynaauz,"NVDA Call GAINSSS I missed out on my gains for $MSTR puts and ended up selling at a slight loss. I put all that money towards NVDA calls with a month to expiration and NVDA jumped 10% the next day.  
-Finally green all time!","Counter({'NVDA': 3, 'MSTR': 2})",5,-0.3382,10.850268691408282
+Finally green all time!",544,98,2026-12-17 18:47:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ynaauz/nvda_call_gainsss/,https://www.reddit.com/gallery/1ynaauz,"NVDA Call GAINSSS I missed out on my gains for $MSTR puts and ended up selling at a slight loss. I put all that money towards NVDA calls with a month to expiration and NVDA jumped 10% the next day.  
+Finally green all time!","Counter({'NVDA': 3, 'MSTR': 2})",5,-0.3382,10.895905644797834
 1yn8y2m,hot,$MRNA 20+ Bagger YOLO,"Greetings Degentlemen,
 
   
@@ -624,7 +350,7 @@ $300 calls have absolutely insane volume today at over 14,000 contracts bought f
 Positions below, not financial advice:
 
   
-$MRNA $300 call, expiring Dec 18th x 400.",81,66,2026-12-17 17:53:50+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn8y2m/mrna_20_bagger_yolo/,https://i.redd.it/zb5iqh0ir58i1.png,"$MRNA 20+ Bagger YOLO Greetings Degentlemen,
+$MRNA $300 call, expiring Dec 18th x 400.",87,67,2026-12-17 17:53:50+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn8y2m/mrna_20_bagger_yolo/,https://i.redd.it/zb5iqh0ir58i1.png,"$MRNA 20+ Bagger YOLO Greetings Degentlemen,
 
   
 As you may have heard, this morning $MRNA posted results of their Phase 2 INTerpath-005 trial. The results were that intismeran autogene combined with Keytruda met expansion criteria for high-risk muscle-invasive urothelial cancer.
@@ -642,7 +368,7 @@ $300 calls have absolutely insane volume today at over 14,000 contracts bought f
 Positions below, not financial advice:
 
   
-$MRNA $300 call, expiring Dec 18th x 400.","Counter({'MRNA': 7, 'COVID': 1})",8,-0.9631,8.611411866655219
+$MRNA $300 call, expiring Dec 18th x 400.","Counter({'MRNA': 7, 'COVID': 1})",8,-0.9631,8.696844519654313
 1yn7t64,hot,"Micron gets the $8.5B Apple deal, but AMD is stealing the show. What gives?","Micron jumped nearly 8% yesterday following its reported Apple deal, but today's semiconductor rally tells a slightly different story.
 
 At 11:28 AM ET:
@@ -659,7 +385,7 @@ At 11:28 AM ET:
 
 The company behind the biggest semiconductor headline is actually underperforming its own sector ETF by 2.20 percentage points.
 
-Are people giving the Apple deal too much credit for this rally, or was yesterday simply Micron's day and today is everyone else's?",244,128,2026-12-17 17:07:55+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn7t64/micron_gets_the_85b_apple_deal_but_amd_is/,https://i.redd.it/kkdh7fgvi58i1.png,"Micron gets the $8.5B Apple deal, but AMD is stealing the show. What gives? Micron jumped nearly 8% yesterday following its reported Apple deal, but today's semiconductor rally tells a slightly different story.
+Are people giving the Apple deal too much credit for this rally, or was yesterday simply Micron's day and today is everyone else's?",258,128,2026-12-17 17:07:55+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn7t64/micron_gets_the_85b_apple_deal_but_amd_is/,https://i.redd.it/kkdh7fgvi58i1.png,"Micron gets the $8.5B Apple deal, but AMD is stealing the show. What gives? Micron jumped nearly 8% yesterday following its reported Apple deal, but today's semiconductor rally tells a slightly different story.
 
 At 11:28 AM ET:
 
@@ -675,28 +401,28 @@ At 11:28 AM ET:
 
 The company behind the biggest semiconductor headline is actually underperforming its own sector ETF by 2.20 percentage points.
 
-Are people giving the Apple deal too much credit for this rally, or was yesterday simply Micron's day and today is everyone else's?","Counter({'AMD': 2, 'LRCX': 1, 'SMH': 1, 'AVGO': 1})",5,-0.6072,10.3610706149064
-1yn6jw4,hot,IBIT 30C 12/31/26,The only DD is that the liquidation domino effect is over and BTC has not changed. Also fuck it we ball cya on the other side degens ❤️.,37,10,2026-12-17 16:16:48+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn6jw4/ibit_30c_123126/,https://i.redd.it/dlgwlzgca58i1.jpeg,IBIT 30C 12/31/26 The only DD is that the liquidation domino effect is over and BTC has not changed. Also fuck it we ball cya on the other side degens ❤️.,"Counter({'IBIT': 1, 'BTC': 1})",2,0.431,6.035481432524756
-1yn6dm9,hot,Market after I press sell,,17859,373,2026-12-17 16:09:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn6dm9/market_after_i_press_sell/,https://v.redd.it/011xvxy2958i1,Market after I press sell,Counter(),0,0.0,15.714574651845023
-1yn01h0,hot,"Daily Discussion Thread for December 17, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yn01h0),165,14921,2026-12-17 11:00:38+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/daily_discussion_thread_for_december_17_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/daily_discussion_thread_for_december_17_2026/,"Daily Discussion Thread for December 17, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yn01h0)",Counter(),0,-0.2411,14.722579701388003
-1ymz5kj,hot,~$17K from 0 DTE Puts on Monday,"Posting this again since sub requires proof of realized gain and Fidelity doesnt give you that proof until a day later. These were the lower long leg of 7075/7100/7125P butterflies I entered at open, closed the short 7100s eventually once we started the waterfall down.",147,32,2026-12-17 10:03:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymz5kj/17k_from_0_dte_puts_on_monday/,https://www.reddit.com/gallery/1ymz5kj,"~$17K from 0 DTE Puts on Monday Posting this again since sub requires proof of realized gain and Fidelity doesnt give you that proof until a day later. These were the lower long leg of 7075/7100/7125P butterflies I entered at open, closed the short 7100s eventually once we started the waterfall down.",Counter({'DTE': 1}),1,0.296,8.493719835230594
+Are people giving the Apple deal too much credit for this rally, or was yesterday simply Micron's day and today is everyone else's?","Counter({'AMD': 2, 'LRCX': 1, 'SMH': 1, 'AVGO': 1})",5,-0.6072,10.41664046606121
+1yn6jw4,hot,IBIT 30C 12/31/26,The only DD is that the liquidation domino effect is over and BTC has not changed. Also fuck it we ball cya on the other side degens ❤️.,41,12,2026-12-17 16:16:48+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn6jw4/ibit_30c_123126/,https://i.redd.it/dlgwlzgca58i1.jpeg,IBIT 30C 12/31/26 The only DD is that the liquidation domino effect is over and BTC has not changed. Also fuck it we ball cya on the other side degens ❤️.,"Counter({'IBIT': 1, 'BTC': 1})",2,0.431,6.302618975744905
+1yn6dm9,hot,Market after I press sell,,18342,376,2026-12-17 16:09:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn6dm9/market_after_i_press_sell/,https://v.redd.it/011xvxy2958i1,Market after I press sell,Counter(),0,0.0,15.749248496762362
+1yn01h0,hot,"Daily Discussion Thread for December 17, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yn01h0),168,14910,2026-12-17 11:00:38+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/daily_discussion_thread_for_december_17_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yn01h0/daily_discussion_thread_for_december_17_2026/,"Daily Discussion Thread for December 17, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yn01h0)",Counter(),0,-0.2411,14.73975318951398
+1ymz5kj,hot,~$17K from 0 DTE Puts on Monday,"Posting this again since sub requires proof of realized gain and Fidelity doesnt give you that proof until a day later. These were the lower long leg of 7075/7100/7125P butterflies I entered at open, closed the short 7100s eventually once we started the waterfall down.",155,32,2026-12-17 10:03:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymz5kj/17k_from_0_dte_puts_on_monday/,https://www.reddit.com/gallery/1ymz5kj,"~$17K from 0 DTE Puts on Monday Posting this again since sub requires proof of realized gain and Fidelity doesnt give you that proof until a day later. These were the lower long leg of 7075/7100/7125P butterflies I entered at open, closed the short 7100s eventually once we started the waterfall down.",Counter({'DTE': 1}),1,0.296,8.546363568716018
 1ymmsua,hot,ANT's current lead is solely due to Claude's coding performance,"It's a common sentiment I see on here, both from ANT bulls and bears, that ANT isn't leading solely because their models are performing better at code. That Codex/Neon have already caught/surpassed it and (from the ANT bulls) that ANT is still leading in revenue because it's becoming sticky like cloud or is releasing crazy good products.
 
 So am wondering how much merit there is to this benchmark from Cognition measuring actual code performance in an enterprise scenario, where Claude is still very much in the lead (although Codex and Neon are not bad on cost): https://cognition.com/frontiercode
 
-Imo ANT's only claim to continued growth is if Claude remains in the lead. The fact is that it's still nowhere near as sticky as Cloud and companies *will* switch if a better model is out there",582,360,2026-12-16 22:40:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymmsua/ants_current_lead_is_solely_due_to_claudes_coding/,https://www.reddit.com/r/wallstreetbets/comments/1ymmsua/ants_current_lead_is_solely_due_to_claudes_coding/,"ANT's current lead is solely due to Claude's coding performance It's a common sentiment I see on here, both from ANT bulls and bears, that ANT isn't leading solely because their models are performing better at code. That Codex/Neon have already caught/surpassed it and (from the ANT bulls) that ANT is still leading in revenue because it's becoming sticky like cloud or is releasing crazy good products.
+Imo ANT's only claim to continued growth is if Claude remains in the lead. The fact is that it's still nowhere near as sticky as Cloud and companies *will* switch if a better model is out there",616,365,2026-12-16 22:40:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymmsua/ants_current_lead_is_solely_due_to_claudes_coding/,https://www.reddit.com/r/wallstreetbets/comments/1ymmsua/ants_current_lead_is_solely_due_to_claudes_coding/,"ANT's current lead is solely due to Claude's coding performance It's a common sentiment I see on here, both from ANT bulls and bears, that ANT isn't leading solely because their models are performing better at code. That Codex/Neon have already caught/surpassed it and (from the ANT bulls) that ANT is still leading in revenue because it's becoming sticky like cloud or is releasing crazy good products.
 
 So am wondering how much merit there is to this benchmark from Cognition measuring actual code performance in an enterprise scenario, where Claude is still very much in the lead (although Codex and Neon are not bad on cost): https://cognition.com/frontiercode
 
-Imo ANT's only claim to continued growth is if Claude remains in the lead. The fact is that it's still nowhere near as sticky as Cloud and companies *will* switch if a better model is out there",Counter({'ANT': 6}),6,0.9437,12.257065144683374
-1ymm7s8,hot,"All my coworkers hate me, but my calls went ITM!",,284,48,2026-12-16 22:14:27+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymm7s8/all_my_coworkers_hate_me_but_my_calls_went_itm/,https://i.redd.it/luboaoo8xz7i1.jpeg,"All my coworkers hate me, but my calls went ITM!",Counter(),0,-0.3903,9.544309478379278
-1ymkibw,hot,"What Are Your Moves Tomorrow, December 17, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ymkibw),108,7307,2026-12-16 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/what_are_your_moves_tomorrow_december_17_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/what_are_your_moves_tomorrow_december_17_2026/,"What Are Your Moves Tomorrow, December 17, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ymkibw)",Counter(),0,-0.2411,13.58807279972704
-1ymkfty,hot,Apple announces $8.5 billion deal with Micron for memory,,2099,108,2026-12-16 20:57:48+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymkfty/apple_announces_85_billion_deal_with_micron_for/,https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html,Apple announces $8.5 billion deal with Micron for memory,Counter(),0,0.0,12.341040505940658
+Imo ANT's only claim to continued growth is if Claude remains in the lead. The fact is that it's still nowhere near as sticky as Cloud and companies *will* switch if a better model is out there",Counter({'ANT': 6}),6,0.9437,12.327502357306754
+1ymm7s8,hot,"All my coworkers hate me, but my calls went ITM!",,308,48,2026-12-16 22:14:27+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymm7s8/all_my_coworkers_hate_me_but_my_calls_went_itm/,https://i.redd.it/luboaoo8xz7i1.jpeg,"All my coworkers hate me, but my calls went ITM!",Counter(),0,-0.3903,9.625161575008372
+1ymkibw,hot,"What Are Your Moves Tomorrow, December 17, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ymkibw),108,7305,2026-12-16 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/what_are_your_moves_tomorrow_december_17_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ymkibw/what_are_your_moves_tomorrow_december_17_2026/,"What Are Your Moves Tomorrow, December 17, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ymkibw)",Counter(),0,-0.2411,13.58779908958437
+1ymkfty,hot,Apple announces $8.5 billion deal with Micron for memory,,2195,110,2026-12-16 20:57:48+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymkfty/apple_announces_85_billion_deal_with_micron_for/,https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html,Apple announces $8.5 billion deal with Micron for memory,Counter(),0,0.0,12.403923003941756
 1ymj1hu,hot,Why does Anthropic need $17 Billion debt if they just raised $100bn and has $100bn cash,"Buy calls always is the mentality, and I am not invested in Antrophic nor shorted  
   
-However, why on earth would they need 17bn debt if they have 100bn cash pre-IPO, plus just raised 100bn?",2812,394,2026-12-16 19:59:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymj1hu/why_does_anthropic_need_17_billion_debt_if_they/,https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?srnd=homepage-europe,"Why does Anthropic need $17 Billion debt if they just raised $100bn and has $100bn cash Buy calls always is the mentality, and I am not invested in Antrophic nor shorted  
+However, why on earth would they need 17bn debt if they have 100bn cash pre-IPO, plus just raised 100bn?",3037,402,2026-12-16 19:59:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymj1hu/why_does_anthropic_need_17_billion_debt_if_they/,https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic?srnd=homepage-europe,"Why does Anthropic need $17 Billion debt if they just raised $100bn and has $100bn cash Buy calls always is the mentality, and I am not invested in Antrophic nor shorted  
   
-However, why on earth would they need 17bn debt if they have 100bn cash pre-IPO, plus just raised 100bn?",Counter(),0,-0.6124,13.92089257339098
+However, why on earth would they need 17bn debt if they have 100bn cash pre-IPO, plus just raised 100bn?",Counter(),0,-0.6124,14.017891245102401
 1ymgkyf,hot,Anthropic valuation,"When opus 5.5 released I found price/performance was so good I was juggling 2 claude pro subscriptions while working on an app
 
 Currently claude pro subscription doesn’t include Fable (their top model) and you have to purchase api credits separately 
@@ -707,7 +433,7 @@ So if both google and openAI can compete at the top level while simultaneously b
 
 Why is anthropic being priced in as winner of AI race when whichever frontier lab has the best model rotates every 2 months
 
-Am I failing to see what edge anthropic has over frontier labs? ",400,249,2026-12-16 18:19:29+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymgkyf/anthropic_valuation/,https://www.reddit.com/r/wallstreetbets/comments/1ymgkyf/anthropic_valuation/,"Anthropic valuation When opus 5.5 released I found price/performance was so good I was juggling 2 claude pro subscriptions while working on an app
+Am I failing to see what edge anthropic has over frontier labs? ",431,252,2026-12-16 18:19:29+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymgkyf/anthropic_valuation/,https://www.reddit.com/r/wallstreetbets/comments/1ymgkyf/anthropic_valuation/,"Anthropic valuation When opus 5.5 released I found price/performance was so good I was juggling 2 claude pro subscriptions while working on an app
 
 Currently claude pro subscription doesn’t include Fable (their top model) and you have to purchase api credits separately 
 
@@ -717,22 +443,22 @@ So if both google and openAI can compete at the top level while simultaneously b
 
 Why is anthropic being priced in as winner of AI race when whichever frontier lab has the best model rotates every 2 months
 
-Am I failing to see what edge anthropic has over frontier labs?",Counter(),0,0.9568,11.515422345168815
+Am I failing to see what edge anthropic has over frontier labs?",Counter(),0,0.9568,11.601815076971631
 1ymggze,hot,Defensive Generals Short CLOSED,"Closed. I don’t want to hold through OPEX even though that could cause a flush…. I will keep tabs on this trade. It could still be early…
 
 I posted about shorting the generals (and life insurance) around thanksgiving. This defensive bubble rallied while tech fell and seemed extremely overvalued. I followed burry into this trade after I was devastated by a $CHTR long that lost me $100,000. 
 
 Fortunately I recovered most of the money in my retirement account with this. Only down 1% for the year in that now. Down $40,000 in the taxable. Ironically if I had held my $CHTR conviction I would have made like $500,000 🤷 
 
-Not sure what to do next. It feels like we might get a relief rally which could last a while. There could be one more flush before that. I may start research into some longs if the market goes back to bull. I still thing long term it’s going to be a bearish few years…",65,24,2026-12-16 18:15:00+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymggze/defensive_generals_short_closed/,https://i.redd.it/yqkmrwuiqy7i1.jpeg,"Defensive Generals Short CLOSED Closed. I don’t want to hold through OPEX even though that could cause a flush…. I will keep tabs on this trade. It could still be early…
+Not sure what to do next. It feels like we might get a relief rally which could last a while. There could be one more flush before that. I may start research into some longs if the market goes back to bull. I still thing long term it’s going to be a bearish few years…",63,24,2026-12-16 18:15:00+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymggze/defensive_generals_short_closed/,https://i.redd.it/yqkmrwuiqy7i1.jpeg,"Defensive Generals Short CLOSED Closed. I don’t want to hold through OPEX even though that could cause a flush…. I will keep tabs on this trade. It could still be early…
 
 I posted about shorting the generals (and life insurance) around thanksgiving. This defensive bubble rallied while tech fell and seemed extremely overvalued. I followed burry into this trade after I was devastated by a $CHTR long that lost me $100,000. 
 
 Fortunately I recovered most of the money in my retirement account with this. Only down 1% for the year in that now. Down $40,000 in the taxable. Ironically if I had held my $CHTR conviction I would have made like $500,000 🤷 
 
-Not sure what to do next. It feels like we might get a relief rally which could last a while. There could be one more flush before that. I may start research into some longs if the market goes back to bull. I still thing long term it’s going to be a bearish few years…","Counter({'CHTR': 4, 'OPEX': 1})",5,0.0869,7.408530566894626
-1ymf21x,hot,Anthropic in talks to buy $17 billion in Nvidia chips,,5905,672,2026-12-16 17:18:49+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymf21x/anthropic_in_talks_to_buy_17_billion_in_nvidia/,https://ca.finance.yahoo.com/news/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html,Anthropic in talks to buy $17 billion in Nvidia chips,Counter(),0,0.0,15.195469391948595
-1ymcc14,hot,FCC Approves Rocket Lab’s Acquisition of Iridium,,412,52,2026-12-16 15:28:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymcc14/fcc_approves_rocket_labs_acquisition_of_iridium/,https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html,FCC Approves Rocket Lab’s Acquisition of Iridium,Counter({'FCC': 1}),1,0.4019,9.993739506513155
+Not sure what to do next. It feels like we might get a relief rally which could last a while. There could be one more flush before that. I may start research into some longs if the market goes back to bull. I still thing long term it’s going to be a bearish few years…","Counter({'CHTR': 4, 'OPEX': 1})",5,0.0869,7.377758908227872
+1ymf21x,hot,Anthropic in talks to buy $17 billion in Nvidia chips,,6014,673,2026-12-16 17:18:49+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymf21x/anthropic_in_talks_to_buy_17_billion_in_nvidia/,https://ca.finance.yahoo.com/news/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html,Anthropic in talks to buy $17 billion in Nvidia chips,Counter(),0,0.0,15.215241739321087
+1ymcc14,hot,FCC Approves Rocket Lab’s Acquisition of Iridium,,409,52,2026-12-16 15:28:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymcc14/fcc_approves_rocket_labs_acquisition_of_iridium/,https://www.globenewswire.com/news-release/2026/12/15/3422149/0/en/fcc-approves-rocket-lab-s-acquisition-of-iridium-communications.html,FCC Approves Rocket Lab’s Acquisition of Iridium,Counter({'FCC': 1}),1,0.4019,9.986449073250476
 1ymau2z,hot,GRAIL ($GRAL) Receives FDA Approval for First Blood Test That Screens for 100 Cancer Types,"GRAIL ($GRAL) received FDA approval Tuesday for Galleri, the first blood test approved to screen for approximately 100 different cancer types and subtypes from a single blood draw.  
 The test uses DNA sequencing and machine learning to identify cancer-specific patterns in DNA circulating in the bloodstream, including cancers such as pancreatic, ovarian, liver and esophageal cancer that currently lack widely recommended routine screening.
 
@@ -748,7 +474,7 @@ The test is approved for adults 50 and older and is intended to supplement exist
 
 GRAIL simultaneously announced an immediate price reduction from $949 to $799 and expects to sell at least 239,000 tests in 2026, representing approximately 28.5% year-over-year volume growth.
 
-Source - https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",265,84,2026-12-16 14:24:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymau2z/grail_gral_receives_fda_approval_for_first_blood/,https://www.reddit.com/r/wallstreetbets/comments/1ymau2z/grail_gral_receives_fda_approval_for_first_blood/,"GRAIL ($GRAL) Receives FDA Approval for First Blood Test That Screens for 100 Cancer Types GRAIL ($GRAL) received FDA approval Tuesday for Galleri, the first blood test approved to screen for approximately 100 different cancer types and subtypes from a single blood draw.  
+Source - https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005",271,85,2026-12-16 14:24:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymau2z/grail_gral_receives_fda_approval_for_first_blood/,https://www.reddit.com/r/wallstreetbets/comments/1ymau2z/grail_gral_receives_fda_approval_for_first_blood/,"GRAIL ($GRAL) Receives FDA Approval for First Blood Test That Screens for 100 Cancer Types GRAIL ($GRAL) received FDA approval Tuesday for Galleri, the first blood test approved to screen for approximately 100 different cancer types and subtypes from a single blood draw.  
 The test uses DNA sequencing and machine learning to identify cancer-specific patterns in DNA circulating in the bloodstream, including cancers such as pancreatic, ovarian, liver and esophageal cancer that currently lack widely recommended routine screening.
 
 According to clinical data submitted for FDA approval:
@@ -763,33 +489,33 @@ The test is approved for adults 50 and older and is intended to supplement exist
 
 GRAIL simultaneously announced an immediate price reduction from $949 to $799 and expects to sell at least 239,000 tests in 2026, representing approximately 28.5% year-over-year volume growth.
 
-Source - https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005","Counter({'GRAL': 4, 'GRAIL': 3, 'FDA': 3, 'DNA': 2})",12,-0.9022,10.026147565272016
-1ymat5f,hot,Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round,,60,15,2026-12-16 14:23:28+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymat5f/ramp_hits_78_billion_valuation_in_coatueled/,https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round,Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round,Counter(),0,0.0,6.883462586413092
+Source - https://www.fda.gov/medical-devices/recently-approved-devices/galleri-p260005","Counter({'GRAL': 4, 'GRAIL': 3, 'FDA': 3, 'DNA': 2})",12,-0.9022,10.060149362549506
+1ymat5f,hot,Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round,,64,15,2026-12-16 14:23:28+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymat5f/ramp_hits_78_billion_valuation_in_coatueled/,https://www.bloomberg.com/news/articles/2026-12-16/ramp-hits-78-billion-valuation-in-coatue-led-funding-round,Ramp Hits $78 Billion Valuation in Coatue-Led Funding Round,Counter(),0,0.0,6.9469759921354175
 1ymakk8,hot,(Associated Press @ G20 Summit) Xi says Trump told him US could export more computing chips to China,"Beijing’s foreign ministry has announced that Trump told [Xi](https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150) that the United States is willing to export more computing chips to China.
 
 The White House did not immediately respond to an inquiry Wednesday morning about the Chinese statement and what Trump may have told Xi.
 
 “President Trump said the United States is willing to export more chips to China. The two sides agreed to work together on chips to the benefit of both sides,” China’s statement read.
 
-That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the [U.S firm Nvidia](https://apnews.com/hub/nvidia-corp) have handled its trade of the proprietary technology, with lawmakers raising national security concerns. Commerce Secretary Howard Lutnick is [scheduled to testify](https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9) Thursday in front of the Senate Banking Committee about how he and his department managed U.S. export rules for the technology.",635,63,2026-12-16 14:13:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymakk8/associated_press_g20_summit_xi_says_trump_told/,https://apnews.com/live/trump-politics-congress-updates-12-16-2026#000001a2-7f25-db8b-afee-ffefa8420000?utm_source=reddit&utm_medium=share,"(Associated Press @ G20 Summit) Xi says Trump told him US could export more computing chips to China Beijing’s foreign ministry has announced that Trump told [Xi](https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150) that the United States is willing to export more computing chips to China.
+That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the [U.S firm Nvidia](https://apnews.com/hub/nvidia-corp) have handled its trade of the proprietary technology, with lawmakers raising national security concerns. Commerce Secretary Howard Lutnick is [scheduled to testify](https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9) Thursday in front of the Senate Banking Committee about how he and his department managed U.S. export rules for the technology.",650,63,2026-12-16 14:13:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ymakk8/associated_press_g20_summit_xi_says_trump_told/,https://apnews.com/live/trump-politics-congress-updates-12-16-2026#000001a2-7f25-db8b-afee-ffefa8420000?utm_source=reddit&utm_medium=share,"(Associated Press @ G20 Summit) Xi says Trump told him US could export more computing chips to China Beijing’s foreign ministry has announced that Trump told [Xi](https://apnews.com/article/trump-xi-g20-ai-trade-8c93a32c9f9637ec74d31b4d4e047150) that the United States is willing to export more computing chips to China.
 
 The White House did not immediately respond to an inquiry Wednesday morning about the Chinese statement and what Trump may have told Xi.
 
 “President Trump said the United States is willing to export more chips to China. The two sides agreed to work together on chips to the benefit of both sides,” China’s statement read.
 
-That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the [U.S firm Nvidia](https://apnews.com/hub/nvidia-corp) have handled its trade of the proprietary technology, with lawmakers raising national security concerns. Commerce Secretary Howard Lutnick is [scheduled to testify](https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9) Thursday in front of the Senate Banking Committee about how he and his department managed U.S. export rules for the technology.",Counter(),0,0.8481,10.614081646699795
+That possibility comes as Congress continues an aggressive and skeptical view of how the Trump administration and the [U.S firm Nvidia](https://apnews.com/hub/nvidia-corp) have handled its trade of the proprietary technology, with lawmakers raising national security concerns. Commerce Secretary Howard Lutnick is [scheduled to testify](https://apnews.com/article/nvidia-lutnick-jensen-huang-congress-subpoena-b198d4b37821cf50c874e6e0cdc87da9) Thursday in front of the Senate Banking Committee about how he and his department managed U.S. export rules for the technology.",Counter(),0,0.8481,10.63739272556824
 1ym7knn,hot,Has Santa stopped coming to Wall Street? 🎅,"I analyzed S&P 500 data going back to 1958. For the first time in 68 years, we’ve had three consecutive negative Santa Claus rallies.
 
 Let's see what happens this year!
 
-",290,52,2026-12-16 11:38:36+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym7knn/has_santa_stopped_coming_to_wall_street/,https://i.redd.it/5aldgij8rw7i1.png,"Has Santa stopped coming to Wall Street? 🎅 I analyzed S&P 500 data going back to 1958. For the first time in 68 years, we’ve had three consecutive negative Santa Claus rallies.
+",293,51,2026-12-16 11:38:36+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym7knn/has_santa_stopped_coming_to_wall_street/,https://i.redd.it/5aldgij8rw7i1.png,"Has Santa stopped coming to Wall Street? 🎅 I analyzed S&P 500 data going back to 1958. For the first time in 68 years, we’ve had three consecutive negative Santa Claus rallies.
 
-Let's see what happens this year!",Counter(),0,-0.7088,9.643615180723614
-1ym6yfz,hot,"Daily Discussion Thread for December 16, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ym6yfz),91,13129,2026-12-16 11:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/daily_discussion_thread_for_december_16_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/daily_discussion_thread_for_december_16_2026/,"Daily Discussion Thread for December 16, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ym6yfz)",Counter(),0,-0.2411,14.004443544345882
-1ym28qy,hot,"New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",,357,50,2026-12-16 05:57:00+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym28qy/new_york_ag_probes_nvidia_boards_knowledge_of/,https://www.straitstimes.com/world/united-states/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-customer-dealings-wsj-reports,"New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",Counter({'WSJ': 1}),1,0.0,9.812358619125026
-1ym1mzv,hot,"“Call or Put, either way we lose”",,4032,134,2026-12-16 05:21:44+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym1mzv/call_or_put_either_way_we_lose/,https://i.redd.it/onkk7s8kwu7i1.jpeg,"“Call or Put, either way we lose”",Counter(),0,0.0,13.207540573311796
-1ym0lc0,hot,Jensen admitted to more affair with foreign women,,20438,1031,2026-12-16 04:24:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym0lc0/jensen_admitted_to_more_affair_with_foreign_women/,https://i.redd.it/bphunredmu7i1.jpeg,Jensen admitted to more affair with foreign women,Counter(),0,0.1027,16.864454065483287
-1ylzs7e,hot,I was tempted to buy but didn't. Did you buy?.,,31815,942,2026-12-16 03:42:08+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylzs7e/i_was_tempted_to_buy_but_didnt_did_you_buy/,https://v.redd.it/beiikdfseu7i1,I was tempted to buy but didn't. Did you buy?.,Counter(),0,0.0,17.216790869520985
+Let's see what happens this year!",Counter(),0,-0.7088,9.634823485920109
+1ym6yfz,hot,"Daily Discussion Thread for December 16, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ym6yfz),88,13111,2026-12-16 11:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/daily_discussion_thread_for_december_16_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ym6yfz/daily_discussion_thread_for_december_16_2026/,"Daily Discussion Thread for December 16, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ym6yfz)",Counter(),0,-0.2411,13.969919490155805
+1ym28qy,hot,"New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",,370,50,2026-12-16 05:57:00+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym28qy/new_york_ag_probes_nvidia_boards_knowledge_of/,https://www.straitstimes.com/world/united-states/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-customer-dealings-wsj-reports,"New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",Counter({'WSJ': 1}),1,0.0,9.84802769533176
+1ym1mzv,hot,"“Call or Put, either way we lose”",,4194,136,2026-12-16 05:21:44+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym1mzv/call_or_put_either_way_we_lose/,https://i.redd.it/onkk7s8kwu7i1.jpeg,"“Call or Put, either way we lose”",Counter(),0,0.0,13.26162954472943
+1ym0lc0,hot,Jensen admitted to more affair with foreign women,,20677,1033,2026-12-16 04:24:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ym0lc0/jensen_admitted_to_more_affair_with_foreign_women/,https://i.redd.it/bphunredmu7i1.jpeg,Jensen admitted to more affair with foreign women,Counter(),0,0.1027,16.878015667215013
+1ylzs7e,hot,I was tempted to buy but didn't. Did you buy?.,,33013,957,2026-12-16 03:42:08+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylzs7e/i_was_tempted_to_buy_but_didnt_did_you_buy/,https://v.redd.it/beiikdfseu7i1,I was tempted to buy but didn't. Did you buy?.,Counter(),0,0.0,17.269534770878344
 1ylyd4p,hot,Nvidia collapse was a long time coming but the AI trade is far from over,"The Nvidia collapse has been a long time coming. Nvidia has held roughly 90% of the AI accelerator market since throughout the AI boom, and AI-specific spending has grown to about $900B in 2026. At that share, Nvidia can only grow if the entire market grows with it, which means spending has to rise by hundreds of billions of dollars.
 
 Finding that money is proving difficult. Hyperscalers are growing operating cash flow at only about 20% per year. The current buildout is more cash-funded than most people think, but the debt-funded portion is growing much faster than the cash-funded portion. That can't last for long.
@@ -811,7 +537,7 @@ I believe we are heading toward fully commoditized AI processors. It won't happe
 The worst-positioned names if funding slows are the chip designers: Nvidia, AMD, Broadcom, and their competitors. They are racing to commoditize their own product. AMD and Broadcom will likely grow significantly over the next two years, but ask how much of that is already priced in, and what happens when competition reaches their margins too. OEM server providers would also be one of the worst affected. 
 
 My call: TSMC, ASML, and eventually Intel outperform the broader market over the next five years.  
-However if datacenter spending does actually continue to increase incrementally, then we could see everyone win in the short term",173,162,2026-12-16 02:30:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylyd4p/nvidia_collapse_was_a_long_time_coming_but_the_ai/,https://www.reddit.com/r/wallstreetbets/comments/1ylyd4p/nvidia_collapse_was_a_long_time_coming_but_the_ai/,"Nvidia collapse was a long time coming but the AI trade is far from over The Nvidia collapse has been a long time coming. Nvidia has held roughly 90% of the AI accelerator market since throughout the AI boom, and AI-specific spending has grown to about $900B in 2026. At that share, Nvidia can only grow if the entire market grows with it, which means spending has to rise by hundreds of billions of dollars.
+However if datacenter spending does actually continue to increase incrementally, then we could see everyone win in the short term",181,162,2026-12-16 02:30:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylyd4p/nvidia_collapse_was_a_long_time_coming_but_the_ai/,https://www.reddit.com/r/wallstreetbets/comments/1ylyd4p/nvidia_collapse_was_a_long_time_coming_but_the_ai/,"Nvidia collapse was a long time coming but the AI trade is far from over The Nvidia collapse has been a long time coming. Nvidia has held roughly 90% of the AI accelerator market since throughout the AI boom, and AI-specific spending has grown to about $900B in 2026. At that share, Nvidia can only grow if the entire market grows with it, which means spending has to rise by hundreds of billions of dollars.
 
 Finding that money is proving difficult. Hyperscalers are growing operating cash flow at only about 20% per year. The current buildout is more cash-funded than most people think, but the debt-funded portion is growing much faster than the cash-funded portion. That can't last for long.
 
@@ -832,8 +558,8 @@ I believe we are heading toward fully commoditized AI processors. It won't happe
 The worst-positioned names if funding slows are the chip designers: Nvidia, AMD, Broadcom, and their competitors. They are racing to commoditize their own product. AMD and Broadcom will likely grow significantly over the next two years, but ask how much of that is already priced in, and what happens when competition reaches their margins too. OEM server providers would also be one of the worst affected. 
 
 My call: TSMC, ASML, and eventually Intel outperform the broader market over the next five years.  
-However if datacenter spending does actually continue to increase incrementally, then we could see everyone win in the short term","Counter({'TSMC': 4, 'AMD': 3, 'ASML': 3, 'EUV': 1, 'OEM': 1})",12,0.9917,10.252805500021292
-1ylvsz4,hot,"Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns (Gift Article)",,5993,854,2026-12-16 00:23:07+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylvsz4/jensen_huang_admitted_sex_with_more_foreign_women/,https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.G_h3.gkcjANDEq7CW&smid=nytcore-ios-share,"Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns (Gift Article)",Counter(),0,0.1027,15.44961571681337
+However if datacenter spending does actually continue to increase incrementally, then we could see everyone win in the short term","Counter({'TSMC': 4, 'AMD': 3, 'ASML': 3, 'EUV': 1, 'OEM': 1})",12,0.9917,10.297756887883558
+1ylvsz4,hot,"Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns (Gift Article)",,6056,856,2026-12-16 00:23:07+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylvsz4/jensen_huang_admitted_sex_with_more_foreign_women/,https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.G_h3.gkcjANDEq7CW&smid=nytcore-ios-share,"Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns (Gift Article)",Counter(),0,0.1027,15.462407825578726
 1yltb65,hot,Can we make a big list of post-COVID IPO crash-outs (and what you've learned)?,"What are some of notable post-COVID crashed out IPOs? Did you know it was a blatant insider cashout when they did IPO? Name some other good examples!
 
 | Company | Decline |
@@ -848,7 +574,7 @@ However if datacenter spending does actually continue to increase incrementally,
 | Fiverr | -77% |
 | StubHub | -75% |
 | Coinbase | -73% |
-| Warby Parker | -62% |",113,136,2026-12-15 22:29:53+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yltb65/can_we_make_a_big_list_of_postcovid_ipo_crashouts/,https://www.reddit.com/r/wallstreetbets/comments/1yltb65/can_we_make_a_big_list_of_postcovid_ipo_crashouts/,"Can we make a big list of post-COVID IPO crash-outs (and what you've learned)? What are some of notable post-COVID crashed out IPOs? Did you know it was a blatant insider cashout when they did IPO? Name some other good examples!
+| Warby Parker | -62% |",140,143,2026-12-15 22:29:53+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yltb65/can_we_make_a_big_list_of_postcovid_ipo_crashouts/,https://www.reddit.com/r/wallstreetbets/comments/1yltb65/can_we_make_a_big_list_of_postcovid_ipo_crashouts/,"Can we make a big list of post-COVID IPO crash-outs (and what you've learned)? What are some of notable post-COVID crashed out IPOs? Did you know it was a blatant insider cashout when they did IPO? Name some other good examples!
 
 | Company | Decline |
 |:--|--:|
@@ -862,8 +588,8 @@ However if datacenter spending does actually continue to increase incrementally,
 | Fiverr | -77% |
 | StubHub | -75% |
 | Coinbase | -73% |
-| Warby Parker | -62% |",Counter({'COVID': 2}),2,0.5764,9.65617937422262
-1ylt97k,hot,Why does Anthropic have such a high valuation when there is a better agent every month?,,2070,515,2026-12-15 22:27:35+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylt97k/why_does_anthropic_have_such_a_high_valuation/,https://i.redd.it/1f2a0v9ous7i1.jpeg,Why does Anthropic have such a high valuation when there is a better agent every month?,Counter(),0,0.4404,13.881893626877147
+| Warby Parker | -62% |",Counter({'COVID': 2}),2,0.5764,9.91857318995417
+1ylt97k,hot,Why does Anthropic have such a high valuation when there is a better agent every month?,,2148,518,2026-12-15 22:27:35+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylt97k/why_does_anthropic_have_such_a_high_valuation/,https://i.redd.it/1f2a0v9ous7i1.jpeg,Why does Anthropic have such a high valuation when there is a better agent every month?,Counter(),0,0.4404,13.9246617798084
 1ylsqij,hot,SPX Return to baseline,"[Image 1: Recent Relief and Reset Dips\/Pops in SPX](https://preview.redd.it/19x8mj9mos7i1.png?width=1685&format=png&auto=webp&s=0b082fad537fbb01eaae497bd64d94bec7c4a0b8)
 
 [Image 2: Market Rate of Growth trends](https://preview.redd.it/x8dl7usqos7i1.png?width=2765&format=png&auto=webp&s=ae779ff4e629438fdbfc0e0dbebfaa9edd167f8e)
@@ -882,7 +608,7 @@ Box 1- Jan '21 through Oct '22 did. It cracked its support numerous times leadin
 
 I fear we're about to enter a new bear market. If we crack the supports at 6880 \[Image 3\], not even Santa can turn this sleigh of our account around. 
 
-Thoughts below, would love to be wrong.",127,90,2026-12-15 22:05:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylsqij/spx_return_to_baseline/,https://www.reddit.com/r/wallstreetbets/comments/1ylsqij/spx_return_to_baseline/,"SPX Return to baseline [Image 1: Recent Relief and Reset Dips\/Pops in SPX](https://preview.redd.it/19x8mj9mos7i1.png?width=1685&format=png&auto=webp&s=0b082fad537fbb01eaae497bd64d94bec7c4a0b8)
+Thoughts below, would love to be wrong.",133,91,2026-12-15 22:05:21+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylsqij/spx_return_to_baseline/,https://www.reddit.com/r/wallstreetbets/comments/1ylsqij/spx_return_to_baseline/,"SPX Return to baseline [Image 1: Recent Relief and Reset Dips\/Pops in SPX](https://preview.redd.it/19x8mj9mos7i1.png?width=1685&format=png&auto=webp&s=0b082fad537fbb01eaae497bd64d94bec7c4a0b8)
 
 [Image 2: Market Rate of Growth trends](https://preview.redd.it/x8dl7usqos7i1.png?width=2765&format=png&auto=webp&s=ae779ff4e629438fdbfc0e0dbebfaa9edd167f8e)
 
@@ -900,31 +626,31 @@ Box 1- Jan '21 through Oct '22 did. It cracked its support numerous times leadin
 
 I fear we're about to enter a new bear market. If we crack the supports at 6880 \[Image 3\], not even Santa can turn this sleigh of our account around. 
 
-Thoughts below, would love to be wrong.",Counter({'SPX': 4}),4,0.7303,9.362889770436468
-1ylrw5w,hot,"Nvidia stock sinks further, erases 50% of its market cap value since October peak",,13608,999,2026-12-15 21:29:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylrw5w/nvidia_stock_sinks_further_erases_50_of_its/,https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html,"Nvidia stock sinks further, erases 50% of its market cap value since October peak",Counter(),0,0.34,16.426241896542454
-1ylra66,hot,I hope I’m right…,,417,480,2026-12-15 21:03:17+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylra66/i_hope_im_right/,https://i.redd.it/dm4zygxmfs7i1.jpeg,I hope I’m right…,Counter(),0,0.4404,12.211348702630517
-1ylr7vs,hot,"What Are Your Moves Tomorrow, December 16, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ylr7vs),128,11046,2026-12-15 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/what_are_your_moves_tomorrow_december_16_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/what_are_your_moves_tomorrow_december_16_2026/,"What Are Your Moves Tomorrow, December 16, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ylr7vs)",Counter(),0,-0.2411,14.169726581233949
-1ylqybc,hot,Michael Saylor says Bitcoin is 'on sale' at 33% below its 200-week moving average,,1518,310,2026-12-15 20:49:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylqybc/michael_saylor_says_bitcoin_is_on_sale_at_33/,https://cryptonews.net/news/bitcoin/33904021/,Michael Saylor says Bitcoin is 'on sale' at 33% below its 200-week moving average,Counter(),0,0.0,13.065600414775007
+Thoughts below, would love to be wrong.",Counter({'SPX': 4}),4,0.7303,9.419628376999952
+1ylrw5w,hot,"Nvidia stock sinks further, erases 50% of its market cap value since October peak",,13647,999,2026-12-15 21:29:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylrw5w/nvidia_stock_sinks_further_erases_50_of_its/,https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html,"Nvidia stock sinks further, erases 50% of its market cap value since October peak",Counter(),0,0.34,16.4291035487136
+1ylra66,hot,I hope I’m right…,,427,482,2026-12-15 21:03:17+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylra66/i_hope_im_right/,https://i.redd.it/dm4zygxmfs7i1.jpeg,I hope I’m right…,Counter(),0,0.4404,12.23913984923437
+1ylr7vs,hot,"What Are Your Moves Tomorrow, December 16, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ylr7vs),132,11046,2026-12-15 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/what_are_your_moves_tomorrow_december_16_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ylr7vs/what_are_your_moves_tomorrow_december_16_2026/,"What Are Your Moves Tomorrow, December 16, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ylr7vs)",Counter(),0,-0.2411,14.20026330509403
+1ylqybc,hot,Michael Saylor says Bitcoin is 'on sale' at 33% below its 200-week moving average,,1610,310,2026-12-15 20:49:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylqybc/michael_saylor_says_bitcoin_is_on_sale_at_33/,https://cryptonews.net/news/bitcoin/33904021/,Michael Saylor says Bitcoin is 'on sale' at 33% below its 200-week moving average,Counter(),0,0.0,13.124403295356208
 1ylqyas,hot,“Just buy the dip” Brother this is the 1059th dip of the year,"Every time I think we've hit the bottom, the market finds a new basement. 
 
 My portfolio is officially a long-term hostage situation.
 
-See you at the next dip, regards. ",9902,336,2026-12-15 20:49:36+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylqyas/just_buy_the_dip_brother_this_is_the_1059th_dip/,https://v.redd.it/z6xbadk6ds7i1,"“Just buy the dip” Brother this is the 1059th dip of the year Every time I think we've hit the bottom, the market finds a new basement. 
+See you at the next dip, regards. ",10108,339,2026-12-15 20:49:36+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylqyas/just_buy_the_dip_brother_this_is_the_1059th_dip/,https://v.redd.it/z6xbadk6ds7i1,"“Just buy the dip” Brother this is the 1059th dip of the year Every time I think we've hit the bottom, the market finds a new basement. 
 
 My portfolio is officially a long-term hostage situation.
 
-See you at the next dip, regards.",Counter(),0,0.0,15.020675950873665
-1ylq1tv,hot,"30 day suspension for trying to pick up chicks on IB CHAT, wtf",,4713,435,2026-12-15 20:11:24+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylq1tv/30_day_suspension_for_trying_to_pick_up_chicks_on/,https://i.redd.it/ntwys7ld6s7i1.jpeg,"30 day suspension for trying to pick up chicks on IB CHAT, wtf",Counter({'CHAT': 1}),1,-0.5859,14.53593432684511
-1ylp5wg,hot,$SWBI Leaps. Banging!,So this is a followup to the last post. Many thought the liquidity was too low on Smith and Wesson to offload these. That wasn’t the case. I decided to offload some of my January 2027 calls. Easy money out!! Ill save 200 January 2027 contracts for now. ,112,47,2026-12-15 19:35:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylp5wg/swbi_leaps_banging/,https://www.reddit.com/gallery/1ylp5wg,$SWBI Leaps. Banging! So this is a followup to the last post. Many thought the liquidity was too low on Smith and Wesson to offload these. That wasn’t the case. I decided to offload some of my January 2027 calls. Easy money out!! Ill save 200 January 2027 contracts for now.,Counter({'SWBI': 2}),2,0.4724,8.598588829620232
-1ylonnv,hot,I finally found Alpha and there is no argument against it,,1275,126,2026-12-15 19:14:28+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylonnv/i_finally_found_alpha_and_there_is_no_argument/,https://i.redd.it/o6cfvzl5wr7i1.png,I finally found Alpha and there is no argument against it,Counter(),0,-0.5719,11.995672550363327
-1ylohap,hot,"New York Fed President Williams points to more rate hikes, cites AI's impact",,528,118,2026-12-15 19:07:26+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylohap/new_york_fed_president_williams_points_to_more/,https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html,"New York Fed President Williams points to more rate hikes, cites AI's impact",Counter(),0,0.0,11.05011192496983
-1ylo6ug,hot,AstraZeneca moves into obesity drugs with $11B acquisition,,1203,72,2026-12-15 18:56:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylo6ug/astrazeneca_moves_into_obesity_drugs_with_11b/,https://www.linkedin.com/news/story/astrazeneca-moves-into-obesity-drugs-with-11b-acquisition-7890948/?utm_source=share&utm_campaign=reddit&utm_content=storyline&utm_term=wallstreetbets,AstraZeneca moves into obesity drugs with $11B acquisition,Counter(),0,0.0,11.383864067017157
-1yln1f4,hot,My big old Sandik keeps growing,,65,53,2026-12-15 18:10:41+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yln1f4/my_big_old_sandik_keeps_growing/,https://i.redd.it/rxsvwx8ukr7i1.png,My big old Sandik keeps growing,Counter(),0,0.1779,8.1786387885907
-1ylj1vd,hot,"Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",,322,50,2026-12-15 15:30:17+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylj1vd/wholesale_prices_fell_01_in_november_but_core/,https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html,"Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",Counter(),0,0.3919,9.709477955946982
-1ylizwv,hot,Chip-backed AI debt deals surpass $200 billion dollars,,596,84,2026-12-15 15:28:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylizwv/chipbacked_ai_debt_deals_surpass_200_billion/,https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7,Chip-backed AI debt deals surpass $200 billion dollars,Counter(),0,-0.3612,10.83456836988292
-1ylgk13,hot,Apple starts shipping first U.S.-made Mac minis from Houston,,2661,382,2026-12-15 13:40:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylgk13/apple_starts_shipping_first_usmade_mac_minis_from/,https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html,Apple starts shipping first U.S.-made Mac minis from Houston,Counter(),0,0.0,13.834867988135702
-1ylge06,hot,PPI : for final demand fell 0.1 percent in November.,"The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",151,85,2026-12-15 13:32:30+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylge06/ppi_for_final_demand_fell_01_percent_in_november/,https://www.bls.gov/news.release/pdf/ppi.pdf,"PPI : for final demand fell 0.1 percent in November. The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",Counter({'PPI': 1}),1,-0.34,9.478227817099784
-1yldnac,hot,"Daily Discussion Thread for December 15, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yldnac),112,13280,2026-12-15 11:00:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/,"Daily Discussion Thread for December 15, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yldnac)",Counter(),0,-0.2411,14.221477540112591
+See you at the next dip, regards.",Counter(),0,0.0,15.050127012764266
+1ylq1tv,hot,"30 day suspension for trying to pick up chicks on IB CHAT, wtf",,4872,437,2026-12-15 20:11:24+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylq1tv/30_day_suspension_for_trying_to_pick_up_chicks_on/,https://i.redd.it/ntwys7ld6s7i1.jpeg,"30 day suspension for trying to pick up chicks on IB CHAT, wtf",Counter({'CHAT': 1}),1,-0.5859,14.573683953219952
+1ylp5wg,hot,$SWBI Leaps. Banging!,So this is a followup to the last post. Many thought the liquidity was too low on Smith and Wesson to offload these. That wasn’t the case. I decided to offload some of my January 2027 calls. Easy money out!! Ill save 200 January 2027 contracts for now. ,126,47,2026-12-15 19:35:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylp5wg/swbi_leaps_banging/,https://www.reddit.com/gallery/1ylp5wg,$SWBI Leaps. Banging! So this is a followup to the last post. Many thought the liquidity was too low on Smith and Wesson to offload these. That wasn’t the case. I decided to offload some of my January 2027 calls. Easy money out!! Ill save 200 January 2027 contracts for now.,Counter({'SWBI': 2}),2,0.4724,8.715388097366482
+1ylonnv,hot,I finally found Alpha and there is no argument against it,,1297,127,2026-12-15 19:14:28+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylonnv/i_finally_found_alpha_and_there_is_no_argument/,https://i.redd.it/o6cfvzl5wr7i1.png,I finally found Alpha and there is no argument against it,Counter(),0,-0.5719,12.02061016118365
+1ylohap,hot,"New York Fed President Williams points to more rate hikes, cites AI's impact",,548,118,2026-12-15 19:07:26+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylohap/new_york_fed_president_williams_points_to_more/,https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html,"New York Fed President Williams points to more rate hikes, cites AI's impact",Counter(),0,0.0,11.08722193462106
+1ylo6ug,hot,AstraZeneca moves into obesity drugs with $11B acquisition,,1373,72,2026-12-15 18:56:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylo6ug/astrazeneca_moves_into_obesity_drugs_with_11b/,https://www.linkedin.com/news/story/astrazeneca-moves-into-obesity-drugs-with-11b-acquisition-7890948/?utm_source=share&utm_campaign=reddit&utm_content=storyline&utm_term=wallstreetbets,AstraZeneca moves into obesity drugs with $11B acquisition,Counter(),0,0.0,11.515940913930685
+1yln1f4,hot,My big old Sandik keeps growing,,71,53,2026-12-15 18:10:41+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yln1f4/my_big_old_sandik_keeps_growing/,https://i.redd.it/rxsvwx8ukr7i1.png,My big old Sandik keeps growing,Counter(),0,0.1779,8.265650165580329
+1ylj1vd,hot,"Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",,333,50,2026-12-15 15:30:17+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylj1vd/wholesale_prices_fell_01_in_november_but_core/,https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html,"Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",Counter(),0,0.3919,9.742966625701026
+1ylizwv,hot,Chip-backed AI debt deals surpass $200 billion dollars,,615,84,2026-12-15 15:28:03+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylizwv/chipbacked_ai_debt_deals_surpass_200_billion/,https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7,Chip-backed AI debt deals surpass $200 billion dollars,Counter(),0,-0.3612,10.865898220023837
+1ylgk13,hot,Apple starts shipping first U.S.-made Mac minis from Houston,,2736,382,2026-12-15 13:40:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylgk13/apple_starts_shipping_first_usmade_mac_minis_from/,https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html,Apple starts shipping first U.S.-made Mac minis from Houston,Counter(),0,0.0,13.862652698221325
+1ylge06,hot,PPI : for final demand fell 0.1 percent in November.,"The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",154,85,2026-12-15 13:32:30+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ylge06/ppi_for_final_demand_fell_01_percent_in_november/,https://www.bls.gov/news.release/pdf/ppi.pdf,"PPI : for final demand fell 0.1 percent in November. The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",Counter({'PPI': 1}),1,-0.34,9.497772413172754
+1yldnac,hot,"Daily Discussion Thread for December 15, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yldnac),112,13273,2026-12-15 11:00:43+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yldnac/daily_discussion_thread_for_december_15_2026/,"Daily Discussion Thread for December 15, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yldnac)",Counter(),0,-0.2411,14.22095033241821
 1yldhfh,hot,Biggest winner of NVIDIA crash is ... NVIDIA ?,"https://preview.redd.it/dh460tradp7i1.png?width=1344&format=png&auto=webp&s=4119e2bbc5864d640c1e383356533bef2fbad4ee
 
 # 1. Official SEC Filings (Form 10-Q, Form 10-K, & Form 8-K)
@@ -939,7 +665,7 @@ NVIDIA files periodic disclosures with the U.S. Securities and Exchange Commissi
    * **Q1 FY2027 Form 10-Q (filed Jun 2026):** Confirms **$19.31B** repurchased, leaving **$38.5B** remaining.
    * **FY2026 Form 10-K (filed Feb 2026):** Confirms Q4 FY26 buybacks of **$3.82B**, leaving **$58.50B** remaining.
 
-FYI: NVDA is more than ok. Monopoly on HW for LLMs for few years to come. The moves suggested planned acquisition of something like ARM which they tried in 2022. ",700,278,2026-12-15 10:50:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yldhfh/biggest_winner_of_nvidia_crash_is_nvidia/,https://www.reddit.com/r/wallstreetbets/comments/1yldhfh/biggest_winner_of_nvidia_crash_is_nvidia/,"Biggest winner of NVIDIA crash is ... NVIDIA ? https://preview.redd.it/dh460tradp7i1.png?width=1344&format=png&auto=webp&s=4119e2bbc5864d640c1e383356533bef2fbad4ee
+FYI: NVDA is more than ok. Monopoly on HW for LLMs for few years to come. The moves suggested planned acquisition of something like ARM which they tried in 2022. ",727,278,2026-12-15 10:50:20+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yldhfh/biggest_winner_of_nvidia_crash_is_nvidia/,https://www.reddit.com/r/wallstreetbets/comments/1yldhfh/biggest_winner_of_nvidia_crash_is_nvidia/,"Biggest winner of NVIDIA crash is ... NVIDIA ? https://preview.redd.it/dh460tradp7i1.png?width=1344&format=png&auto=webp&s=4119e2bbc5864d640c1e383356533bef2fbad4ee
 
 # 1. Official SEC Filings (Form 10-Q, Form 10-K, & Form 8-K)
 
@@ -953,7 +679,7 @@ NVIDIA files periodic disclosures with the U.S. Securities and Exchange Commissi
    * **Q1 FY2027 Form 10-Q (filed Jun 2026):** Confirms **$19.31B** repurchased, leaving **$38.5B** remaining.
    * **FY2026 Form 10-K (filed Feb 2026):** Confirms Q4 FY26 buybacks of **$3.82B**, leaving **$58.50B** remaining.
 
-FYI: NVDA is more than ok. Monopoly on HW for LLMs for few years to come. The moves suggested planned acquisition of something like ARM which they tried in 2022.","Counter({'CIK': 1, 'FYI': 1, 'NVDA': 1, 'ARM': 1})",4,0.9536,12.183719668855955
+FYI: NVDA is more than ok. Monopoly on HW for LLMs for few years to come. The moves suggested planned acquisition of something like ARM which they tried in 2022.","Counter({'CIK': 1, 'FYI': 1, 'NVDA': 1, 'ARM': 1})",4,0.9536,12.221512830018051
 1yl346e,hot,"It's all about the fed, always has been, always will be","​Everyone convinced themselves the 2023–2025 rally was purely about AI and earnings.
 
 ​Look at the numbers right now: earnings are still solid, the AI story hasn't stopped, and there are no actual systemic debt blowups—just fear. Yet the market is getting wrecked. Why?
@@ -972,7 +698,7 @@ FYI: NVDA is more than ok. Monopoly on HW for LLMs for few years to come. The mo
 
 Assuming earnings don't fall off a cliff, it still comes down to the Fed. If the administration finally chills out next year on inflationary policies and Dems don't nuke the sector with anti-AI regulation, we can start seeing disinflation prints again like in 2023. That pulls inflation expectations down, flips the Fed back to dovish, and gives us our bottom.
 
-​**Positions:** Down 40% YTD, lost about 30k on AI infrastructure holdings, bought the NVDA and SOXX ""dip"".",597,210,2026-12-15 00:45:34+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yl346e/its_all_about_the_fed_always_has_been_always_will/,https://www.reddit.com/r/wallstreetbets/comments/1yl346e/its_all_about_the_fed_always_has_been_always_will/,"It's all about the fed, always has been, always will be ​Everyone convinced themselves the 2023–2025 rally was purely about AI and earnings.
+​**Positions:** Down 40% YTD, lost about 30k on AI infrastructure holdings, bought the NVDA and SOXX ""dip"".",603,210,2026-12-15 00:45:34+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yl346e/its_all_about_the_fed_always_has_been_always_will/,https://www.reddit.com/r/wallstreetbets/comments/1yl346e/its_all_about_the_fed_always_has_been_always_will/,"It's all about the fed, always has been, always will be ​Everyone convinced themselves the 2023–2025 rally was purely about AI and earnings.
 
 ​Look at the numbers right now: earnings are still solid, the AI story hasn't stopped, and there are no actual systemic debt blowups—just fear. Yet the market is getting wrecked. Why?
 
@@ -990,16 +716,16 @@ Assuming earnings don't fall off a cliff, it still comes down to the Fed. If the
 
 Assuming earnings don't fall off a cliff, it still comes down to the Fed. If the administration finally chills out next year on inflationary policies and Dems don't nuke the sector with anti-AI regulation, we can start seeing disinflation prints again like in 2023. That pulls inflation expectations down, flips the Fed back to dovish, and gives us our bottom.
 
-​**Positions:** Down 40% YTD, lost about 30k on AI infrastructure holdings, bought the NVDA and SOXX ""dip"".","Counter({'JPOW': 1, 'FOMC': 1, 'CUT': 1, 'HIKE': 1, 'YTD': 1, 'NVDA': 1, 'SOXX': 1})",7,-0.7332,11.745448887426697
-1yl2q70,hot,Asking the Fed the real questions: 'Not QE' memos and security logs of gold bugs at the front desk.,I just wait to see if their security desk actually has a file on this.,185,99,2026-12-15 00:27:10+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yl2q70/asking_the_fed_the_real_questions_not_qe_memos/,https://i.redd.it/haf46iv0bm7i1.jpeg,Asking the Fed the real questions: 'Not QE' memos and security logs of gold bugs at the front desk. I just wait to see if their security desk actually has a file on this.,Counter(),0,0.5859,9.830916859701293
-1ykymsn,hot,Oracle stock pops on earnings beat and 80% jump in cloud revenue,,1947,319,2026-12-14 21:25:10+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykymsn/oracle_stock_pops_on_earnings_beat_and_80_jump_in/,https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html,Oracle stock pops on earnings beat and 80% jump in cloud revenue,Counter(),0,0.0,13.342879479996252
-1yky1q7,hot,"What Are Your Moves Tomorrow, December 15, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yky1q7),140,7904,2026-12-14 21:00:38+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yky1q7/what_are_your_moves_tomorrow_december_15_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yky1q7/what_are_your_moves_tomorrow_december_15_2026/,"What Are Your Moves Tomorrow, December 15, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yky1q7)",Counter(),0,-0.2411,13.924010640021741
+​**Positions:** Down 40% YTD, lost about 30k on AI infrastructure holdings, bought the NVDA and SOXX ""dip"".","Counter({'JPOW': 1, 'FOMC': 1, 'CUT': 1, 'HIKE': 1, 'YTD': 1, 'NVDA': 1, 'SOXX': 1})",7,-0.7332,11.755432331410882
+1yl2q70,hot,Asking the Fed the real questions: 'Not QE' memos and security logs of gold bugs at the front desk.,I just wait to see if their security desk actually has a file on this.,192,99,2026-12-15 00:27:10+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yl2q70/asking_the_fed_the_real_questions_not_qe_memos/,https://i.redd.it/haf46iv0bm7i1.jpeg,Asking the Fed the real questions: 'Not QE' memos and security logs of gold bugs at the front desk. I just wait to see if their security desk actually has a file on this.,Counter(),0,0.5859,9.867860374892977
+1ykymsn,hot,Oracle stock pops on earnings beat and 80% jump in cloud revenue,,1951,319,2026-12-14 21:25:10+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykymsn/oracle_stock_pops_on_earnings_beat_and_80_jump_in/,https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html,Oracle stock pops on earnings beat and 80% jump in cloud revenue,Counter(),0,0.0,13.34493076276681
+1yky1q7,hot,"What Are Your Moves Tomorrow, December 15, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yky1q7),142,7904,2026-12-14 21:00:38+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yky1q7/what_are_your_moves_tomorrow_december_15_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yky1q7/what_are_your_moves_tomorrow_december_15_2026/,"What Are Your Moves Tomorrow, December 15, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yky1q7)",Counter(),0,-0.2411,13.93809537990348
 1ykwssh,hot,TSLA weekend flip,,80,38,2026-12-14 20:08:58+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykwssh/tsla_weekend_flip/,https://i.redd.it/queonvsq0l7i1.jpeg,TSLA weekend flip,Counter({'TSLA': 1}),1,0.0,8.058010800802085
-1ykvye5,hot,Can someone explain how this is possible?,Can someone explain how this is possible? ,2450,1066,2026-12-14 19:36:16+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykvye5/can_someone_explain_how_this_is_possible/,https://www.reddit.com/gallery/1ykvye5,Can someone explain how this is possible? Can someone explain how this is possible?,Counter(),0,0.0,14.776857634829867
-1ykvrq6,hot,19k+ Gain QQQ 1DTE 640P,,40,7,2026-12-14 19:28:44+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykvrq6/19k_gain_qqq_1dte_640p/,https://www.reddit.com/gallery/1ykvrq6,19k+ Gain QQQ 1DTE 640P,Counter({'QQQ': 1}),1,0.5267,5.793013608384143
-1ykvoaf,hot,Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ,,14321,1371,2026-12-14 19:24:52+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykvoaf/billionaire_warren_buffett_leaves_money_for_his/,https://apnews.com/article/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-5d71aa2f48b47100e920600e673c1eae,Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ,Counter(),0,0.0,16.793576903852717
-1ykui74,hot,The stock marked explained,,735,25,2026-12-14 18:37:57+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykui74/the_stock_marked_explained/,https://i.redd.it/u3go9djskk7i1.jpeg,The stock marked explained,Counter(),0,0.0,9.859326656750358
-1ykryeq,hot,"$47k - SPXW, 0DTE, Puts",Are you not entertained? Is this not why you are here?,224,52,2026-12-14 16:58:45+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykryeq/47k_spxw_0dte_puts/,https://www.reddit.com/gallery/1ykryeq,"$47k - SPXW, 0DTE, Puts Are you not entertained? Is this not why you are here?",Counter({'SPXW': 1}),1,-0.3855,9.386392315756542
+1ykvye5,hot,Can someone explain how this is possible?,Can someone explain how this is possible? ,2569,1077,2026-12-14 19:36:16+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykvye5/can_someone_explain_how_this_is_possible/,https://www.reddit.com/gallery/1ykvye5,Can someone explain how this is possible? Can someone explain how this is possible?,Counter(),0,0.0,14.834523929358207
+1ykvrq6,hot,19k+ Gain QQQ 1DTE 640P,,42,7,2026-12-14 19:28:44+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykvrq6/19k_gain_qqq_1dte_640p/,https://www.reddit.com/gallery/1ykvrq6,19k+ Gain QQQ 1DTE 640P,Counter({'QQQ': 1}),1,0.5267,5.840641657373398
+1ykvoaf,hot,Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ,,14388,1374,2026-12-14 19:24:52+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykvoaf/billionaire_warren_buffett_leaves_money_for_his/,https://apnews.com/article/warren-buffett-berkshire-hathaway-will-inheritance-philanthropy-5d71aa2f48b47100e920600e673c1eae,Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ,Counter(),0,0.0,16.80042831486409
+1ykui74,hot,The stock marked explained,,762,25,2026-12-14 18:37:57+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykui74/the_stock_marked_explained/,https://i.redd.it/u3go9djskk7i1.jpeg,The stock marked explained,Counter(),0,0.0,9.895354569305939
+1ykryeq,hot,"$47k - SPXW, 0DTE, Puts",Are you not entertained? Is this not why you are here?,223,52,2026-12-14 16:58:45+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykryeq/47k_spxw_0dte_puts/,https://www.reddit.com/gallery/1ykryeq,"$47k - SPXW, 0DTE, Puts Are you not entertained? Is this not why you are here?",Counter({'SPXW': 1}),1,-0.3855,9.381937965407161
 1ykqp6w,hot,ORCL earnings tonight,"Oracle reports after the bell and I think this one decides the mood for AI stocks going into year end.  
 Where it stands:
 
@@ -1016,7 +742,7 @@ Bear case: the backlog only matters if the customers can pay, and the cash burn 
 
 Whatever happens tonight probably spills into NVDA, AVGO and the rest of the AI trade tomorrow.
 
-I bought NVDA either way lol",188,62,2026-12-14 16:08:58+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykqp6w/orcl_earnings_tonight/,https://i.redd.it/w9hbt9q7uj7i1.png,"ORCL earnings tonight Oracle reports after the bell and I think this one decides the mood for AI stocks going into year end.  
+I bought NVDA either way lol",187,62,2026-12-14 16:08:58+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykqp6w/orcl_earnings_tonight/,https://i.redd.it/w9hbt9q7uj7i1.png,"ORCL earnings tonight Oracle reports after the bell and I think this one decides the mood for AI stocks going into year end.  
 Where it stands:
 
 \-Stock is down about 50% this year, roughly 60% off its 52-week high  
@@ -1032,7 +758,7 @@ Bear case: the backlog only matters if the customers can pay, and the cash burn 
 
 Whatever happens tonight probably spills into NVDA, AVGO and the rest of the AI trade tomorrow.
 
-I bought NVDA either way lol","Counter({'NVDA': 2, 'ORCL': 1, 'AVGO': 1})",4,0.1779,9.384881741451174
+I bought NVDA either way lol","Counter({'NVDA': 2, 'ORCL': 1, 'AVGO': 1})",4,0.1779,9.379576689221482
 1yko5wv,hot,"Market giveth, market taketh: lost ~$200,000 (everything)","November was brutal.
 
 watched my trading accounts go from $200,000+ to fucking $0. the $0 hit while i was at my desk at work. walked into a quiet room and just froze there for hours. i have no idea how i have been acting normal since then with friends and family and coworkers. literally nobody knows about this.
@@ -1043,7 +769,7 @@ the worst part? i did not spend any of the money along the way. i had plans to d
 
 some days it feels like all that money was a dream and i just woke up. some days it feels like the loss is the dream and i am gonna wake up any minute. and some days i just wish i dint exist anymore.
 
-Will i recover from this ever?",1504,780,2026-12-14 14:24:12+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yko5wv/market_giveth_market_taketh_lost_200000_everything/,https://www.reddit.com/gallery/1yko5wv,"Market giveth, market taketh: lost ~$200,000 (everything) November was brutal.
+Will i recover from this ever?",1516,784,2026-12-14 14:24:12+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yko5wv/market_giveth_market_taketh_lost_200000_everything/,https://www.reddit.com/gallery/1yko5wv,"Market giveth, market taketh: lost ~$200,000 (everything) November was brutal.
 
 watched my trading accounts go from $200,000+ to fucking $0. the $0 hit while i was at my desk at work. walked into a quiet room and just froze there for hours. i have no idea how i have been acting normal since then with friends and family and coworkers. literally nobody knows about this.
 
@@ -1053,16 +779,16 @@ the worst part? i did not spend any of the money along the way. i had plans to d
 
 some days it feels like all that money was a dream and i just woke up. some days it feels like the loss is the dream and i am gonna wake up any minute. and some days i just wish i dint exist anymore.
 
-Will i recover from this ever?",Counter(),0,0.4329,13.977123327022662
+Will i recover from this ever?",Counter(),0,0.4329,13.99017369713094
 1yknt3n,hot,"Tons of unlock coming soon, ANT","Fully diluted is 33% more, already more than 2T now, not 1.6T
 
 today only11% trading so it is easy to squeeze up. But next year, more than 115% unlocks... Yes more stocks will be unlocked than what they have now.
 
-Wait till 60-70 which is more comfortable price.",122,123,2026-12-14 14:08:48+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yknt3n/tons_of_unlock_coming_soon_ant/,https://www.reddit.com/gallery/1yknt3n,"Tons of unlock coming soon, ANT Fully diluted is 33% more, already more than 2T now, not 1.6T
+Wait till 60-70 which is more comfortable price.",123,123,2026-12-14 14:08:48+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yknt3n/tons_of_unlock_coming_soon_ant/,https://www.reddit.com/gallery/1yknt3n,"Tons of unlock coming soon, ANT Fully diluted is 33% more, already more than 2T now, not 1.6T
 
 today only11% trading so it is easy to squeeze up. But next year, more than 115% unlocks... Yes more stocks will be unlocked than what they have now.
 
-Wait till 60-70 which is more comfortable price.",Counter({'ANT': 1}),1,0.8891,9.632465920977454
+Wait till 60-70 which is more comfortable price.",Counter({'ANT': 1}),1,0.8891,9.640563131210074
 1yknq6s,hot,IQMX and PSQL are confirmed to be joining QTUM ETF on Friday December 18. (Part 2 of my DD from last week),"IQMX ($2 bn market cap) and PSQL ($1 bn market cap) are confirmed to be joining QTUM ETF on Friday December 18.
 
 From the index review posted on December 11 after hours:
@@ -1092,7 +818,7 @@ The stocks have already moved up around 20-30% from when I posted this on early 
 
 Of course, I can be wrong and this can all be priced in; that's always the danger in a play like this, but I think the past few weeks of volumes on the two stocks implies that they will see a big upward swing even beyond these pre-market levels.
 
-As always, do your own DD and time your entries/exits well if you do play.",73,39,2026-12-14 14:05:12+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yknq6s/iqmx_and_psql_are_confirmed_to_be_joining_qtum/,https://www.reddit.com/r/wallstreetbets/comments/1yknq6s/iqmx_and_psql_are_confirmed_to_be_joining_qtum/,"IQMX and PSQL are confirmed to be joining QTUM ETF on Friday December 18. (Part 2 of my DD from last week) IQMX ($2 bn market cap) and PSQL ($1 bn market cap) are confirmed to be joining QTUM ETF on Friday December 18.
+As always, do your own DD and time your entries/exits well if you do play.",69,41,2026-12-14 14:05:12+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yknq6s/iqmx_and_psql_are_confirmed_to_be_joining_qtum/,https://www.reddit.com/r/wallstreetbets/comments/1yknq6s/iqmx_and_psql_are_confirmed_to_be_joining_qtum/,"IQMX and PSQL are confirmed to be joining QTUM ETF on Friday December 18. (Part 2 of my DD from last week) IQMX ($2 bn market cap) and PSQL ($1 bn market cap) are confirmed to be joining QTUM ETF on Friday December 18.
 
 From the index review posted on December 11 after hours:
 
@@ -1121,8 +847,8 @@ The stocks have already moved up around 20-30% from when I posted this on early 
 
 Of course, I can be wrong and this can all be priced in; that's always the danger in a play like this, but I think the past few weeks of volumes on the two stocks implies that they will see a big upward swing even beyond these pre-market levels.
 
-As always, do your own DD and time your entries/exits well if you do play.","Counter({'IQMX': 6, 'PSQL': 4, 'QTUM': 2, 'ARQQ': 1})",13,0.8613,7.992944547318105
-1ykmcxc,hot,Gain/Loss Scoreboard for the Past Week,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykmcxc),35,10,2026-12-14 13:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykmcxc/gainloss_scoreboard_for_the_past_week/,https://www.reddit.com/r/wallstreetbets/comments/1ykmcxc/gainloss_scoreboard_for_the_past_week/,Gain/Loss Scoreboard for the Past Week This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykmcxc),Counter(),0,-0.2411,5.981414211254481
+As always, do your own DD and time your entries/exits well if you do play.","Counter({'IQMX': 6, 'PSQL': 4, 'QTUM': 2, 'ARQQ': 1})",13,0.8613,7.986164860332728
+1ykmcxc,new,Gain/Loss Scoreboard for the Past Week,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykmcxc),34,10,2026-12-14 13:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykmcxc/gainloss_scoreboard_for_the_past_week/,https://www.reddit.com/r/wallstreetbets/comments/1ykmcxc/gainloss_scoreboard_for_the_past_week/,Gain/Loss Scoreboard for the Past Week This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykmcxc),Counter(),0,-0.2411,5.953243334287784
 1yklyo2,hot,Europoor got poorer.. Flair please! 5700->0,"Hi Guys, 
 
 my first post on this legendary regard accumulation site. The risk/reward just was highly tempting, i don't regret it. Bought at 129$ and it may have hit if the FED wasn't as hawkish.
@@ -1131,25 +857,25 @@ But it was a small portion of my port and still a small portion of my profit thi
 
 Good luck and F the FUD wave by bloomberg lol ! 
 
-",64,44,2026-12-14 12:39:46+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yklyo2/europoor_got_poorer_flair_please_57000/,https://i.redd.it/ba6wxj23si7i1.png,"Europoor got poorer.. Flair please! 5700->0 Hi Guys, 
+",65,44,2026-12-14 12:39:46+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yklyo2/europoor_got_poorer_flair_please_57000/,https://i.redd.it/ba6wxj23si7i1.png,"Europoor got poorer.. Flair please! 5700->0 Hi Guys, 
 
 my first post on this legendary regard accumulation site. The risk/reward just was highly tempting, i don't regret it. Bought at 129$ and it may have hit if the FED wasn't as hawkish.
 
 But it was a small portion of my port and still a small portion of my profit this year.. 
 
-Good luck and F the FUD wave by bloomberg lol !","Counter({'FED': 1, 'FUD': 1})",2,0.9401,7.981049759665956
-1ykk9nq,hot,"Daily Discussion Thread for December 14, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykk9nq),137,11265,2026-12-14 11:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/,"Daily Discussion Thread for December 14, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykk9nq)",Counter(),0,-0.2411,14.256798304611863
-1ykcvf4,hot,Cracker Barrel (CBRL) stock YTD,"Forget Tech/Space stocks. CBRL runs on biscuits, gravy, and generational wealth.",961,216,2026-12-14 03:24:47+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykcvf4/cracker_barrel_cbrl_stock_ytd/,https://i.redd.it/1j57yojv1g7i1.jpeg,"Cracker Barrel (CBRL) stock YTD Forget Tech/Space stocks. CBRL runs on biscuits, gravy, and generational wealth.","Counter({'CBRL': 2, 'YTD': 1})",3,0.3182,12.248911804206166
-1ykcc1j,hot,OpenAI has bad revenue on 12/11,"Friday there was a pretty bad report, they missed quarterly revenue goals by 42%? Sounds pretty terrible, we all want to know the bottom line, how does this affect us? Is there anything to read into here besides investors’ general unease about profitability?
+Good luck and F the FUD wave by bloomberg lol !","Counter({'FED': 1, 'FUD': 1})",2,0.9401,7.996317231796745
+1ykk9nq,hot,"Daily Discussion Thread for December 14, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykk9nq),141,11260,2026-12-14 11:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/,https://www.reddit.com/r/wallstreetbets/comments/1ykk9nq/daily_discussion_thread_for_december_14_2026/,"Daily Discussion Thread for December 14, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ykk9nq)",Counter(),0,-0.2411,14.284927765298285
+1ykcvf4,hot,Cracker Barrel (CBRL) stock YTD,"Forget Tech/Space stocks. CBRL runs on biscuits, gravy, and generational wealth.",969,215,2026-12-14 03:24:47+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykcvf4/cracker_barrel_cbrl_stock_ytd/,https://i.redd.it/1j57yojv1g7i1.jpeg,"Cracker Barrel (CBRL) stock YTD Forget Tech/Space stocks. CBRL runs on biscuits, gravy, and generational wealth.","Counter({'CBRL': 2, 'YTD': 1})",3,0.3182,12.252574479181593
+1ykcc1j,new,OpenAI has bad revenue on 12/11,"Friday there was a pretty bad report, they missed quarterly revenue goals by 42%? Sounds pretty terrible, we all want to know the bottom line, how does this affect us? Is there anything to read into here besides investors’ general unease about profitability?
 
 For example I know they have partners who are public, but who really takes the hit? Like if they can’t pay, who gets paid first? I assume creditors get paid first and the like…Eaton (or someone) gets paid last? I always thought this was like one of the first, biggest, most premier ai-s so is that no longer true or are the rest of them equally shit?
 
-Edit: aw geez allow me to clarify. I know google isn’t shit, and I know there’s no impending doomsday. But I think it reasonable to weigh OpenAI’s lenders v their equipment manufacturers",268,213,2026-12-14 02:55:55+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykcc1j/openai_has_bad_revenue_on_1211/,https://www.reddit.com/r/wallstreetbets/comments/1ykcc1j/openai_has_bad_revenue_on_1211/,"OpenAI has bad revenue on 12/11 Friday there was a pretty bad report, they missed quarterly revenue goals by 42%? Sounds pretty terrible, we all want to know the bottom line, how does this affect us? Is there anything to read into here besides investors’ general unease about profitability?
+Edit: aw geez allow me to clarify. I know google isn’t shit, and I know there’s no impending doomsday. But I think it reasonable to weigh OpenAI’s lenders v their equipment manufacturers",273,212,2026-12-14 02:55:55+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykcc1j/openai_has_bad_revenue_on_1211/,https://www.reddit.com/r/wallstreetbets/comments/1ykcc1j/openai_has_bad_revenue_on_1211/,"OpenAI has bad revenue on 12/11 Friday there was a pretty bad report, they missed quarterly revenue goals by 42%? Sounds pretty terrible, we all want to know the bottom line, how does this affect us? Is there anything to read into here besides investors’ general unease about profitability?
 
 For example I know they have partners who are public, but who really takes the hit? Like if they can’t pay, who gets paid first? I assume creditors get paid first and the like…Eaton (or someone) gets paid last? I always thought this was like one of the first, biggest, most premier ai-s so is that no longer true or are the rest of them equally shit?
 
-Edit: aw geez allow me to clarify. I know google isn’t shit, and I know there’s no impending doomsday. But I think it reasonable to weigh OpenAI’s lenders v their equipment manufacturers",Counter(),0,-0.9477,10.96068739462369
-1ykcbgi,hot,My Grindr ($GRND) price target remains $69/ share (You can get Grindr Premium for free through insurance),"My previous post https://www.reddit.com/r/wallstreetbets/s/LW3ZMJV3m4
+Edit: aw geez allow me to clarify. I know google isn’t shit, and I know there’s no impending doomsday. But I think it reasonable to weigh OpenAI’s lenders v their equipment manufacturers",Counter(),0,-0.9477,10.974420272097497
+1ykcbgi,top,My Grindr ($GRND) price target remains $69/ share (You can get Grindr Premium for free through insurance),"My previous post https://www.reddit.com/r/wallstreetbets/s/LW3ZMJV3m4
 
 Grindr remains incredibly undervalued with massive upside through the recent Freddie (HIV prep) acquisition. 
 
@@ -1182,7 +908,7 @@ Position:
 55 $20 calls expiring January 2027 (basically worthless)
 
    
- ",126,91,2026-12-14 02:55:02+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykcbgi/my_grindr_grnd_price_target_remains_69_share_you/,https://www.reddit.com/gallery/1ykcbgi,"My Grindr ($GRND) price target remains $69/ share (You can get Grindr Premium for free through insurance) My previous post https://www.reddit.com/r/wallstreetbets/s/LW3ZMJV3m4
+ ",134,91,2026-12-14 02:55:02+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykcbgi/my_grindr_grnd_price_target_remains_69_share_you/,https://www.reddit.com/gallery/1ykcbgi,"My Grindr ($GRND) price target remains $69/ share (You can get Grindr Premium for free through insurance) My previous post https://www.reddit.com/r/wallstreetbets/s/LW3ZMJV3m4
 
 Grindr remains incredibly undervalued with massive upside through the recent Freddie (HIV prep) acquisition. 
 
@@ -1212,171 +938,6 @@ Compared to a current market cap of $3.0 billion, this is a 5-10x opportunity de
 Position:  
 2050 shares in individual account ($12.35 average)  
 1500 shares IRA ($13.19 average)  
-55 $20 calls expiring January 2027 (basically worthless)","Counter({'HIV': 6, 'GRND': 2, 'ACA': 1, 'IRA': 1})",10,0.9939,9.365975663507632
-1ykaj95,new,"Who are the dark horse AI winners nobody's talking about? (No, not NVDA. Your granny already owns NVDA.)","2026 has been a weird year for the AI trade. Hardware printed (DELL and MU up 100%+ YTD even after recent haircuts), while anything that looked ""replaceable by an agent"" got taken out back: SaaS, legal software, tax prep, wealth management, and ….. The market's message was basically:   
-""If a chatbot can do your job, your P/E is now a suggestion.""
-
-But I think everyone's watching the wrong scoreboard. The obvious winners are priced in. I'm looking for second-order winners: companies that don't sell AI, they just quietly get cheaper to run because of it.
-
-A few half-baked theories:
-
-**The boring back office.** Insurers, regional banks, healthcare admin, logistics. Armies of people doing claims, invoices and data entry. If AI cuts that cost 20%, nobody writes a hype article. Margins just go up. The real winner of the SaaSpocalypse might be the customer, not the vendor…
-
-**Stuff you can't download.** Power, transformers, cooling, copper, and the electricians wiring it all. You can't prompt-engineer a substation. Hard to find under the radar names here..,
-
-**Whoever owns the data.** Agents still need a source of truth. Credit files (EFX, TRU, FICO), insurance data (VRSK), ratings and indexes (SPGI, MCO, MSCI). The market dumped a lot of these with the rest of software this year. Either that's a gift, or the market knows something I don't. Which is it?
-
-**The cleanup crew.** Not just cybersecurity but also auditors, liability insurers, and lawyers for the day someone's AI agent confidently wires the company treasury to a phishing email.
-
-So: what's on your list that isn't a Mag 7 name or already up 150%?
-
-Not financial advice. I'm just a guy who's sat through too many earnings calls where the CEO said ""agentic"" 47 times.",0,130,2026-12-14 01:19:17+00:00,https://www.reddit.com/r/wallstreetbets/comments/1ykaj95/who_are_the_dark_horse_ai_winners_nobodys_talking/,https://www.reddit.com/r/wallstreetbets/comments/1ykaj95/who_are_the_dark_horse_ai_winners_nobodys_talking/,"Who are the dark horse AI winners nobody's talking about? (No, not NVDA. Your granny already owns NVDA.) 2026 has been a weird year for the AI trade. Hardware printed (DELL and MU up 100%+ YTD even after recent haircuts), while anything that looked ""replaceable by an agent"" got taken out back: SaaS, legal software, tax prep, wealth management, and ….. The market's message was basically:   
-""If a chatbot can do your job, your P/E is now a suggestion.""
-
-But I think everyone's watching the wrong scoreboard. The obvious winners are priced in. I'm looking for second-order winners: companies that don't sell AI, they just quietly get cheaper to run because of it.
-
-A few half-baked theories:
-
-**The boring back office.** Insurers, regional banks, healthcare admin, logistics. Armies of people doing claims, invoices and data entry. If AI cuts that cost 20%, nobody writes a hype article. Margins just go up. The real winner of the SaaSpocalypse might be the customer, not the vendor…
-
-**Stuff you can't download.** Power, transformers, cooling, copper, and the electricians wiring it all. You can't prompt-engineer a substation. Hard to find under the radar names here..,
-
-**Whoever owns the data.** Agents still need a source of truth. Credit files (EFX, TRU, FICO), insurance data (VRSK), ratings and indexes (SPGI, MCO, MSCI). The market dumped a lot of these with the rest of software this year. Either that's a gift, or the market knows something I don't. Which is it?
-
-**The cleanup crew.** Not just cybersecurity but also auditors, liability insurers, and lawyers for the day someone's AI agent confidently wires the company treasury to a phishing email.
-
-So: what's on your list that isn't a Mag 7 name or already up 150%?
-
-Not financial advice. I'm just a guy who's sat through too many earnings calls where the CEO said ""agentic"" 47 times.","Counter({'NVDA': 2, 'DELL': 1, 'YTD': 1, 'EFX': 1, 'TRU': 1, 'FICO': 1, 'VRSK': 1, 'SPGI': 1, 'MCO': 1, 'MSCI': 1})",11,0.9658,4.875197323201151
-1yk9o9i,hot,Inverse 100x speedrun,Casino won this round,430,174,2026-12-14 00:34:23+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yk9o9i/inverse_100x_speedrun/,https://www.reddit.com/gallery/1yk9o9i,Inverse 100x speedrun Casino won this round,Counter(),0,0.5719,11.230894064027261
-1yk7w5r,new,"Zitron, Doctorow and the other AI skeptics","
-
-I've listened to alot of interviews with Zitron, Doctorow and other AI bears lately. And I actually agree with some of their arguments.
-
-But lets assume they're right about pretty much everything. Nvidia was massively overvalued, the AI industry is full of accounting fuckery, OpenAI has an unsustainable business model and LLMs are a technological dead end, as LeCun seems to think.
-
-Why exactly should this make me bearish on AI long term?
-
-The internet didn't disappear when the dotcom bubble burst. Bitcoin has gone through several bubbles and been declared dead more times than I can remember.
-
-And technological development isnt going to stop just because transformers might be a dead end. Other architectures will emerge. Nvidia might pivot. New markets will emerge.
-
-My impression is that alot of these skeptics are good at identifying structural problems in the current industry, but vastly underestimate the rate of technological progress.
-
-And AI isn't developing in isolation either. You've got quantum computing, photonics, robotics, cybersecurity etc. All these technologies are interconnected to some extent.
-
-Zitron could be absolutely right about the economics of the current AI industry and still be spectacularly wrong about the next five years.
-
-I think the AI bubble could burst, get inflated again, burst again and get inflated to an even more ridiculous size.
-
-Much like bitcoin.
-
-Anyway, I'm still bullish on semiconductors, quantum and cybersecurity.",25,306,2026-12-13 23:09:34+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yk7w5r/zitron_doctorow_and_the_other_ai_skeptics/,https://www.reddit.com/r/wallstreetbets/comments/1yk7w5r/zitron_doctorow_and_the_other_ai_skeptics/,"Zitron, Doctorow and the other AI skeptics 
-
-I've listened to alot of interviews with Zitron, Doctorow and other AI bears lately. And I actually agree with some of their arguments.
-
-But lets assume they're right about pretty much everything. Nvidia was massively overvalued, the AI industry is full of accounting fuckery, OpenAI has an unsustainable business model and LLMs are a technological dead end, as LeCun seems to think.
-
-Why exactly should this make me bearish on AI long term?
-
-The internet didn't disappear when the dotcom bubble burst. Bitcoin has gone through several bubbles and been declared dead more times than I can remember.
-
-And technological development isnt going to stop just because transformers might be a dead end. Other architectures will emerge. Nvidia might pivot. New markets will emerge.
-
-My impression is that alot of these skeptics are good at identifying structural problems in the current industry, but vastly underestimate the rate of technological progress.
-
-And AI isn't developing in isolation either. You've got quantum computing, photonics, robotics, cybersecurity etc. All these technologies are interconnected to some extent.
-
-Zitron could be absolutely right about the economics of the current AI industry and still be spectacularly wrong about the next five years.
-
-I think the AI bubble could burst, get inflated again, burst again and get inflated to an even more ridiculous size.
-
-Much like bitcoin.
-
-Anyway, I'm still bullish on semiconductors, quantum and cybersecurity.",Counter(),0,-0.9227,8.984944285608679
-1yk5jrl,hot,Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode,,5167,724,2026-12-13 21:18:45+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yk5jrl/chewy_wants_to_build_a_15_billion_pet_health/,https://ca.finance.yahoo.com/news/chewy-wants-to-build-a-15-billion-pet-health-business-as-google-searches-for-pet-insurance-explode-190106187.html,Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode,Counter(),0,0.0,15.136412700317113
-1yk555r,hot,"What Are Your Moves Tomorrow, December 14, 2026",This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yk555r),133,5614,2026-12-13 21:00:37+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yk555r/what_are_your_moves_tomorrow_december_14_2026/,https://www.reddit.com/r/wallstreetbets/comments/1yk555r/what_are_your_moves_tomorrow_december_14_2026/,"What Are Your Moves Tomorrow, December 14, 2026 This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yk555r)",Counter(),0,-0.2411,13.531036667123455
-1yk1cxf,hot,AI Needs More Money Than Ever… So Why Are We Bullish Monday?,"I’m new to this so genuine question: what’s the bull case for Monday?
-
-Anthropic just raised a massive amount through its IPO, but its revenue growth has slowed significantly. OpenAI is missing some of its internal revenue targets while the whole AI/semiconductor ecosystem still needs an insane amount of capital. Nvidia has huge exposure through guarantees to its partners, some data center projects are already getting delayed over financing, and SoftBank’s credit risk has been climbing too.
-
-With all of that going on, what’s the logic behind expecting NVDA/AI stocks to move higher Monday? Is the market basically pricing in future demand regardless of the near-term financing problems, or am I missing something obvious?
-
-Not trying to be bearish just to be bearish. I’m genuinely trying to understand how you guys are looking at it.
-
-**Edit:** I’m also wondering how much weight you guys put on the geopolitical/security side of Nvidia. Now we got the China spy/export-control scandal, restricted Nvidia chips showing up where they weren’t supposed to, and reports of Nvidia components making their way into Russia through intermediaries. CUDA is still a huge part of Nvidia’s moat but do you guys still see NVDA as a strong long-term growth company despite all of this?
-
-or are these risks starting to change the longterm thesis? I’m genuinely trying to understand how experienced investors weigh the technology advantage against the financing, regulatory, and geopolitical risks.
-
-**Second edit:** How are you guys thinking about security and regulation risk? I definitely understand how powerful AI is, but wouldn’t that also make governments more likely to introduce tighter restrictions, export controls, or other regulations that could slow growth for a while? I’m curious how much of that risk is already priced in versus something that could actually hurt the AI/semiconductor trade later.",191,231,2026-12-13 18:15:07+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/,https://www.reddit.com/r/wallstreetbets/comments/1yk1cxf/ai_needs_more_money_than_ever_so_why_are_we/,"AI Needs More Money Than Ever… So Why Are We Bullish Monday? I’m new to this so genuine question: what’s the bull case for Monday?
-
-Anthropic just raised a massive amount through its IPO, but its revenue growth has slowed significantly. OpenAI is missing some of its internal revenue targets while the whole AI/semiconductor ecosystem still needs an insane amount of capital. Nvidia has huge exposure through guarantees to its partners, some data center projects are already getting delayed over financing, and SoftBank’s credit risk has been climbing too.
-
-With all of that going on, what’s the logic behind expecting NVDA/AI stocks to move higher Monday? Is the market basically pricing in future demand regardless of the near-term financing problems, or am I missing something obvious?
-
-Not trying to be bearish just to be bearish. I’m genuinely trying to understand how you guys are looking at it.
-
-**Edit:** I’m also wondering how much weight you guys put on the geopolitical/security side of Nvidia. Now we got the China spy/export-control scandal, restricted Nvidia chips showing up where they weren’t supposed to, and reports of Nvidia components making their way into Russia through intermediaries. CUDA is still a huge part of Nvidia’s moat but do you guys still see NVDA as a strong long-term growth company despite all of this?
-
-or are these risks starting to change the longterm thesis? I’m genuinely trying to understand how experienced investors weigh the technology advantage against the financing, regulatory, and geopolitical risks.
-
-**Second edit:** How are you guys thinking about security and regulation risk? I definitely understand how powerful AI is, but wouldn’t that also make governments more likely to introduce tighter restrictions, export controls, or other regulations that could slow growth for a while? I’m curious how much of that risk is already priced in versus something that could actually hurt the AI/semiconductor trade later.","Counter({'NVDA': 2, 'CUDA': 1})",3,-0.2755,10.704232743694092
-1yjzbq9,hot,"Hair Dryers, Fake Server Rooms and a $2.5 Billion Nvidia Smuggling Scheme With Ties to China’s Military",,2595,199,2026-12-13 16:48:49+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yjzbq9/hair_dryers_fake_server_rooms_and_a_25_billion/,https://runtimewire.com/article/hair-dryers-fake-server-rooms-and-a-2-5-billion-nvidia-smuggling-scheme-with,"Hair Dryers, Fake Server Rooms and a $2.5 Billion Nvidia Smuggling Scheme With Ties to China’s Military",Counter(),0,-0.7351,13.160044444372016
-1yjvyjs,hot,$NVDA 136.5K Yolo Expiring Tomorrow,"This is the promised sequel ""Rise of The Mother Play"" after the previous ""Fall of The RKLB  
-Play”
-
-Prequel: [https://www.reddit.com/r/wallstreetbets/comments/1yjgogy/](https://www.reddit.com/r/wallstreetbets/comments/1yjgogy/)  
-rklb\_100k\_Odte\_follow\_up\_mom/
-
-Why? TLDR: $NVDA went the opposite of indexes on Friday decoupling from the broader tape. That divergence, in my degenerate view, marks the bottom.
-
-Disclaimer: This is a regarded gamble, not financial advice or a trade recommendation. Do not copy this regarded trade. You will likely lose 100% of your money. Do whatever the fuck you want with your own money. Your decisions, risks, and losses are entirely your own.",889,588,2026-12-13 14:17:32+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yjvyjs/nvda_1365k_yolo_expiring_tomorrow/,https://i.redd.it/478knwuc5c7i1.jpeg,"$NVDA 136.5K Yolo Expiring Tomorrow This is the promised sequel ""Rise of The Mother Play"" after the previous ""Fall of The RKLB  
-Play”
-
-Prequel: [https://www.reddit.com/r/wallstreetbets/comments/1yjgogy/](https://www.reddit.com/r/wallstreetbets/comments/1yjgogy/)  
-rklb\_100k\_Odte\_follow\_up\_mom/
-
-Why? TLDR: $NVDA went the opposite of indexes on Friday decoupling from the broader tape. That divergence, in my degenerate view, marks the bottom.
-
-Disclaimer: This is a regarded gamble, not financial advice or a trade recommendation. Do not copy this regarded trade. You will likely lose 100% of your money. Do whatever the fuck you want with your own money. Your decisions, risks, and losses are entirely your own.","Counter({'NVDA': 4, 'RKLB': 1})",5,-0.5719,13.169647646377772
-1yjv7vz,top,Potential AI Cyberattack - Distribute Investments Over Multiple Platforms?,"Seeing how cryptos getting crushed because their encryption might be compromised with AI, plus all these recent online tech outages everywhere; I am starting to think maybe I need to distribute my portfolio over multiple online brokerage platforms. All my active investments are on RH at the moment since their app is the most intuitive one for me and I like having one consolidated tax statement for all my moves throughout the year.
-
-Is anyone else getting nervous about a cyberattack impacting their digital assets or am I just being paranoid?",36,64,2026-12-13 13:41:39+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yjv7vz/potential_ai_cyberattack_distribute_investments/,https://www.reddit.com/r/wallstreetbets/comments/1yjv7vz/potential_ai_cyberattack_distribute_investments/,"Potential AI Cyberattack - Distribute Investments Over Multiple Platforms? Seeing how cryptos getting crushed because their encryption might be compromised with AI, plus all these recent online tech outages everywhere; I am starting to think maybe I need to distribute my portfolio over multiple online brokerage platforms. All my active investments are on RH at the moment since their app is the most intuitive one for me and I like having one consolidated tax statement for all my moves throughout the year.
-
-Is anyone else getting nervous about a cyberattack impacting their digital assets or am I just being paranoid?",Counter(),0,-0.0926,7.785305182539862
-1yjqfkt,top,Are you brave enough to buy Costco LEAPs?,"**1. Market saturation:** They’ve already locked down 80% of the best suburban spots. Fighting Zipf’s law from here gets a lot harder.
-
-**2. International limits:** Overseas expansion isn't going to move the needle like the U.S. market does. America will always be the real profit engine.
-
-**3. Pure sentiment:** At these levels, the price is running on vibes and momentum, not fundamentals.
-
-**4. Walmart has the edge:** Walmart has a massive dataset to profile customers and beat them on efficiency.
-
-**5. Thin margins:** We’re talking 3–4% margins. There’s zero room for error.
-
-**6 Valuation is a joke:** A $1,000+ stock for selling groceries? 🤣
-
-**7. Rate pressure:** With rates elevated, ""risk-free"" Treasuries are competing directly with the 8–10% return people expect here.
-
-Realistically, Costco belongs closer to $250\~300. Once sentiment cracks, this thing is done.
-
-
-P.S: I loved Costco, my sentiment cracked when I saw it hit $1k 🤣. $600 was fine albeit excessive but this is full regards.",0,80,2026-12-13 08:47:00+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yjqfkt/are_you_brave_enough_to_buy_costco_leaps/,https://www.reddit.com/r/wallstreetbets/comments/1yjqfkt/are_you_brave_enough_to_buy_costco_leaps/,"Are you brave enough to buy Costco LEAPs? **1. Market saturation:** They’ve already locked down 80% of the best suburban spots. Fighting Zipf’s law from here gets a lot harder.
-
-**2. International limits:** Overseas expansion isn't going to move the needle like the U.S. market does. America will always be the real profit engine.
-
-**3. Pure sentiment:** At these levels, the price is running on vibes and momentum, not fundamentals.
-
-**4. Walmart has the edge:** Walmart has a massive dataset to profile customers and beat them on efficiency.
-
-**5. Thin margins:** We’re talking 3–4% margins. There’s zero room for error.
-
-**6 Valuation is a joke:** A $1,000+ stock for selling groceries? 🤣
-
-**7. Rate pressure:** With rates elevated, ""risk-free"" Treasuries are competing directly with the 8–10% return people expect here.
-
-Realistically, Costco belongs closer to $250\~300. Once sentiment cracks, this thing is done.
-
-
-P.S: I loved Costco, my sentiment cracked when I saw it hit $1k 🤣. $600 was fine albeit excessive but this is full regards.",Counter(),0,0.8523,4.394449154672439
-1yjhnt2,hot,"It’s fine, everything is fine",,5000,146,2026-12-13 00:13:59+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yjhnt2/its_fine_everything_is_fine/,https://v.redd.it/iufil18wy77i1,"It’s fine, everything is fine",Counter(),0,0.3818,13.50782575819764
+55 $20 calls expiring January 2027 (basically worthless)","Counter({'HIV': 6, 'GRND': 2, 'ACA': 1, 'IRA': 1})",10,0.9939,9.42706335548747
+1yk5jrl,hot,Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode,,5189,726,2026-12-13 21:18:45+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yk5jrl/chewy_wants_to_build_a_15_billion_pet_health/,https://ca.finance.yahoo.com/news/chewy-wants-to-build-a-15-billion-pet-health-business-as-google-searches-for-pet-insurance-explode-190106187.html,Chewy wants to build a $15 billion pet health business as Google searches for pet insurance explode,Counter(),0,0.0,15.143415453693454
+1yjzbq9,hot,"Hair Dryers, Fake Server Rooms and a $2.5 Billion Nvidia Smuggling Scheme With Ties to China’s Military",,2606,199,2026-12-13 16:48:49+00:00,https://www.reddit.com/r/wallstreetbets/comments/1yjzbq9/hair_dryers_fake_server_rooms_and_a_25_billion/,https://runtimewire.com/article/hair-dryers-fake-server-rooms-and-a-2-5-billion-nvidia-smuggling-scheme-with,"Hair Dryers, Fake Server Rooms and a $2.5 Billion Nvidia Smuggling Scheme With Ties to China’s Military",Counter(),0,-0.7351,13.16427278048154

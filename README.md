@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-20T01:01:07.777893+00:00`
+- Generated at (UTC): `2026-12-21T01:18:42.750639+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | NVDA | 21 | 10 | 0.107 | 141.22 | -6.45% | 19.379 |
-| 2 | ANT | 23 | 6 | 0.716 | 155.07 | n/a | n/a |
+| 1 | ANT | 12 | 6 | 0.517 | 155.07 | n/a | n/a |
+| 2 | NVDA | 11 | 6 | 0.005 | 141.22 | -6.45% | 19.379 |
 | 3 | AMD | 5 | 2 | 0.192 | 512.84 | -3.26% | 23.210 |
 | 4 | MRNA | 7 | 1 | -0.963 | 240.76 | 22.34% | 21.678 |
 | 5 | QQQ | 3 | 2 | -0.034 | 677.90 | 2.79% | 12.343 |
 | 6 | OPEN | 6 | 1 | -0.710 | 1.16 | -8.66% | 0.133 |
 | 7 | IQMX | 6 | 1 | 0.861 | 14.39 | 110.69% | 0.598 |
-| 8 | OUT | 2 | 2 | 0.957 | 32.69 | -0.49% | 0.337 |
+| 8 | IBKR | 2 | 2 | -0.774 | 81.37 | 6.44% | 0.938 |
 | 9 | AVGO | 2 | 2 | -0.215 | 391.05 | 10.45% | 6.167 |
-| 10 | TSLA | 2 | 2 | 0.458 | 393.33 | 2.50% | 6.909 |
+| 10 | GRAL | 4 | 1 | -0.902 | 90.33 | -11.52% | 5.186 |
 
 ### Aggregate Charts
 
@@ -182,13 +182,13 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ### Per-Ticker Dashboards
 
-#### NVDA
-
-![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
-
 #### ANT
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
+
+#### NVDA
+
+![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
 #### AMD
 
@@ -210,15 +210,15 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![IQMX Dashboard](outputs/latest_wsb_analysis/charts/iqmx_dashboard.png)
 
-#### OUT
+#### IBKR
 
-![OUT Dashboard](outputs/latest_wsb_analysis/charts/out_dashboard.png)
+![IBKR Dashboard](outputs/latest_wsb_analysis/charts/ibkr_dashboard.png)
 
 #### AVGO
 
 ![AVGO Dashboard](outputs/latest_wsb_analysis/charts/avgo_dashboard.png)
 
-#### TSLA
+#### GRAL
 
-![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
+![GRAL Dashboard](outputs/latest_wsb_analysis/charts/gral_dashboard.png)
 <!-- AUTO_TOP10_END -->
