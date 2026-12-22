@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-21T01:18:42.750639+00:00`
+- Generated at (UTC): `2026-12-22T03:22:18.600829+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | ANT | 12 | 6 | 0.517 | 155.07 | n/a | n/a |
-| 2 | NVDA | 11 | 6 | 0.005 | 141.22 | -6.45% | 19.379 |
-| 3 | AMD | 5 | 2 | 0.192 | 512.84 | -3.26% | 23.210 |
-| 4 | MRNA | 7 | 1 | -0.963 | 240.76 | 22.34% | 21.678 |
-| 5 | QQQ | 3 | 2 | -0.034 | 677.90 | 2.79% | 12.343 |
-| 6 | OPEN | 6 | 1 | -0.710 | 1.16 | -8.66% | 0.133 |
-| 7 | IQMX | 6 | 1 | 0.861 | 14.39 | 110.69% | 0.598 |
-| 8 | IBKR | 2 | 2 | -0.774 | 81.37 | 6.44% | 0.938 |
-| 9 | AVGO | 2 | 2 | -0.215 | 391.05 | 10.45% | 6.167 |
-| 10 | GRAL | 4 | 1 | -0.902 | 90.33 | -11.52% | 5.186 |
+| 1 | ANT | 12 | 6 | 0.312 | 148.50 | 52.82% | n/a |
+| 2 | NVDA | 9 | 5 | 0.117 | 141.44 | -3.11% | 20.156 |
+| 3 | MSTR | 12 | 2 | 0.329 | 57.98 | -32.68% | 6.361 |
+| 4 | BTC | 7 | 3 | 0.744 | 19.74 | -27.96% | 0.527 |
+| 5 | SPY | 10 | 2 | -0.048 | 731.48 | 2.18% | 8.007 |
+| 6 | AMD | 5 | 2 | 0.192 | 504.94 | 3.22% | 21.573 |
+| 7 | QQQ | 4 | 2 | -0.785 | 677.99 | 5.11% | 12.272 |
+| 8 | MRNA | 7 | 1 | -0.963 | 245.66 | 23.24% | 16.044 |
+| 9 | OPEN | 6 | 1 | -0.710 | 1.15 | -21.23% | 0.116 |
+| 10 | IBKR | 2 | 2 | -0.774 | 83.03 | 9.76% | 1.103 |
 
 ### Aggregate Charts
 
@@ -190,35 +190,35 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
+#### MSTR
+
+![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
+
+#### BTC
+
+![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
+
+#### SPY
+
+![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
+
 #### AMD
 
 ![AMD Dashboard](outputs/latest_wsb_analysis/charts/amd_dashboard.png)
-
-#### MRNA
-
-![MRNA Dashboard](outputs/latest_wsb_analysis/charts/mrna_dashboard.png)
 
 #### QQQ
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
+#### MRNA
+
+![MRNA Dashboard](outputs/latest_wsb_analysis/charts/mrna_dashboard.png)
+
 #### OPEN
 
 ![OPEN Dashboard](outputs/latest_wsb_analysis/charts/open_dashboard.png)
 
-#### IQMX
-
-![IQMX Dashboard](outputs/latest_wsb_analysis/charts/iqmx_dashboard.png)
-
 #### IBKR
 
 ![IBKR Dashboard](outputs/latest_wsb_analysis/charts/ibkr_dashboard.png)
-
-#### AVGO
-
-![AVGO Dashboard](outputs/latest_wsb_analysis/charts/avgo_dashboard.png)
-
-#### GRAL
-
-![GRAL Dashboard](outputs/latest_wsb_analysis/charts/gral_dashboard.png)
 <!-- AUTO_TOP10_END -->

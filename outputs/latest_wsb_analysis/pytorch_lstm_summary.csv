@@ -1,3 +1,3 @@
 ticker,rows,rmse,result_csv,chart_png,error
-ANT,21,,,,Not enough price rows to train the LSTM.
-NVDA,501,27.628766799891967,/home/runner/work/Project2-Sentiment-analysis-WSbets/Project2-Sentiment-analysis-WSbets/outputs/latest_wsb_analysis/prices/nvda_pytorch_lstm_results.csv,/home/runner/work/Project2-Sentiment-analysis-WSbets/Project2-Sentiment-analysis-WSbets/outputs/latest_wsb_analysis/charts/nvda_pytorch_lstm.png,
+ANT,22,,,,Not enough price rows to train the LSTM.
+NVDA,500,27.284242166596247,/home/runner/work/Project2-Sentiment-analysis-WSbets/Project2-Sentiment-analysis-WSbets/outputs/latest_wsb_analysis/prices/nvda_pytorch_lstm_results.csv,/home/runner/work/Project2-Sentiment-analysis-WSbets/Project2-Sentiment-analysis-WSbets/outputs/latest_wsb_analysis/charts/nvda_pytorch_lstm.png,
