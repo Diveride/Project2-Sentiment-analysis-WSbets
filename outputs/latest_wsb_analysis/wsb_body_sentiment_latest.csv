@@ -1,4 +1,210 @@
 created_utc,body,clean_body,body_sentiment,body_label
+2026-12-22 21:06:12+00:00,"So much fascinating information and a great read:
+
+https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf
+
+* We spend more as a % of GDP on AI era CapEx than Interstate Highway, space race, electricity buildout of the 40s, Manhattan project combined.
+
+* To support current capital spending we need more than 4x growth of inference revenue in a little more than 1.5 years....
+
+* Real economy contributing very little to growth.  All the growth is an *investment and AI infrastructure boom* not much else.
+
+* Starvation of capital in other sectors outside of AI.
+
+* Deteriorating cashflow fundamentals.
+
+* Exponential increase of boom financed by debt.  Not at dotcom levels but getting there real quick.
+
+* $5T of off balance sheet AI obligations.  Just 7 public companies listed here not even including private like OpenAI or other public companies (list includes MSFT GOOGL META AMZN ORCL NVDA ANT).
+
+* This one blew my mind.  **Hyperscaler debt issuance has ballooned from around 2% to 28%** vs. Treasury debt issuance.
+
+* AI high yield debt ~11.1% vs. ~8.9% JPM high yield index and ~8.2% investment grade.
+
+* Closed weight (vs. open) model token share has collapsed from 80% to 20%.  No wonder they are so scared of open weight models.
+
+* AI model use is still very top heavy.  The top 1% of firms spend $10,000 per employee per month.  The top 10% spend less than $1,000.  Top 1% of AI spenders are 80% backed by VC money.",so much fascinating information and a great read we spend more as a of gdp on ai era capex than interstate highway space race electricity buildout of the s manhattan project combined to support current capital spending we need more than x growth of inference revenue in a little more than years real economy contributing very little to growth all the growth is an investment and ai infrastructure boom not much else starvation of capital in other sectors outside of ai deteriorating cashflow fundamentals exponential increase of boom financed by debt not at dotcom levels but getting there real quick t of off balance sheet ai obligations just public companies listed here not even including private like openai or other public companies list includes msft googl meta amzn orcl nvda ant this one blew my mind hyperscaler debt issuance has ballooned from around to vs treasury debt issuance ai high yield debt vs jpm high yield index and investment grade closed weight vs open model token share has collapsed from to no wonder they are so scared of open weight models ai model use is still very top heavy the top of firms spend per employee per month the top spend less than top of ai spenders are backed by vc money,0.7313,positive
+2026-12-22 21:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yrb77l),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-22 19:34:46+00:00,"## TL;DR
+
+- R2 is already Rivian's best seller, and Q3 beat across the board.
+- I think 2027 is when automotive margins turn positive and stay there.
+- **It's a margin inflection, not a cash one.** They'll still burn cash in 2027.
+- Shares only, because the thesis needs time and I don't want an expiration date on it.
+
+## 1. Snapshot (Dec 22, intraday)
+
+- **Price:** about $13.32
+- **Market cap:** about $19.4B on about 1.46B shares
+- **Enterprise value:** about $18.4B (my math, including the October VW loan)
+- **EV / annualized Q3 revenue:** about 2.1x
+- **52-week range:** about $10.29-$22.67
+
+## 2. The numbers
+
+Each line runs Q3'25, Q4'25, Q1'26, Q2'26, Q3'26. In $M except deliveries:
+
+- **Deliveries (units):** 13,201 to 9,745 to 10,365 to 12,194 to 19,248
+- **Revenue:** 1,558 to 1,286 to 1,381 to 1,658 to 2,155
+- **Auto gross profit:** -130 to -59 to -62 to -36 to -80
+- **Software gross profit:** 154 to 179 to 181 to 215 to 256
+- **Adj. EBITDA:** -602 to -465 to -472 to -379 to -435
+- **Free cash flow:** -421 to -1,144 to -1,075 to -849 to -1,124
+
+**2026 guidance:** 67-70k deliveries, adj. EBITDA of -$1.85B to -$1.75B, capex of $1.4-1.5B.
+
+## 3. Why 2027 is the inflection
+
+**1. First full year of R2**
+
+- Deliveries only began in June 2026.
+- Production jumped from 12,613 to 19,751 in one quarter, and a second shift has started.
+
+**2. Unit costs are already falling**
+
+- Auto cost per vehicle fell more than $12,000 from Q2.
+- Q3 carried about $120M of R2 ramp costs that should fade with volume.
+- Management expects to exit Q4 with positive auto gross margin, then expand margins through 2027.
+
+**3. The market gets bigger**
+
+- Q3 was driven by the $58k launch version.
+- The $45k R2 is due in 2027. Demo drives hit 103,000+ in Q3, up from 57,000 in Q2.
+
+**4. Software keeps stacking**
+
+- $605M revenue, up 45%, at a 42% gross margin.
+- Point to Point supervised driving gets its wider rollout in mid-2027.
+
+**5. The funding is lined up**
+
+- **VW:** $1B loan landed in October, with $460M more equity expected in late 2027.
+- **Uber:** up to $1.25B total. $300M is in, and a milestone unlocked another $250M.
+- **DOE:** up to $4.5B for Georgia, with the first draw expected by early 2027.
+
+## 4. Beyond 2027
+
+- **Georgia:** production starts in late 2028, with 300,000 units of initial capacity.
+- **Robotaxi:** Uber launch planned for 2028, starting with 10,000 vehicles. I treat this as upside, not the thesis.
+
+## 5. What could wreck this
+
+**The auto loss is worse than it looks**
+
+- Q3 included $81M of regulatory credits. Without them, the loss is about $161M, or about $8,400 per vehicle.
+
+**Q4 may look ugly**
+
+- Guidance implies adj. EBITDA of -$464M to -$564M, worse than Q3.
+
+**Cash burn**
+
+- Pro forma liquidity is $7.1B, or about 6 quarters at Q3's burn.
+- Capex and R&D both step up in 2027.
+
+**Dilution**
+
+- Shares rose about 18% in nine months, including a July raise at $15.50.
+- I expect more. Long-term holders pay for this.
+
+**Software leans on VW**
+
+- $354M of the $605M came from the joint venture, and those payments are expected to run only through roughly mid-2028.
+
+**Execution**
+
+- Model Y starts at $39,990, and cheaper R2 trims could squeeze margins.
+- R2 has already had a recall over a high-voltage battery fastener.
+- Lidar hardware slipped to the first half of 2027.
+- The CFO left in October, and an interim is in the seat.
+
+## 6. Valuation: year-end 2027 napkin math
+
+- **Bear:** 2027 revenue $9B, EV/sales 1.0x, Net debt $3B, Shares 1.65B, Implied price about $4
+- **Base:** 2027 revenue $11B, EV/sales 2.0x, Net debt $2.5B, Shares 1.55B, Implied price about $13
+- **Bull Case:** 2027 revenue $13B, EV/sales 3.0x, Net debt $2B, Shares 1.5B, Implied price about $25
+
+My assumptions, not forecasts. Base is roughly today's price, so I'm betting the inflection pushes this toward the bull column.
+
+## 7. My 2027 scorecard
+
+1. **Q4 deliveries (early January):** need about 25,200 to hit the low end
+2. **Auto gross profit:** positive *without credits* by mid-2027
+3. **$45k R2:** ships in 2027 without breaking margins
+4. **DOE loan:** first draw happens on schedule
+5. **Cash burn:** outside Georgia spending, it shrinks
+
+**Thesis is broken if** auto gross profit is still negative without credits at the end of 2027, or R2 needs big price cuts to sell. A red week doesn't change anything.
+
+**Position:**: 5,581 shares @ < $14
+
+*Not financial advice. I am a stranger on the internet.*
+
+**Sources:** - [Rivian Q3 2026 deck](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000065/ex-9923q26rivianearnings.htm)
+- [Q3 10-Q](https://www.sec.gov/Archives/edgar/data/0001874178/000187417826000066/rivn-20260930.htm)
+- [Q3 earnings call](https://www.investing.com/news/transcripts/earnings-call-transcript-rivian-beats-q3-2026-estimates-as-r2-ramps-93CH-4985508)
+- [Electrek on Q3](https://electrek.co/2026/10/29/rivian-rivn-q3-2026-earnings-r2-best-seller/)
+- [Georgia plant](https://www.wardsauto.com/news/rivian-raising-georgia-ev-plants-initial-capacity-by-50-to-300k-vehicles/819249/)
+
+",tl dr r is already rivian s best seller and q beat across the board i think is when automotive margins turn positive and stay there it s a margin inflection not a cash one they ll still burn cash in shares only because the thesis needs time and i don t want an expiration date on it snapshot dec intraday price about market cap about b on about b shares enterprise value about b my math including the october vw loan ev annualized q revenue about x week range about the numbers each line runs q q q q q in m except deliveries deliveries units to to to to revenue to to to to auto gross profit to to to to software gross profit to to to to adj ebitda to to to to free cash flow to to to to guidance k deliveries adj ebitda of b to b capex of b why is the inflection first full year of r deliveries only began in june production jumped from to in one quarter and a second shift has started unit costs are already falling auto cost per vehicle fell more than from q q carried about m of r ramp costs that should fade with volume management expects to exit q with positive auto gross margin then expand margins through the market gets bigger q was driven by the k launch version the k r is due in demo drives hit in q up from in q software keeps stacking m revenue up at a gross margin point to point supervised driving gets its wider rollout in mid the funding is lined up vw b loan landed in october with m more equity expected in late uber up to b total m is in and a milestone unlocked another m doe up to b for georgia with the first draw expected by early beyond georgia production starts in late with units of initial capacity robotaxi uber launch planned for starting with vehicles i treat this as upside not the thesis what could wreck this the auto loss is worse than it looks q included m of regulatory credits without them the loss is about m or about per vehicle q may look ugly guidance implies adj ebitda of m to m worse than q cash burn pro forma liquidity is b or about quarters at q s burn capex and r d both step up in dilution shares rose about in nine months including a july raise at i expect more long term holders pay for this software leans on vw m of the m came from the joint venture and those payments are expected to run only through roughly mid execution model y starts at and cheaper r trims could squeeze margins r has already had a recall over a high voltage battery fastener lidar hardware slipped to the first half of the cfo left in october and an interim is in the seat valuation year end napkin math bear revenue b ev sales x net debt b shares b implied price about base revenue b ev sales x net debt b shares b implied price about bull case revenue b ev sales x net debt b shares b implied price about my assumptions not forecasts base is roughly today s price so i m betting the inflection pushes this toward the bull column my scorecard q deliveries early january need about to hit the low end auto gross profit positive without credits by mid k r ships in without breaking margins doe loan first draw happens on schedule cash burn outside georgia spending it shrinks thesis is broken if auto gross profit is still negative without credits at the end of or r needs big price cuts to sell a red week doesn t change anything position shares not financial advice i am a stranger on the internet sources rivian q deck q q q earnings call electrek on q georgia plant,0.5106,positive
+2026-12-22 19:18:28+00:00,"Hi. It's me again. 
+
+  
+Yesterday's $6k gain on 35% was, in retrospect, rather pathetic. So I decided to do a $30k, 160% trade today. Hopefully this is good enough for ya'll. ",hi it s me again yesterday s k gain on was in retrospect rather pathetic so i decided to do a k trade today hopefully this is good enough for ya ll,0.6486,positive
+2026-12-22 19:16:47+00:00,"SMH is down almost 6%, AMD down 7%, NVDA down 5%, and something like 78% of SMH options volume today is puts.
+
+Every headline is calling the 331-0 chip bill veto proof and saying it becomes law in 10 days if it isn't vetoed, which is **actually backwards**.
+
+The **bill still hasn't been delivered to the White House** yet and Congress adjourns at noon on Jan 3.
+
+With the 10 day clock excluding Sundays, ***tonight is the cutoff*** to force a real veto.
+
+If GOP leadership just purposely drags its feet handing it over until tomorrow, the clock runs past Jan 3 and **it dies by pocket veto with no override possiblity.**
+
+Everybody in Congress still gets their tough on China vote on the record and the White House never even has to veto it.
+
+I'm looking at the SMH Jan 15 450/475 call spread before the close since IV is cheaper than NVDA and SMH was at 466 yesterday.
+
+Trying to decide if I buy today into the panic or wait to see if it actually gets delivered tonight and risk missing the bounce tomorrow.
+
+Am I missing something here?",smh is down almost amd down nvda down and something like of smh options volume today is puts every headline is calling the chip bill veto proof and saying it becomes law in days if it isn t vetoed which is actually backwards the bill still hasn t been delivered to the white house yet and congress adjourns at noon on jan with the day clock excluding sundays tonight is the cutoff to force a real veto if gop leadership just purposely drags its feet handing it over until tomorrow the clock runs past jan and it dies by pocket veto with no override possiblity everybody in congress still gets their tough on china vote on the record and the white house never even has to veto it i m looking at the smh jan call spread before the close since iv is cheaper than nvda and smh was at yesterday trying to decide if i buy today into the panic or wait to see if it actually gets delivered tonight and risk missing the bounce tomorrow am i missing something here,-0.9509,negative
+2026-12-22 18:42:26+00:00,Finished full porting my whole net worth at SLS with a cost average of 13.52. Started buying earlier this year but a vast majority of my purchases came after the regal top-line data was release. ,finished full porting my whole net worth at sls with a cost average of started buying earlier this year but a vast majority of my purchases came after the regal top line data was release,0.3919,positive
+2026-12-22 18:23:01+00:00,,nan,0.0,neutral
+2026-12-22 17:25:06+00:00,,nan,0.0,neutral
+2026-12-22 13:00:11+00:00,,nan,0.0,neutral
+2026-12-22 11:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yqxm7d),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-22 08:48:19+00:00,,nan,0.0,neutral
+2026-12-22 07:09:41+00:00,"The more I think about this, I really struggle to see how Anthropic could go up, unless they genuinely solve cancer or some other black swan.
+
+Even with today's drop, so much of the positive sentiment has been priced in, and not enough of the negative sentiment.
+
+There's such a long list of reasons the share price should retreat from these 145ish levels:  
+  
+\- Dario is chopped asf
+
+\- Frontier model is a race to 0, shoutout free market competition and open source. shoutout google and sam altman and china maybe
+
+\- Speaking of open source, we saw that with the Jensen hearings, Anthropic and Jensen are GENUINELY ops to one another, so now in my mind, Jensen and ANT are now *inversely* correlated.
+
+\- And I'm bullish Jensen. I mean did yall see him say ""I'm all in""? tuff asf
+
+\- he also mogs dario. holy chopped bro
+
+\- And then there's the lock up expiring happening in the next 7 weeks or so.
+
+\- And then there's ANT's financial's which we all know have crazy stretched growth multiples, which means their growth story is super fragile. They also have a TON of debt, which makes them super sensitive to rate hikes.
+
+
+
+so guess who bought $13,000+ of ANT puts today ON MARGIN?
+
+...
+
+your boy did.
+
+After half of my net worth in the past two months (down 120k bc I bought the dip too early with options), I'm going to make some of it back by shorting this duckass company.
+
+i will TP gradually, starting w my june puts",the more i think about this i really struggle to see how anthropic could go up unless they genuinely solve cancer or some other black swan even with today s drop so much of the positive sentiment has been priced in and not enough of the negative sentiment there s such a long list of reasons the share price should retreat from these ish levels dario is chopped asf frontier model is a race to shoutout free market competition and open source shoutout google and sam altman and china maybe speaking of open source we saw that with the jensen hearings anthropic and jensen are genuinely ops to one another so now in my mind jensen and ant are now inversely correlated and i m bullish jensen i mean did yall see him say i m all in tuff asf he also mogs dario holy chopped bro and then there s the lock up expiring happening in the next weeks or so and then there s ant s financial s which we all know have crazy stretched growth multiples which means their growth story is super fragile they also have a ton of debt which makes them super sensitive to rate hikes so guess who bought of ant puts today on margin your boy did after half of my net worth in the past two months down k bc i bought the dip too early with options i m going to make some of it back by shorting this duckass company i will tp gradually starting w my june puts,0.8363,positive
 2026-12-22 03:14:29+00:00,"I’ve been following BB’s recent run and haven’t seen much discussion around this.
 
 Everyone seems to be attributing the rally to QNX, physical AI and earnings, but BB was already up 52% in the month leading up to earnings.
@@ -12,32 +218,7 @@ Given BlackBerry’s existing relationships with governments and militaries arou
 Am I reaching here? Particularly interested in hearing from anyone who works in cybersecurity.
 
 ",i ve been following bb s recent run and haven t seen much discussion around this everyone seems to be attributing the rally to qnx physical ai and earnings but bb was already up in the month leading up to earnings on december rd warnings around encryption vulnerabilities sent btc down nearly fast forward to governments around the world are telling people to prepare for widespread digital disruptions at the same time blackberry announces validation of its post quantum encryption i m curious how much of bb s recent performance is being driven by the very same concerns that saw btc tank given blackberry s existing relationships with governments and militaries around the world wouldn t they stand to benefit substantially from an accelerated transition to post quantum security am i reaching here particularly interested in hearing from anyone who works in cybersecurity,0.8569,positive
-2026-12-22 03:12:09+00:00,12/21/26,,0.0,neutral
-2026-12-22 02:25:13+00:00,"If you dont like too many words, basically calls until 740 spy/7430 spx, then once above and when spy is about to death cross, shop for puts for possible january sell off to take spx below 6300. Once bottom is found, time to bottom shop. Bots will make sure this post doesn't get upvoted and they will try hard to keep it from going above zero...same thing happened when i posted the 1st leg of the correction calling for regime change correction from 7700 to 6900...month later the move came. Now two relief rallies double top and 2nd leg of the correction coming.
-
-**HAS THE MARKET FOUND BOTTOM?**
-
-**Once again, no. BIG NO! This is the one thing of which I am very confident.** That means we stay in correction mode trading. If swing trading isn't your thing and you want to go long for the next bull phase, the time to bottom shop is when SPX is between 6300 and 5800. I won't get into too many details in this piece, but if you are new, I recommend reading my correction call that i made for 77000 to 6900 that was downvoted but month later move played out exactly. Same happened when i called the thanksgiving relief rally. There is still a lot of money to be made via options if you guys pay attention to the road map.
-
-We're now in the second scenario from the roadmap piece, where the correction spills into 2027 and the potential bottom comes in Q1. **The current rally could take SPY/SPX back to the Thanksgiving rally peak for a double top into Christmas and year-end.** There's even a chance of a fake break above that peak, which could push SPY to finish the year in the 750s. I'd keep buying calls (**with money I can afford to lose**) on any dips into Christmas, on select individual names and on SPY. **But the moment SPY trades above 740 in this rally, I'd treat it as a sell-everything signal.** I doubt the market wants to dump in the final days of the year after Christmas, so I don't expect the next real leg down to start until the first trading week of 2027.
-
-The beginning of the next legs down is going to be around the upcoming SPY/SPX death cross. The crowd got conditioned last week when the QQQ death cross printed, with reminders that the QQQ and SPY death crosses in 2025 marked the correction and were followed by a rally. They're in for a big surprise if they treat the upcoming SPY cross the same way. In a correction with a long topping process, and this is one of those (the market topped in June, and every all-time high since has been a bull trap inside a top consolidation), the steepest selloff into the bottom comes after the SPY death cross.
-
-**EARLY Q1 BOTTOM OR LATE Q1 BOTTOM?**
-
-It isn't a question of dates, it's a question of price. **For the bottom to be in, SPX has to trade below 6300.** SPX/SPY won't bottom without first testing the pre-tariff peak from early 2025. If you're a chart person, **expect the monthly chart to reach the lower Bollinger Band, with wicks possibly touching the 50MA. On the weekly chart, that means a test of the 200MA.** On the daily chart, it will look like an abyss, with the talking heads calling for recession and peak fear.
-
-Once this relief rally double tops with the Thanksgiving rally peak and the next leg down begins, the best scenario for anyone sitting in cash and waiting to bottom shop like me is **a steep selloff through January, ending at the FOMC on January 27. The Fed will most likely raise rates another 25 basis points at that meeting (current probability over 80%) and will probably signal more hikes**, which I think is a bluff. If the bottoming price action comes on or before the FOMC, that could be the bottom. If it doesn't happen by then, expect the correction to drag deeper into Q1.
-
-If the bottom comes on or before the FOMC, I'd expect a big rally in February. Conveniently, big tech earnings kick off right after the January meeting, with the Mag 7 on deck. There's no FOMC in February, and the next meeting isn't until mid-March. **If the market bottoms on the January rate hike, expect a coordinated push to convince retail that it's only a relief rally, with fear-mongering that could set off some turbulence in March. The Fed will very likely drop its plans for further hikes and signal cuts instead, and the recession talk will get canceled. 8400 min by 2027 year end with potential 8700-9300 by mid 2028.** This is the absolute best case scenario if you are waiting in cash like me to bottom shop for the next bull cycle.
-
-**2027 OUTLOOK**
-
-In a nutshell, if you've read my past pieces and everything above, the outlook has already been laid out. Writing a 2027 outlook is pointless until we see the bottoming process of this rally and how price trades at those levels. As I've said before, **don't look for catalysts or narratives. They fall into place on their own, and if they don't exist, they get manufactured.** 2027 has plenty of candidates. Maybe a cyber pandemic. Maybe Trump turns authoritarian and ignores Congress, or maybe he resigns. Maybe we invade Cuba. It doesn't matter.",if you dont like too many words basically calls until spy spx then once above and when spy is about to death cross shop for puts for possible january sell off to take spx below once bottom is found time to bottom shop bots will make sure this post doesn t get upvoted and they will try hard to keep it from going above zero same thing happened when i posted the st leg of the correction calling for regime change correction from to month later the move came now two relief rallies double top and nd leg of the correction coming has the market found bottom once again no big no this is the one thing of which i am very confident that means we stay in correction mode trading if swing trading isn t your thing and you want to go long for the next bull phase the time to bottom shop is when spx is between and i won t get into too many details in this piece but if you are new i recommend reading my correction call that i made for to that was downvoted but month later move played out exactly same happened when i called the thanksgiving relief rally there is still a lot of money to be made via options if you guys pay attention to the road map we re now in the second scenario from the roadmap piece where the correction spills into and the potential bottom comes in q the current rally could take spy spx back to the thanksgiving rally peak for a double top into christmas and year end there s even a chance of a fake break above that peak which could push spy to finish the year in the s i d keep buying calls with money i can afford to lose on any dips into christmas on select individual names and on spy but the moment spy trades above in this rally i d treat it as a sell everything signal i doubt the market wants to dump in the final days of the year after christmas so i don t expect the next real leg down to start until the first trading week of the beginning of the next legs down is going to be around the upcoming spy spx death cross the crowd got conditioned last week when the qqq death cross printed with reminders that the qqq and spy death crosses in marked the correction and were followed by a rally they re in for a big surprise if they treat the upcoming spy cross the same way in a correction with a long topping process and this is one of those the market topped in june and every all time high since has been a bull trap inside a top consolidation the steepest selloff into the bottom comes after the spy death cross early q bottom or late q bottom it isn t a question of dates it s a question of price for the bottom to be in spx has to trade below spx spy won t bottom without first testing the pre tariff peak from early if you re a chart person expect the monthly chart to reach the lower bollinger band with wicks possibly touching the ma on the weekly chart that means a test of the ma on the daily chart it will look like an abyss with the talking heads calling for recession and peak fear once this relief rally double tops with the thanksgiving rally peak and the next leg down begins the best scenario for anyone sitting in cash and waiting to bottom shop like me is a steep selloff through january ending at the fomc on january the fed will most likely raise rates another basis points at that meeting current probability over and will probably signal more hikes which i think is a bluff if the bottoming price action comes on or before the fomc that could be the bottom if it doesn t happen by then expect the correction to drag deeper into q if the bottom comes on or before the fomc i d expect a big rally in february conveniently big tech earnings kick off right after the january meeting with the mag on deck there s no fomc in february and the next meeting isn t until mid march if the market bottoms on the january rate hike expect a coordinated push to convince retail that it s only a relief rally with fear mongering that could set off some turbulence in march the fed will very likely drop its plans for further hikes and signal cuts instead and the recession talk will get canceled min by year end with potential by mid this is the absolute best case scenario if you are waiting in cash like me to bottom shop for the next bull cycle outlook in a nutshell if you ve read my past pieces and everything above the outlook has already been laid out writing a outlook is pointless until we see the bottoming process of this rally and how price trades at those levels as i ve said before don t look for catalysts or narratives they fall into place on their own and if they don t exist they get manufactured has plenty of candidates maybe a cyber pandemic maybe trump turns authoritarian and ignores congress or maybe he resigns maybe we invade cuba it doesn t matter,-0.9723,negative
-2026-12-22 01:53:31+00:00,,nan,0.0,neutral
-2026-12-22 01:46:15+00:00,,nan,0.0,neutral
 2026-12-22 00:32:11+00:00,[ Removed by Reddit on account of violating the [content policy](/help/contentpolicy). ],removed by reddit on account of violating the content policy help contentpolicy,-0.2023,negative
-2026-12-21 23:19:54+00:00,"Like I wonder who Jensen was with and doing on his quick one day trips to his Maui mansion lol. There’s plenty more of them too I just pulled a couple, but it was almost a weekly to bi-weekly occurrence. I’ve seen this with other big names that have been fully proven and even CEOs/celebs that weren’t fully proven to be doing something where if you look at the jet logs it’s so obvious.  ",like i wonder who jensen was with and doing on his quick one day trips to his maui mansion lol there s plenty more of them too i just pulled a couple but it was almost a weekly to bi weekly occurrence i ve seen this with other big names that have been fully proven and even ceos celebs that weren t fully proven to be doing something where if you look at the jet logs it s so obvious,0.3919,positive
 2026-12-21 21:52:38+00:00,This market's gonna be the end of me ,this market s gonna be the end of me,0.0,neutral
 2026-12-21 21:22:48+00:00,,nan,0.0,neutral
 2026-12-21 21:14:17+00:00,"Down 10k this morning, now I'm up $400...
@@ -189,7 +370,7 @@ Throughout the episode they discussed numerous central bank structures which I g
 
 The interviewer Beckworth adds complacency, a collapsed interbank market, and the central bank becoming lender of first resort.
 
-2) Scared / tiered reserves. Norway's central bank (Norges Bank) is the example. It pays the policy rate only on a bank-specific quota. Quotas sum to 45 billion kroner, but only 35 billion exist, which forces interbank trading. Norway ran an ample-reserves system from 1993 to 2010, which caused problems which made them go back to scarcer reserves. They also noticed that reserves seem to cause an endless hunger for more.  Norges Bank: ""When Norges Bank keeps reserves relatively high for a period, it appears that banks gradually adjust to this level…With ever increasing reserves in the banking system, there is a risk that Norges Bank assumes functions that should be left to the market. It is not Norges Bank’s role to provide funding for banks…If a bank has a deficit of reserves towards the end of the day, banks must be able to deal with this by trading in the interbank market.""  The system quickly adapts to a certain level of liquidity. Claudio Borio is described as championing a ""basic scarce reserve"" approach. Duffie is said to favor tiered reserves. This is roughly how the Fed worked before 2008, when reserves were kept scarce and banks traded them with each other.
+2) Scarce / tiered reserves. Norway's central bank (Norges Bank) is the example. It pays the policy rate only on a bank-specific quota. Quotas sum to 45 billion kroner, but only 35 billion exist, which forces interbank trading. Norway ran an ample-reserves system from 1993 to 2010, which caused problems which made them go back to scarcer reserves. They also noticed that reserves seem to cause an endless hunger for more.  Norges Bank: ""When Norges Bank keeps reserves relatively high for a period, it appears that banks gradually adjust to this level…With ever increasing reserves in the banking system, there is a risk that Norges Bank assumes functions that should be left to the market. It is not Norges Bank’s role to provide funding for banks…If a bank has a deficit of reserves towards the end of the day, banks must be able to deal with this by trading in the interbank market.""  The system quickly adapts to a certain level of liquidity. Claudio Borio is described as championing a ""basic scarce reserve"" approach. Duffie is said to favor tiered reserves. This is roughly how the Fed worked before 2008, when reserves were kept scarce and banks traded them with each other.
 
 3) Demand-driven reserves (""fixed-rate, full-allotment"" lending). ECB, Riksbank, and RBA use this. Under this setup, banks borrow as much as they need at a fixed rate, which lets the balance sheet shrink and grow. The advantages are a smaller balance sheet and less hoarding of buffer reserves. The risks are uncertainty about whether it turns into a ceiling system, and the risk that banks keep borrowing and reserves grow.
 
@@ -218,7 +399,7 @@ There are a lot of reasons.
 4.  Fed becoming lender of first resort means Fed has to increasingly become involved at any sign of trouble.  They will be required to act, intervene faster and faster.
 
 
-Those who like the system will argue that interbank lending also cannot be relied on and can break down as well.  Hughes says a middle path is best, banks shouldn't hold a massive permanent cushion of reserves but shouldn't entirely rely on each other either.",just listened to a great podcast on macro musings interviewing chris hughes he s a fellow at the brookings institution and phd candidate at wharton currently writing a book on plumbing of the federal reserve one thing striking that i ve noticed and they politely hinted at in the episode is the total refusal of people to discuss how important the balance sheet is like fed doesn t even announce balance sheet expansion anymore they literally just started it again buried deep in the ny fed website now and media doesn t even cover it or discuss it policy makers have no serious discussion with the public on whether they should how much and why despite evidence that the balance sheet can be far more powerful than rate actions throughout the episode they discussed numerous central bank structures which i give short summaries of below the important thing is not to say one system is better than the other it s to ask why are we so averse to discussing the most important policy instrument the fed currently wields ample reserves also called a floor system this is how the fed runs things now the fed keeps a very large supply of reserves in the banking system and steers short term rates mainly through the interest it pays on reserves the hope was that this would put rate control on autopilot and separate it from liquidity provision hughes says that hasn t happened pointing to market stress in and late reserves are about trillion versus roughly billion pre crisis hughes s primary concerns are the balance sheet is large and hard to shrink the fed gains influence over treasury markets and over who gets credit the fed s political independence is weaker the interviewer beckworth adds complacency a collapsed interbank market and the central bank becoming lender of first resort scared tiered reserves norway s central bank norges bank is the example it pays the policy rate only on a bank specific quota quotas sum to billion kroner but only billion exist which forces interbank trading norway ran an ample reserves system from to which caused problems which made them go back to scarcer reserves they also noticed that reserves seem to cause an endless hunger for more norges bank when norges bank keeps reserves relatively high for a period it appears that banks gradually adjust to this level with ever increasing reserves in the banking system there is a risk that norges bank assumes functions that should be left to the market it is not norges bank s role to provide funding for banks if a bank has a deficit of reserves towards the end of the day banks must be able to deal with this by trading in the interbank market the system quickly adapts to a certain level of liquidity claudio borio is described as championing a basic scarce reserve approach duffie is said to favor tiered reserves this is roughly how the fed worked before when reserves were kept scarce and banks traded them with each other demand driven reserves fixed rate full allotment lending ecb riksbank and rba use this under this setup banks borrow as much as they need at a fixed rate which lets the balance sheet shrink and grow the advantages are a smaller balance sheet and less hoarding of buffer reserves the risks are uncertainty about whether it turns into a ceiling system and the risk that banks keep borrowing and reserves grow auction based supply here the central bank sets the quantity of reserves and banks bid for them norges bank also uses this approach hughes s proposal elastic reserves this is a hybrid the fed would keep a smaller permanent stock of reserves and supply more through lending facilities when banks need them reserves would expand when banks borrow and contract when they repay fed lending would be structured so that private lenders would remain banks first source of funding it has three tiers of lending a redesigned standing repo facility overnight collateralized by treasuries and mbs priced about basis points above ior banks would be required to use it to reduce the stigma of borrowing from the fed a new term liquidity facility weekly auctions of four month loans against a broader set of collateral including business loans and mortgages to help community and regional banks participate it s modeled on the fed s term auction facility the discount window largely unchanged reserved for true emergencies tl dr for wsb process of money printer going brrrrr starting up again how come no one talking about it spy calls and chill works no matter what me ber with the tism and fucked asking why edit someone asked why does interbank lending even matter there are a lot of reasons it allows the market to distribute reserves hughes argues that a well functioning interbank system that constantly distributes liquidity is what allows a central bank to have a smaller balance sheet when the system doesn t have that it can continually require a larger and larger footprint introduce distortions to the market as well as how capital is distributed when interbank lending actually existed it was both a lever of the central bank to influence but also a gauge of liquidity in itself right now ample is not really clear or what the reserve demand curve looks like as we ve seen it is entirely possible to completely overdo it as well like other theoretical constructs such as the neutral rate it can t really be observed what the optimal level of reserves in the system is right now the current system is designed so banks never need to borrow in order to steer what rates should be they must pay banks interest at the iorb interest on reserve balances rate interbank lending makes banks watch each other when banks lend they have capital at stake it s another market signal and form of price discovery shaky banks must pay more or get cut off the public regulators get early signals of what market thinks fed becoming lender of first resort means fed has to increasingly become involved at any sign of trouble they will be required to act intervene faster and faster those who like the system will argue that interbank lending also cannot be relied on and can break down as well hughes says a middle path is best banks shouldn t hold a massive permanent cushion of reserves but shouldn t entirely rely on each other either,0.936,positive
+Those who like the system will argue that interbank lending also cannot be relied on and can break down as well.  Hughes says a middle path is best, banks shouldn't hold a massive permanent cushion of reserves but shouldn't entirely rely on each other either.",just listened to a great podcast on macro musings interviewing chris hughes he s a fellow at the brookings institution and phd candidate at wharton currently writing a book on plumbing of the federal reserve one thing striking that i ve noticed and they politely hinted at in the episode is the total refusal of people to discuss how important the balance sheet is like fed doesn t even announce balance sheet expansion anymore they literally just started it again buried deep in the ny fed website now and media doesn t even cover it or discuss it policy makers have no serious discussion with the public on whether they should how much and why despite evidence that the balance sheet can be far more powerful than rate actions throughout the episode they discussed numerous central bank structures which i give short summaries of below the important thing is not to say one system is better than the other it s to ask why are we so averse to discussing the most important policy instrument the fed currently wields ample reserves also called a floor system this is how the fed runs things now the fed keeps a very large supply of reserves in the banking system and steers short term rates mainly through the interest it pays on reserves the hope was that this would put rate control on autopilot and separate it from liquidity provision hughes says that hasn t happened pointing to market stress in and late reserves are about trillion versus roughly billion pre crisis hughes s primary concerns are the balance sheet is large and hard to shrink the fed gains influence over treasury markets and over who gets credit the fed s political independence is weaker the interviewer beckworth adds complacency a collapsed interbank market and the central bank becoming lender of first resort scarce tiered reserves norway s central bank norges bank is the example it pays the policy rate only on a bank specific quota quotas sum to billion kroner but only billion exist which forces interbank trading norway ran an ample reserves system from to which caused problems which made them go back to scarcer reserves they also noticed that reserves seem to cause an endless hunger for more norges bank when norges bank keeps reserves relatively high for a period it appears that banks gradually adjust to this level with ever increasing reserves in the banking system there is a risk that norges bank assumes functions that should be left to the market it is not norges bank s role to provide funding for banks if a bank has a deficit of reserves towards the end of the day banks must be able to deal with this by trading in the interbank market the system quickly adapts to a certain level of liquidity claudio borio is described as championing a basic scarce reserve approach duffie is said to favor tiered reserves this is roughly how the fed worked before when reserves were kept scarce and banks traded them with each other demand driven reserves fixed rate full allotment lending ecb riksbank and rba use this under this setup banks borrow as much as they need at a fixed rate which lets the balance sheet shrink and grow the advantages are a smaller balance sheet and less hoarding of buffer reserves the risks are uncertainty about whether it turns into a ceiling system and the risk that banks keep borrowing and reserves grow auction based supply here the central bank sets the quantity of reserves and banks bid for them norges bank also uses this approach hughes s proposal elastic reserves this is a hybrid the fed would keep a smaller permanent stock of reserves and supply more through lending facilities when banks need them reserves would expand when banks borrow and contract when they repay fed lending would be structured so that private lenders would remain banks first source of funding it has three tiers of lending a redesigned standing repo facility overnight collateralized by treasuries and mbs priced about basis points above ior banks would be required to use it to reduce the stigma of borrowing from the fed a new term liquidity facility weekly auctions of four month loans against a broader set of collateral including business loans and mortgages to help community and regional banks participate it s modeled on the fed s term auction facility the discount window largely unchanged reserved for true emergencies tl dr for wsb process of money printer going brrrrr starting up again how come no one talking about it spy calls and chill works no matter what me ber with the tism and fucked asking why edit someone asked why does interbank lending even matter there are a lot of reasons it allows the market to distribute reserves hughes argues that a well functioning interbank system that constantly distributes liquidity is what allows a central bank to have a smaller balance sheet when the system doesn t have that it can continually require a larger and larger footprint introduce distortions to the market as well as how capital is distributed when interbank lending actually existed it was both a lever of the central bank to influence but also a gauge of liquidity in itself right now ample is not really clear or what the reserve demand curve looks like as we ve seen it is entirely possible to completely overdo it as well like other theoretical constructs such as the neutral rate it can t really be observed what the optimal level of reserves in the system is right now the current system is designed so banks never need to borrow in order to steer what rates should be they must pay banks interest at the iorb interest on reserve balances rate interbank lending makes banks watch each other when banks lend they have capital at stake it s another market signal and form of price discovery shaky banks must pay more or get cut off the public regulators get early signals of what market thinks fed becoming lender of first resort means fed has to increasingly become involved at any sign of trouble they will be required to act intervene faster and faster those who like the system will argue that interbank lending also cannot be relied on and can break down as well hughes says a middle path is best banks shouldn t hold a massive permanent cushion of reserves but shouldn t entirely rely on each other either,0.9455,positive
 2026-12-20 18:33:41+00:00,"Senate approves chip export control bills amid Nvidia scandal, sends to House",senate approves chip export control bills amid nvidia scandal sends to house,-0.0516,negative
 2026-12-20 13:51:21+00:00,"Almost a year ago user u/littlecomet111 posted [the 2026 Regard (RGRD) index](https://www.reddit.com/r/wallstreetbets/comments/1q0ga2t/).
 
@@ -553,25 +734,5 @@ See you at the next dip, regards. ",every time i think we ve hit the bottom the 
 2026-12-15 19:14:28+00:00,,nan,0.0,neutral
 2026-12-15 19:07:26+00:00,,nan,0.0,neutral
 2026-12-15 18:56:03+00:00,,nan,0.0,neutral
-2026-12-15 18:10:41+00:00,,nan,0.0,neutral
-2026-12-15 15:30:17+00:00,,nan,0.0,neutral
 2026-12-15 15:28:03+00:00,,nan,0.0,neutral
 2026-12-15 13:40:39+00:00,,nan,0.0,neutral
-2026-12-15 13:32:30+00:00,"The Producer Price Index for final demand fell 0.1 percent in November. Prices for final demand goods decreased 1.4 percent, and the index for final demand services moved up 0.5 percent. Prices for final demand increased 5.7 percent for the 12 months ended in November.",the producer price index for final demand fell percent in november prices for final demand goods decreased percent and the index for final demand services moved up percent prices for final demand increased percent for the months ended in november,-0.2263,negative
-2026-12-15 11:00:43+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yldnac),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-15 10:50:20+00:00,"https://preview.redd.it/dh460tradp7i1.png?width=1344&format=png&auto=webp&s=4119e2bbc5864d640c1e383356533bef2fbad4ee
-
-# 1. Official SEC Filings (Form 10-Q, Form 10-K, & Form 8-K)
-
-NVIDIA files periodic disclosures with the U.S. Securities and Exchange Commission (CIK `0001045810`). Every quarter, repurchase details can be verified in:
-
-* **Part II, Item 2 of Form 10-Q & 10-K (*****""Unregistered Sales of Equity Securities and Use of Proceeds""*****):** Contains a monthly breakdown of shares repurchased, average purchase price, total dollar value spent, and exact authorization remaining.
-* **Condensed Consolidated Statements of Cash Flows:** Lists the line item *“Payments related to repurchases of common stock”* for cash outflows.
-* **Note 11 (*****Shareholders' Equity / Capital Stock*****):** Discusses board-approved increases, program duration, and timing details.
-   * **Q3 FY2027 Form 10-Q (filed Dec 9, 2026):** Confirms **$22.12B** repurchased in the quarter ($62.1B across the first nine months of fiscal 2027, retiring 303 million shares), leaving **$227.3 billion** remaining.
-   * **Q2 FY2027 Form 10-Q (filed Aug 2026):** Confirms **$19.73B** repurchased, with **$99.0B** remaining at quarter-end following the May 2026 +$80B increase.
-   * **Q1 FY2027 Form 10-Q (filed Jun 2026):** Confirms **$19.31B** repurchased, leaving **$38.5B** remaining.
-   * **FY2026 Form 10-K (filed Feb 2026):** Confirms Q4 FY26 buybacks of **$3.82B**, leaving **$58.50B** remaining.
-
-FYI: NVDA is more than ok. Monopoly on HW for LLMs for few years to come. The moves suggested planned acquisition of something like ARM which they tried in 2022. ",official sec filings form q form k form k nvidia files periodic disclosures with the u s securities and exchange commission cik every quarter repurchase details can be verified in part ii item of form q k unregistered sales of equity securities and use of proceeds contains a monthly breakdown of shares repurchased average purchase price total dollar value spent and exact authorization remaining condensed consolidated statements of cash flows lists the line item payments related to repurchases of common stock for cash outflows note shareholders equity capital stock discusses board approved increases program duration and timing details q fy form q filed dec confirms b repurchased in the quarter b across the first nine months of fiscal retiring million shares leaving billion remaining q fy form q filed aug confirms b repurchased with b remaining at quarter end following the may b increase q fy form q filed jun confirms b repurchased leaving b remaining fy form k filed feb confirms q fy buybacks of b leaving b remaining fyi nvda is more than ok monopoly on hw for llms for few years to come the moves suggested planned acquisition of something like arm which they tried in,0.9588,positive
-2026-12-14 19:24:52+00:00,,nan,0.0,neutral
