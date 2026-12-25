@@ -3,22 +3,22 @@
 - Data source: `reddit_authenticated_api`
 - Subreddit: `wallstreetbets`
 - Price lookback: `1y`
-- Generated at (UTC): `2026-12-24T02:41:17.539933+00:00`
+- Generated at (UTC): `2026-12-25T02:37:16.301658+00:00`
 
 ## Top tickers
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment |
 | --- | --- | ---: | ---: | ---: |
-| 1 | ANT | 18 | 9 | 0.397 |
-| 2 | NVDA | 9 | 5 | 0.202 |
+| 1 | ANT | 20 | 11 | 0.325 |
+| 2 | NVDA | 9 | 5 | 0.248 |
 | 3 | MSTR | 12 | 2 | 0.329 |
 | 4 | BTC | 7 | 3 | 0.744 |
-| 5 | AMD | 5 | 2 | 0.192 |
-| 6 | QQQ | 4 | 2 | -0.691 |
-| 7 | MRNA | 7 | 1 | -0.963 |
-| 8 | OPEN | 6 | 1 | -0.710 |
-| 9 | IBKR | 2 | 2 | -0.774 |
-| 10 | SMH | 2 | 2 | -0.596 |
+| 5 | SPY | 4 | 3 | 0.268 |
+| 6 | AMZN | 3 | 3 | 0.243 |
+| 7 | QQQ | 4 | 2 | -0.691 |
+| 8 | MRNA | 7 | 1 | -0.963 |
+| 9 | SNDK | 3 | 2 | 0.080 |
+| 10 | OPEN | 6 | 1 | -0.710 |
 
 ## Reddit fetch diagnostics
 
@@ -32,17 +32,17 @@
 | hot | oauth | success | 100 |  |
 | new | oauth | success | 100 |  |
 | rising | oauth | success | 25 |  |
-| top | oauth | success | 77 |  |
+| top | oauth | success | 81 |  |
 
 ## Market snapshot
 
-- **ANT**: close `137.85`, 1M return `55.04%` if available, RSI `48.63`
-- **NVDA**: close `140.81`, 1M return `-14.69%` if available, RSI `46.68` and regression RMSE `18.614`
-- **MSTR**: close `61.41`, 1M return `-27.24%` if available, RSI `35.04` and regression RMSE `6.005`
-- **BTC**: close `20.79`, 1M return `-19.36%` if available, RSI `33.91` and regression RMSE `0.546`
-- **AMD**: close `487.62`, 1M return `7.53%` if available, RSI `53.11` and regression RMSE `20.054`
-- **QQQ**: close `677.26`, 1M return `4.03%` if available, RSI `55.50` and regression RMSE `11.971`
-- **MRNA**: close `249.31`, 1M return `27.85%` if available, RSI `57.10` and regression RMSE `17.965`
-- **OPEN**: close `1.12`, 1M return `-14.18%` if available, RSI `44.89` and regression RMSE `0.118`
-- **IBKR**: close `82.13`, 1M return `7.40%` if available, RSI `57.43` and regression RMSE `1.098`
-- **SMH**: close `451.68`, 1M return `-1.85%` if available, RSI `49.42` and regression RMSE `9.905`
+- **ANT**: close `157.05`, 1M return `91.73%` if available, RSI `57.96`
+- **NVDA**: close `141.83`, 1M return `-8.72%` if available, RSI `47.39` and regression RMSE `13.648`
+- **MSTR**: close `65.90`, 1M return `-15.02%` if available, RSI `40.73` and regression RMSE `6.021`
+- **BTC**: close `21.92`, 1M return `-16.91%` if available, RSI `41.30` and regression RMSE `0.486`
+- **SPY**: close `740.23`, 1M return `2.98%` if available, RSI `56.78` and regression RMSE `6.739`
+- **AMZN**: close `274.21`, 1M return `8.69%` if available, RSI `63.69` and regression RMSE `2.592`
+- **QQQ**: close `680.84`, 1M return `6.70%` if available, RSI `56.59` and regression RMSE `11.526`
+- **MRNA**: close `250.86`, 1M return `10.33%` if available, RSI `57.50` and regression RMSE `24.057`
+- **SNDK**: close `87.46`, 1M return `12.20%` if available, RSI `42.55` and regression RMSE `5.540`
+- **OPEN**: close `1.19`, 1M return `0.85%` if available, RSI `49.24` and regression RMSE `0.135`

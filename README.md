@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-24T02:41:17.538040+00:00`
+- Generated at (UTC): `2026-12-25T02:37:16.299475+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | ANT | 18 | 9 | 0.397 | 137.85 | 55.04% | n/a |
-| 2 | NVDA | 9 | 5 | 0.202 | 140.81 | -14.69% | 18.614 |
-| 3 | MSTR | 12 | 2 | 0.329 | 61.41 | -27.24% | 6.005 |
-| 4 | BTC | 7 | 3 | 0.744 | 20.79 | -19.36% | 0.546 |
-| 5 | AMD | 5 | 2 | 0.192 | 487.62 | 7.53% | 20.054 |
-| 6 | QQQ | 4 | 2 | -0.691 | 677.26 | 4.03% | 11.971 |
-| 7 | MRNA | 7 | 1 | -0.963 | 249.31 | 27.85% | 17.965 |
-| 8 | OPEN | 6 | 1 | -0.710 | 1.12 | -14.18% | 0.118 |
-| 9 | IBKR | 2 | 2 | -0.774 | 82.13 | 7.40% | 1.098 |
-| 10 | SMH | 2 | 2 | -0.596 | 451.68 | -1.85% | 9.905 |
+| 1 | ANT | 20 | 11 | 0.325 | 157.05 | 91.73% | n/a |
+| 2 | NVDA | 9 | 5 | 0.248 | 141.83 | -8.72% | 13.648 |
+| 3 | MSTR | 12 | 2 | 0.329 | 65.90 | -15.02% | 6.021 |
+| 4 | BTC | 7 | 3 | 0.744 | 21.92 | -16.91% | 0.486 |
+| 5 | SPY | 4 | 3 | 0.268 | 740.23 | 2.98% | 6.739 |
+| 6 | AMZN | 3 | 3 | 0.243 | 274.21 | 8.69% | 2.592 |
+| 7 | QQQ | 4 | 2 | -0.691 | 680.84 | 6.70% | 11.526 |
+| 8 | MRNA | 7 | 1 | -0.963 | 250.86 | 10.33% | 24.057 |
+| 9 | SNDK | 3 | 2 | 0.080 | 87.46 | 12.20% | 5.540 |
+| 10 | OPEN | 6 | 1 | -0.710 | 1.19 | 0.85% | 0.135 |
 
 ### Aggregate Charts
 
@@ -198,9 +198,13 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
 
-#### AMD
+#### SPY
 
-![AMD Dashboard](outputs/latest_wsb_analysis/charts/amd_dashboard.png)
+![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
+
+#### AMZN
+
+![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
 
 #### QQQ
 
@@ -210,15 +214,11 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![MRNA Dashboard](outputs/latest_wsb_analysis/charts/mrna_dashboard.png)
 
+#### SNDK
+
+![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
+
 #### OPEN
 
 ![OPEN Dashboard](outputs/latest_wsb_analysis/charts/open_dashboard.png)
-
-#### IBKR
-
-![IBKR Dashboard](outputs/latest_wsb_analysis/charts/ibkr_dashboard.png)
-
-#### SMH
-
-![SMH Dashboard](outputs/latest_wsb_analysis/charts/smh_dashboard.png)
 <!-- AUTO_TOP10_END -->
