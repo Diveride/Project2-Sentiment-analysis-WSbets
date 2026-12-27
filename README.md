@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-26T02:22:56.031464+00:00`
+- Generated at (UTC): `2026-12-27T01:32:14.625817+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -164,15 +164,15 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | 1 | ANT | 14 | 10 | 0.263 | 157.05 | 91.73% | n/a |
-| 2 | NVDA | 9 | 5 | 0.248 | 141.83 | -8.72% | 13.648 |
-| 3 | MSTR | 12 | 2 | 0.329 | 65.90 | -15.02% | 6.021 |
-| 4 | SPY | 4 | 3 | 0.268 | 740.23 | 2.98% | 6.739 |
-| 5 | AMZN | 3 | 3 | 0.243 | 274.21 | 8.69% | 2.592 |
+| 2 | NVDA | 6 | 4 | 0.394 | 141.83 | -8.72% | 13.648 |
+| 3 | SPY | 4 | 3 | 0.268 | 740.23 | 2.98% | 6.739 |
+| 4 | AMZN | 3 | 3 | 0.243 | 274.21 | 8.69% | 2.592 |
+| 5 | MSTR | 10 | 1 | 0.997 | 65.90 | -15.02% | 6.021 |
 | 6 | BTC | 6 | 2 | 0.900 | 21.92 | -16.91% | 0.486 |
 | 7 | QQQ | 4 | 2 | -0.691 | 680.84 | 6.70% | 11.526 |
-| 8 | MRNA | 7 | 1 | -0.963 | 250.86 | 10.33% | 24.057 |
-| 9 | SNDK | 3 | 2 | 0.080 | 87.46 | 12.20% | 5.540 |
-| 10 | OPEN | 6 | 1 | -0.710 | 1.19 | 0.85% | 0.135 |
+| 8 | SNDK | 3 | 2 | 0.080 | 87.46 | 12.20% | 5.540 |
+| 9 | OPEN | 6 | 1 | -0.710 | 1.19 | 0.85% | 0.135 |
+| 10 | GOOGL | 2 | 2 | 0.805 | 292.91 | 4.97% | 8.571 |
 
 ### Aggregate Charts
 
@@ -190,10 +190,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
-#### MSTR
-
-![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
-
 #### SPY
 
 ![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
@@ -201,6 +197,10 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### AMZN
 
 ![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
+
+#### MSTR
+
+![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
 
 #### BTC
 
@@ -210,10 +210,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
-#### MRNA
-
-![MRNA Dashboard](outputs/latest_wsb_analysis/charts/mrna_dashboard.png)
-
 #### SNDK
 
 ![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
@@ -221,4 +217,8 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### OPEN
 
 ![OPEN Dashboard](outputs/latest_wsb_analysis/charts/open_dashboard.png)
+
+#### GOOGL
+
+![GOOGL Dashboard](outputs/latest_wsb_analysis/charts/googl_dashboard.png)
 <!-- AUTO_TOP10_END -->
