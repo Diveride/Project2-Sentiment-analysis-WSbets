@@ -1,4 +1,67 @@
 created_utc,body,clean_body,body_sentiment,body_label
+2026-12-28 00:29:01+00:00,"Would have posted this earlier but this account was too new. 
+
+Bought 300 shares in the summer and sold calls on it. Now I sold and I have put all the money into calls. ",would have posted this earlier but this account was too new bought shares in the summer and sold calls on it now i sold and i have put all the money into calls,0.4215,positive
+2026-12-27 22:30:07+00:00,"[https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html](https://finance.yahoo.com/technology/ai/articles/jensen-huang-nvidia-going-frontier-155126937.html)  
+Full circle ",full circle,0.0,neutral
+2026-12-27 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yv2u47),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-27 19:41:25+00:00,"|Number|Meaning|
+|:-|:-|
+|**59%**|By the time of a typical cross, more than half of the whole fall had already happened. The signal is late.|
+|**14 of 50**|In 14 cases the low was already in. In the other 36, the index still went lower.|
+|**36 of 50**|If you had shorted at the cross and held until the averages crossed back, you'd have lost money 36 times. On the Nasdaq-100 it was 22 of 25.|
+|**−52% vs −86%**|Staying out of the market while blue was under orange cut the worst fall from 86% to 52%.|",number meaning by the time of a typical cross more than half of the whole fall had already happened the signal is late of in cases the low was already in in the other the index still went lower of if you had shorted at the cross and held until the averages crossed back you d have lost money times on the nasdaq it was of vs staying out of the market while blue was under orange cut the worst fall from to,-0.8885,negative
+2026-12-27 18:16:02+00:00,"I am basing my estimate on the following figures:
+
+|Metric|**Reported Figure**|
+|:-|:-|
+|Daily US options contracts, 2026 YTD through November|71.52 million|
+|Growth compared with 2025|17.7%|
+|Total market premiums traded in July 2026|$1.023 trillion|
+|Retail daily premium on Citadel alone, May 2026|$5.8 billion|
+|Retail daily premium on Citadel alone, June 2026|$6.8 billion|
+
+  
+1) Academic Research by **Bradley, Goncalo, Jame & Roseman (September 2026)** estimates: 
+
+|Metric|Findings|
+|:-|:-|
+|Average retail share of option trades|56.6%|
+|Average retail share of dollar volume|28.3%|
+|Retail dollar share; 25th percentile|20%|
+|Retail dollar share; 75th percentile|36%|
+|Increase in retail trades in securities with high prior retail participation|14–24%|
+|Increase in retail dollar volume in securities with high prior retail participation|17–19%|
+
+  
+The study analyzed 387 underlying securities ; stocks, ETFs and indices, between April and August 2026, covering 90 trading days. 
+
+***Estimated total retail options turnover for 2026:***
+
+|Scenario|Retail share|Daily turnover|Annual turnover|
+|:-|:-|:-|:-|
+|**Conservative**|20%|$9.30B|$2.33T|
+|**Central**|29%|$13.49B|$3.37T|
+|**Higher Estimate**|36+%|$16.74B+|$4.19T+|
+
+  
+
+
+Sources: 
+
+1. [OCC November 2026 volume report](https://www.theocc.com/newsroom/views/2026/12-02-november-2026-volume-data)
+2. [OCC Monthly and Weekly Volume Statistics](https://www.theocc.com/market-data/market-data-reports/volume-and-open-interest/monthly-weekly-volume-statistics)
+3. [Citadel Securities; The Return of Momentum and Retail Influence](https://www.citadelsecurities.com/news-and-insights/retail-detail/the-return-of-momentum-and-retail-influence/)
+4. [Citadel Securities; 1H 2026 Market Structure & Flows](https://www.citadelsecurities.com/news-and-insights/global-market-intelligence/1h-2026-market-structure-flows/)
+5. [Options Matrix Pro; July 2026 OCC Premium Dollar Analysis](https://www.optionsmatrixpro.com/insights/july-options-contracts-premium-dollars-three-units-2026)
+6. [Bradley et al. September 2026, Table 1, page 30](https://russelljame.com/PDT%20Sept%202026.pdf) (academic paper)
+
+  
+My conclusion: retail isn't poor, retail is mostly gambling and swinging it. Most are doing it without even studying the options chains, knowing greeks, knowing where the big money is etc.  ",i am basing my estimate on the following figures metric reported figure daily us options contracts ytd through november million growth compared with total market premiums traded in july trillion retail daily premium on citadel alone may billion retail daily premium on citadel alone june billion academic research by bradley goncalo jame roseman september estimates metric findings average retail share of option trades average retail share of dollar volume retail dollar share th percentile retail dollar share th percentile increase in retail trades in securities with high prior retail participation increase in retail dollar volume in securities with high prior retail participation the study analyzed underlying securities stocks etfs and indices between april and august covering trading days estimated total retail options turnover for scenario retail share daily turnover annual turnover conservative b t central b t higher estimate b t sources occ november volume report occ monthly and weekly volume statistics citadel securities the return of momentum and retail influence citadel securities h market structure flows options matrix pro july occ premium dollar analysis bradley et al september table page academic paper my conclusion retail isn t poor retail is mostly gambling and swinging it most are doing it without even studying the options chains knowing greeks knowing where the big money is etc,0.9524,positive
+2026-12-27 11:46:34+00:00,"And that’s counting the people with $0 margin. Looks like a few of you got the call in November.
+
+Source data: [Robinhood monthly metrics](https://investors.robinhood.com/financials/monthly-metrics)",and that s counting the people with margin looks like a few of you got the call in november source data robinhood monthly metrics,0.3612,positive
+2026-12-27 01:34:36+00:00,,nan,0.0,neutral
 2026-12-27 01:02:03+00:00,"Right now, stocks like Xerox, HP, and Kodak are jumping because people are worried AI is making cyberattacks stronger. Companies are starting to print more documents and keep offline copies “just in case” digital systems go down.  
 A similar logic can apply to Western Union.  
 Western Union existed long before digital money transfers. It still has a huge network of physical agent locations around the world where people can send and receive cash in person. Most of its modern competitors (apps, banks, digital wallets) depend entirely on the internet and online banking systems working.  
@@ -10,6 +73,21 @@ This doesn’t mean Western Union will suddenly become a growth stock in normal 
 In short:  
 Xerox and Kodak are rising on the fear that digital records can be hacked.  
 Western Union has a parallel strength — it can still move money when the digital rails go dark.",right now stocks like xerox hp and kodak are jumping because people are worried ai is making cyberattacks stronger companies are starting to print more documents and keep offline copies just in case digital systems go down a similar logic can apply to western union western union existed long before digital money transfers it still has a huge network of physical agent locations around the world where people can send and receive cash in person most of its modern competitors apps banks digital wallets depend entirely on the internet and online banking systems working if there was a serious widespread digital disruption a major cyberattack that takes payment systems offline a long internet outage or banking networks going down people would still need to move money in that situation walking into a western union agent and picking up cash becomes one of the few options that still works that s the key point western union s old school physical network is a form of offline resilience just like paper documents and microfilm are a backup when digital files are at risk cash agents are a backup when digital money transfers stop working this doesn t mean western union will suddenly become a growth stock in normal times the company itself is focused on digital transfers and cutting costs but in a real prolonged digital payments failure that physical network becomes valuable again and most pure digital competitors wouldn t have the same fallback in short xerox and kodak are rising on the fear that digital records can be hacked western union has a parallel strength it can still move money when the digital rails go dark,-0.4497,negative
+2026-12-27 00:45:48+00:00,"This gey ber woke up from hibernation and is going to short every regarded stock in 2027. Save your breath if you want to say the market can stay irrational longer than you can stay solvent. I can also stay more regarded than the market.
+
+Why I'm shorting instead of just buying puts? It's simple. When buying puts, you have to guess when it goes down. If I'm shorting, I can SHORT and HODL and CHILL and not cover till the stock goes 100% from my entry, which is when I get margin called. And also because I blew up like 5 or 6 1k to 5k accounts from gambling options, and it usually drops right after my puts expires so fk that. 
+
+Currently, I'm shorting ANT full port and will only be margin called when ANT goes 100% from my entry. My goal is to make to 100k by EOY shorting every regarded stock like ANT, PLTR, TSLA, etc.
+
+I'm going to make Michael Burry proud.
+
+Here is my DD: Vibes and fk Dario in particular. PT 120 by Jan, under 80 by Feb. 
+
+My goal for 2027 (current profit): $000,000.00 / $100,000.00
+
+Current Positions:
+
+https://preview.redd.it/rg7o5f0e00ai1.png?width=1058&format=png&auto=webp&s=4fdb3a4bb5effbc66be842b7a6b8d5a36fc174b2",this gey ber woke up from hibernation and is going to short every regarded stock in save your breath if you want to say the market can stay irrational longer than you can stay solvent i can also stay more regarded than the market why i m shorting instead of just buying puts it s simple when buying puts you have to guess when it goes down if i m shorting i can short and hodl and chill and not cover till the stock goes from my entry which is when i get margin called and also because i blew up like or k to k accounts from gambling options and it usually drops right after my puts expires so fk that currently i m shorting ant full port and will only be margin called when ant goes from my entry my goal is to make to k by eoy shorting every regarded stock like ant pltr tsla etc i m going to make michael burry proud here is my dd vibes and fk dario in particular pt by jan under by feb my goal for current profit current positions,0.9022,positive
 2026-12-26 18:54:23+00:00,The risk free head ratio,the risk free head ratio,0.296,positive
 2026-12-26 14:37:33+00:00,"anthropic is now worth more than meta. $2.06T vs $1.88T. anthropic made $35B, with a $121B net loss (mostly non-cash, but still \~$4B in the red on operations).
 
@@ -653,24 +731,4 @@ The partnership aims to ease supply-chain bottlenecks and accelerate U.S. missil
 Washington is increasingly recruiting automakers and industrial suppliers to expand domestic weapons manufacturing capacity.
 
 GM expects approximately $700 million in defense revenue in 2026, with double-digit margins, according to CEO Mary Barra.",according to bloomberg general motors will manufacture precision engineered components for rtx s tomahawk cruise missiles expanding the automaker s defense business the partnership aims to ease supply chain bottlenecks and accelerate u s missile production as the pentagon works to replenish military stockpiles following extensive use in the iran war washington is increasingly recruiting automakers and industrial suppliers to expand domestic weapons manufacturing capacity gm expects approximately million in defense revenue in with double digit margins according to ceo mary barra,-0.25,negative
-2026-12-18 11:05:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ynsxeb),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-18 08:08:59+00:00,"No confidential info, just thinking about scenarios.
-
-Allegedly OpenAI has less revenues than ANT, and most probably similar opex/ capex. They will not want to go public at a lower valuation than their main competitor, but they need new capital soon.
-
-Lot of focus on Apple-specific apps/ products/ integrations (dot in Apple car or Apple Watch, skydive in Apple laptops).
-
-Apple as the only big tech company lagging behind on AI development, with no clear vision/ direction nor killer app in sight. This could be the last (and only) possibility to enter the game at a reasonable price.
-
-Or they’ll just wait for someone to go down to buy them for scraps I don’t know.",no confidential info just thinking about scenarios allegedly openai has less revenues than ant and most probably similar opex capex they will not want to go public at a lower valuation than their main competitor but they need new capital soon lot of focus on apple specific apps products integrations dot in apple car or apple watch skydive in apple laptops apple as the only big tech company lagging behind on ai development with no clear vision direction nor killer app in sight this could be the last and only possibility to enter the game at a reasonable price or they ll just wait for someone to go down to buy them for scraps i don t know,0.5862,positive
 2026-12-18 02:59:07+00:00,,nan,0.0,neutral
-2026-12-17 23:13:56+00:00,,nan,0.0,neutral
-2026-12-17 22:54:52+00:00,"Context: 34 yo drunken doorman (14 months sober today- but permanently regarded) who really wants to get the love of his life back but is trying to Let Go and Let God one day at a time 
-
-Hoping this is just the beginning of the WOLF 🐺 wave 
-
-Will probably get slaughtered ",context yo drunken doorman months sober today but permanently regarded who really wants to get the love of his life back but is trying to let go and let god one day at a time hoping this is just the beginning of the wolf wave will probably get slaughtered,0.9209,positive
-2026-12-17 22:02:21+00:00,Compass Pathways is days away from an FDA decision. NDA submitted on November 9th. Rolling Review AND CNPV granted. ,compass pathways is days away from an fda decision nda submitted on november th rolling review and cnpv granted,0.25,positive
-2026-12-17 21:18:50+00:00,,nan,0.0,neutral
-2026-12-17 21:10:43+00:00,,nan,0.0,neutral
-2026-12-17 16:09:43+00:00,,nan,0.0,neutral
