@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-28T02:11:12.647364+00:00`
+- Generated at (UTC): `2026-12-29T04:15:19.496985+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | ANT | 16 | 10 | 0.317 | 157.05 | 91.73% | n/a |
-| 2 | NVDA | 6 | 4 | 0.394 | 141.83 | -8.72% | 13.648 |
-| 3 | SPY | 6 | 4 | -0.034 | 740.23 | 2.98% | 6.739 |
-| 4 | MSTR | 11 | 2 | 0.709 | 65.90 | -15.02% | 6.021 |
-| 5 | AMZN | 3 | 3 | 0.243 | 274.21 | 8.69% | 2.592 |
-| 6 | PLTR | 3 | 3 | 0.728 | 208.16 | 29.15% | 2.442 |
-| 7 | BTC | 6 | 2 | 0.900 | 21.92 | -16.91% | 0.486 |
-| 8 | QQQ | 4 | 2 | -0.691 | 680.84 | 6.70% | 11.526 |
-| 9 | SNDK | 3 | 2 | 0.080 | 87.46 | 12.20% | 5.540 |
-| 10 | OPEN | 6 | 1 | -0.710 | 1.19 | 0.85% | 0.135 |
+| 1 | ANT | 14 | 9 | 0.184 | 154.16 | 86.21% | n/a |
+| 2 | SPY | 7 | 5 | 0.134 | 738.58 | 3.05% | 7.381 |
+| 3 | MSTR | 11 | 2 | 0.709 | 63.60 | -20.46% | 5.854 |
+| 4 | AMZN | 3 | 3 | 0.243 | 274.04 | 12.11% | 2.522 |
+| 5 | NVDA | 3 | 3 | 0.724 | 141.85 | -4.99% | 15.930 |
+| 6 | PLTR | 3 | 3 | 0.728 | 206.82 | 26.43% | 2.235 |
+| 7 | BTC | 6 | 2 | 0.900 | 21.50 | -19.14% | 0.464 |
+| 8 | QQQ | 3 | 2 | 0.009 | 678.67 | 7.06% | 11.553 |
+| 9 | GOOGL | 2 | 2 | 0.805 | 290.16 | 6.25% | 8.594 |
+| 10 | ASTS | 2 | 2 | 0.188 | 26.50 | 1.84% | 5.853 |
 
 ### Aggregate Charts
 
@@ -186,10 +186,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
-#### NVDA
-
-![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
-
 #### SPY
 
 ![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
@@ -201,6 +197,10 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### AMZN
 
 ![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
+
+#### NVDA
+
+![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
 
 #### PLTR
 
@@ -214,11 +214,11 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
 
-#### SNDK
+#### GOOGL
 
-![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
+![GOOGL Dashboard](outputs/latest_wsb_analysis/charts/googl_dashboard.png)
 
-#### OPEN
+#### ASTS
 
-![OPEN Dashboard](outputs/latest_wsb_analysis/charts/open_dashboard.png)
+![ASTS Dashboard](outputs/latest_wsb_analysis/charts/asts_dashboard.png)
 <!-- AUTO_TOP10_END -->
