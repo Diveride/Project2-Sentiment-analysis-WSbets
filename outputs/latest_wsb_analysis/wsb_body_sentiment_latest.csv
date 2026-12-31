@@ -1,24 +1,46 @@
 created_utc,body,clean_body,body_sentiment,body_label
+2026-12-31 00:46:55+00:00,Link to the article: [https://sherwood.news/tech/the-ai-revenue-race-heats-up-openai-expecting-usd12-7-billion-this-year/](https://sherwood.news/tech/the-ai-revenue-race-heats-up-openai-expecting-usd12-7-billion-this-year/) ,link to the article,0.0,neutral
+2026-12-30 21:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yxla7m),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-30 20:55:21+00:00,Happy new years!,happy new years,0.5719,positive
+2026-12-30 20:03:57+00:00,,nan,0.0,neutral
+2026-12-30 17:57:02+00:00,"Been trading 0DTE SPY options for the last two weeks purely on vibes. The hopium from these lotto options printing got to me. All green days till now. Got to +$8k all time, then lost it all plus an additional $10k in 3 hours. Quintupling down on OTM puts right before the price jumps is truly a strategy of all time. Almost made it back too...
+
+Dumped the last $15k into VOO and deleted Robinhood. It's been fun WSB!",been trading dte spy options for the last two weeks purely on vibes the hopium from these lotto options printing got to me all green days till now got to k all time then lost it all plus an additional k in hours quintupling down on otm puts right before the price jumps is truly a strategy of all time almost made it back too dumped the last k into voo and deleted robinhood it s been fun wsb,0.296,positive
+2026-12-30 17:01:49+00:00,"Anyone else short on this stock? I know short interest is super low, but here's my bear case point by point.
+
+1. Trading @ 117X forward earnings...
+2. Serial roll-ups -- Just in 2026, PANW acquired a dozen other companies, and they're not a mature SaaS themselves. This says something both about leadership's expectation of performance and it potentially increases risk. Since it's so aggressive on an up year, it says they're not expecting their headline/core revenue growth to catch up to the valuation multiples, and they're scrambling to acquire whatever they can. This is a risky strategy...
+3. They may be a bit of an AI wrapper - they have their own proprietary AI but their dependency on Anthropic and OpenAI frontier models means they can't necessarily control costs effectively (it's not up to them what they pay to rent these models), and it also exposes the business to a lot of risk! If their main compute power comes from someone else's LLM, that gives those AI labs massive pricing power and puts PANW's moat at risk if other cybersecurity startups build similar partnerships or worse if these labs themselves start offering direct security tools.
+4. Super low GAAP operating margin and profit - they're struggling to keep expenses down. This works into the above point, which is that they're exponsed to competition, and that competition needs to only do a little bit better to win the customer on price. If someone can offer a similar set of solutions but manages their expenses better (which they can since they won't have so many acquisitions and debts) then they immediately lose market share or margin (they'll have to compete on price).
+
+What's the bull argument against this? I heard someone say you basically can't overvalue cyber stocks because we need so much more of their solutions, but that says nothing about one individual company with so much risk exposure, and priced for perfect performance in a fantasy scenario where nobody else can compete.",anyone else short on this stock i know short interest is super low but here s my bear case point by point trading x forward earnings serial roll ups just in panw acquired a dozen other companies and they re not a mature saas themselves this says something both about leadership s expectation of performance and it potentially increases risk since it s so aggressive on an up year it says they re not expecting their headline core revenue growth to catch up to the valuation multiples and they re scrambling to acquire whatever they can this is a risky strategy they may be a bit of an ai wrapper they have their own proprietary ai but their dependency on anthropic and openai frontier models means they can t necessarily control costs effectively it s not up to them what they pay to rent these models and it also exposes the business to a lot of risk if their main compute power comes from someone else s llm that gives those ai labs massive pricing power and puts panw s moat at risk if other cybersecurity startups build similar partnerships or worse if these labs themselves start offering direct security tools super low gaap operating margin and profit they re struggling to keep expenses down this works into the above point which is that they re exponsed to competition and that competition needs to only do a little bit better to win the customer on price if someone can offer a similar set of solutions but manages their expenses better which they can since they won t have so many acquisitions and debts then they immediately lose market share or margin they ll have to compete on price what s the bull argument against this i heard someone say you basically can t overvalue cyber stocks because we need so much more of their solutions but that says nothing about one individual company with so much risk exposure and priced for perfect performance in a fantasy scenario where nobody else can compete,0.9545,positive
+2026-12-30 15:45:34+00:00,"\~ The question, Raymond, was ""What did you want to be?"" \~",the question raymond was what did you want to be,0.0772,positive
+2026-12-30 15:34:14+00:00,,nan,0.0,neutral
+2026-12-30 15:03:47+00:00,"Over the past 12 months, Apple made $94 BILLION less in profit than NVIDIA btw. Yet it's worth $1.59 TRILLION more.",over the past months apple made billion less in profit than nvidia btw yet it s worth trillion more,0.5456,positive
+2026-12-30 13:28:48+00:00,"I do research at a small asset manager, and my team has been arguing whether to trim our AI positions. Anthropic's valuation is back and around $2.1 trillion as of December 28. Valuing it feels different from few months ago.
+
+Google released Gemini Helium on December 18, claiming 20%–30% cost reduction on certain coding tasks. Anthropic followed with Opus 5.6 and Sonnet 5.6, clearly more capable, and list prices per token didn't go up. No headline price cuts, but getting the same output still costs less and less.
+
+Ramp's November report showed the average effective price per million tokens dropped 21% over the prior month. Token volume was still outpacing spend. But in Ramp's December data shows enterprise spend on Anthropic rose 5.5% month over month in November. All AI model providers it was up just 0.6%, and OpenAI spend fell 6.2%. Per seat AI spend is dropping across company sizes, and the data still doesn't show autonomous agents driving the 24/7, large scale automation many expected. Most usage stays in regular business hours.
+
+That's what we're stuck on. Cheaper tokens make previously uneconomical agent workloads viable, and that drives volume. But can that volume offset falling prices?
+
+So I built a simple model. I plugged in Ramp's effective price per million tokens, its spend and volume shifts, and reported run rates. Then I used anvita mate line up the numbers and solve how much volume growth is needed to sustain 30% revenue growth under different annual price drop scenarios. I also cross checked against Ramp's historical unit price and spend growth to see whether spend catches up after price cuts.The math says if prices fall 40% a year and volume grows 50%, revenue drops about 10%. To hit 30% revenue growth, volume has to grow around 117%. It's a simplified model and leaves out subscription revenue. If actual enterprise demand for Anthropic accelerating faster, the conclusion may not hold.
+
+Curious what everyone looks at, token volume, enterprise spend, or agent workload growth? Are we underestimating how much demand could grow?",i do research at a small asset manager and my team has been arguing whether to trim our ai positions anthropic s valuation is back and around trillion as of december valuing it feels different from few months ago google released gemini helium on december claiming cost reduction on certain coding tasks anthropic followed with opus and sonnet clearly more capable and list prices per token didn t go up no headline price cuts but getting the same output still costs less and less ramp s november report showed the average effective price per million tokens dropped over the prior month token volume was still outpacing spend but in ramp s december data shows enterprise spend on anthropic rose month over month in november all ai model providers it was up just and openai spend fell per seat ai spend is dropping across company sizes and the data still doesn t show autonomous agents driving the large scale automation many expected most usage stays in regular business hours that s what we re stuck on cheaper tokens make previously uneconomical agent workloads viable and that drives volume but can that volume offset falling prices so i built a simple model i plugged in ramp s effective price per million tokens its spend and volume shifts and reported run rates then i used anvita mate line up the numbers and solve how much volume growth is needed to sustain revenue growth under different annual price drop scenarios i also cross checked against ramp s historical unit price and spend growth to see whether spend catches up after price cuts the math says if prices fall a year and volume grows revenue drops about to hit revenue growth volume has to grow around it s a simplified model and leaves out subscription revenue if actual enterprise demand for anthropic accelerating faster the conclusion may not hold curious what everyone looks at token volume enterprise spend or agent workload growth are we underestimating how much demand could grow,0.9539,positive
+2026-12-30 11:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yx7hqq),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
+2026-12-30 06:30:11+00:00,,nan,0.0,neutral
+2026-12-30 03:22:50+00:00,,nan,0.0,neutral
+2026-12-30 03:07:16+00:00,"Rolled this mf so many times I basically became a professional rolling ball. I declare defeat to this piece of trash!!! If it crashes tomorrow,  y'all fkin welcome 🤌I took one for the team.
+
+And btw the actual loss is WAY worse when you factor in 3 years of rolling loss in these same position 💀 with over -120,000 LOSSSAAAAAAFKKKKKKAAAA
+
+3 years of getting absolutely penetrated by a SCAM and I feel like 80yrs older
+
+Lesson of the day: A short sqzzzzzz can remain irrational longer than you can remain solvent. Apparently for 3 fucking years🤡",rolled this mf so many times i basically became a professional rolling ball i declare defeat to this piece of trash if it crashes tomorrow y all fkin welcome i took one for the team and btw the actual loss is way worse when you factor in years of rolling loss in these same position with over losssaaaaaafkkkkkkaaaa years of getting absolutely penetrated by a scam and i feel like yrs older lesson of the day a short sqzzzzzz can remain irrational longer than you can remain solvent apparently for fucking years,-0.8901,negative
 2026-12-30 01:43:48+00:00,"Well, regards, I tried a YOLO and $ROPE is in order now.
 
 I kept catching the falling knife. ",well regards i tried a yolo and rope is in order now i kept catching the falling knife,0.3818,positive
-2026-12-30 01:23:40+00:00,"We have all had our minds blown by LLMs over the last couple of years. At first they were just a fun little party trick. Wow, a robot that talks! Oh geez, it made a silly little video! Isn’t that cute??
-
-Well the last 6 months have proved all the doubters wrong. It’s become clear that if you throw enough compute and 150 IQ nerds at them, LLMs are capable of downright incredible feats. 
-
-Anthropic’s Claude (pretty much universally recognized as the most competent LLM right now) is going to take all of our jobs, solve all the math, hack all of our computers, and… then what? Skynet? Word Peace? World War?
-
-Idk, but it’s bullish for Anthropic, right?
-
-Not so fast. The eggheads over there were so busy replacing you that they fucked up big time and ended up replacing themselves. Anthropic openly admits that 90% of the work they do to improve their agents is done by the agents themselves. Why do you think they added all those restrictions to prevent users from doing AI research with their models? They managed to drain their own IP moat, and the castle is now a sitting duck. So they raised the drawbridge in a last ditch attempt to hold on to their competitive advantage.
-
-Even their own estimates claim they are at most 3 months ahead of their competitors. OpenAI is hot on their heels, Google is breathing down their neck, and now Nvidia (who announced their LLM ambitions like, yesterday) is already smoking Fable on the benchmarks?? 
-
-At some point, model capability hits a constraint. The most likely suspect is compute, but it could also be money, energy, or even a characteristic flaw in the models themselves. 
-
-And the second that happens, ANT’s advantage is gone. The competition catches up within months. Even the free Chinese models won’t be more than a year behind. The playing field is leveled and everyone realizes that intelligence is now cheap. After all, it’s just software. And it’s software that builds itself, literally cannibalizing it’s own value. You couldn’t dream up a worse product to tie your company to if you tried. 
-
-I asked fable. It said ANT to $40 in a year. And I’m pretty sure it knows everything so…",we have all had our minds blown by llms over the last couple of years at first they were just a fun little party trick wow a robot that talks oh geez it made a silly little video isn t that cute well the last months have proved all the doubters wrong it s become clear that if you throw enough compute and iq nerds at them llms are capable of downright incredible feats anthropic s claude pretty much universally recognized as the most competent llm right now is going to take all of our jobs solve all the math hack all of our computers and then what skynet word peace world war idk but it s bullish for anthropic right not so fast the eggheads over there were so busy replacing you that they fucked up big time and ended up replacing themselves anthropic openly admits that of the work they do to improve their agents is done by the agents themselves why do you think they added all those restrictions to prevent users from doing ai research with their models they managed to drain their own ip moat and the castle is now a sitting duck so they raised the drawbridge in a last ditch attempt to hold on to their competitive advantage even their own estimates claim they are at most months ahead of their competitors openai is hot on their heels google is breathing down their neck and now nvidia who announced their llm ambitions like yesterday is already smoking fable on the benchmarks at some point model capability hits a constraint the most likely suspect is compute but it could also be money energy or even a characteristic flaw in the models themselves and the second that happens ant s advantage is gone the competition catches up within months even the free chinese models won t be more than a year behind the playing field is leveled and everyone realizes that intelligence is now cheap after all it s just software and it s software that builds itself literally cannibalizing it s own value you couldn t dream up a worse product to tie your company to if you tried i asked fable it said ant to in a year and i m pretty sure it knows everything so,0.9915,positive
 2026-12-30 01:20:32+00:00,,nan,0.0,neutral
 2026-12-30 00:01:41+00:00,Some nice DD by the president https://www.trumpstruth.org/statuses/44118,some nice dd by the president,0.4215,positive
 2026-12-29 23:58:28+00:00,,nan,0.0,neutral
@@ -187,9 +209,6 @@ Current Positions:
 
 https://preview.redd.it/rg7o5f0e00ai1.png?width=1058&format=png&auto=webp&s=4fdb3a4bb5effbc66be842b7a6b8d5a36fc174b2",this gey ber woke up from hibernation and is going to short every regarded stock in save your breath if you want to say the market can stay irrational longer than you can stay solvent i can also stay more regarded than the market why i m shorting instead of just buying puts it s simple when buying puts you have to guess when it goes down if i m shorting i can short and hodl and chill and not cover till the stock goes from my entry which is when i get margin called and also because i blew up like or k to k accounts from gambling options and it usually drops right after my puts expires so fk that currently i m shorting ant full port and will only be margin called when ant goes from my entry my goal is to make to k by eoy shorting every regarded stock like ant pltr tsla etc i m going to make michael burry proud here is my dd vibes and fk dario in particular pt by jan under by feb my goal for current profit current positions,0.9022,positive
 2026-12-26 18:54:23+00:00,The risk free head ratio,the risk free head ratio,0.296,positive
-2026-12-26 14:37:33+00:00,"anthropic is now worth more than meta. $2.06T vs $1.88T. anthropic made $35B, with a $121B net loss (mostly non-cash, but still \~$4B in the red on operations).
-
-is this the peak AI bubble or something else?",anthropic is now worth more than meta t vs t anthropic made b with a b net loss mostly non cash but still b in the red on operations is this the peak ai bubble or something else,-0.0516,negative
 2026-12-26 01:37:37+00:00,,nan,0.0,neutral
 2026-12-25 21:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1ytjq7w),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
 2026-12-25 18:28:17+00:00,Transferred my Roth IRA from Fidelity to Schwab end of April this year because Fidelity mobile interface sucks. I couldn't scroll to a different expiration date or strike price on my tiny phone with Fidelity.,transferred my roth ira from fidelity to schwab end of april this year because fidelity mobile interface sucks i couldn t scroll to a different expiration date or strike price on my tiny phone with fidelity,-0.4588,negative
@@ -469,180 +488,5 @@ Yesterday's $6k gain on 35% was, in retrospect, rather pathetic. So I decided to
 2026-12-22 13:00:11+00:00,,nan,0.0,neutral
 2026-12-22 11:00:37+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yqxm7d),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
 2026-12-22 08:48:19+00:00,,nan,0.0,neutral
-2026-12-22 07:09:41+00:00,"The more I think about this, I really struggle to see how Anthropic could go up, unless they genuinely solve cancer or some other black swan.
-
-Even with today's drop, so much of the positive sentiment has been priced in, and not enough of the negative sentiment.
-
-There's such a long list of reasons the share price should retreat from these 145ish levels:  
-  
-\- Dario is chopped asf
-
-\- Frontier model is a race to 0, shoutout free market competition and open source. shoutout google and sam altman and china maybe
-
-\- Speaking of open source, we saw that with the Jensen hearings, Anthropic and Jensen are GENUINELY ops to one another, so now in my mind, Jensen and ANT are now *inversely* correlated.
-
-\- And I'm bullish Jensen. I mean did yall see him say ""I'm all in""? tuff asf
-
-\- he also mogs dario. holy chopped bro
-
-\- And then there's the lock up expiring happening in the next 7 weeks or so.
-
-\- And then there's ANT's financial's which we all know have crazy stretched growth multiples, which means their growth story is super fragile. They also have a TON of debt, which makes them super sensitive to rate hikes.
-
-
-
-so guess who bought $13,000+ of ANT puts today ON MARGIN?
-
-...
-
-your boy did.
-
-After half of my net worth in the past two months (down 120k bc I bought the dip too early with options), I'm going to make some of it back by shorting this duckass company.
-
-i will TP gradually, starting w my june puts",the more i think about this i really struggle to see how anthropic could go up unless they genuinely solve cancer or some other black swan even with today s drop so much of the positive sentiment has been priced in and not enough of the negative sentiment there s such a long list of reasons the share price should retreat from these ish levels dario is chopped asf frontier model is a race to shoutout free market competition and open source shoutout google and sam altman and china maybe speaking of open source we saw that with the jensen hearings anthropic and jensen are genuinely ops to one another so now in my mind jensen and ant are now inversely correlated and i m bullish jensen i mean did yall see him say i m all in tuff asf he also mogs dario holy chopped bro and then there s the lock up expiring happening in the next weeks or so and then there s ant s financial s which we all know have crazy stretched growth multiples which means their growth story is super fragile they also have a ton of debt which makes them super sensitive to rate hikes so guess who bought of ant puts today on margin your boy did after half of my net worth in the past two months down k bc i bought the dip too early with options i m going to make some of it back by shorting this duckass company i will tp gradually starting w my june puts,0.8363,positive
-2026-12-22 03:14:29+00:00,"I’ve been following BB’s recent run and haven’t seen much discussion around this.
-
-Everyone seems to be attributing the rally to QNX, physical AI and earnings, but BB was already up 52% in the month leading up to earnings.
-
-On December 3rd, warnings around encryption vulnerabilities sent BTC down nearly 14%. Fast forward to governments around the world are telling people to prepare for widespread digital disruptions, at the same time BlackBerry announces validation of its post-quantum encryption.
-
-I’m curious how much of BB’s recent performance is being driven by the very same concerns that saw BTC tank.
-
-Given BlackBerry’s existing relationships with governments and militaries around the world, wouldn’t they stand to benefit substantially from an accelerated transition to post-quantum security?
-
-Am I reaching here? Particularly interested in hearing from anyone who works in cybersecurity.
-
-",i ve been following bb s recent run and haven t seen much discussion around this everyone seems to be attributing the rally to qnx physical ai and earnings but bb was already up in the month leading up to earnings on december rd warnings around encryption vulnerabilities sent btc down nearly fast forward to governments around the world are telling people to prepare for widespread digital disruptions at the same time blackberry announces validation of its post quantum encryption i m curious how much of bb s recent performance is being driven by the very same concerns that saw btc tank given blackberry s existing relationships with governments and militaries around the world wouldn t they stand to benefit substantially from an accelerated transition to post quantum security am i reaching here particularly interested in hearing from anyone who works in cybersecurity,0.8569,positive
 2026-12-21 21:52:38+00:00,This market's gonna be the end of me ,this market s gonna be the end of me,0.0,neutral
-2026-12-21 21:22:48+00:00,,nan,0.0,neutral
-2026-12-21 21:14:17+00:00,"Down 10k this morning, now I'm up $400...
-
-I clenched my cheeks throughout the day.",down k this morning now i m up i clenched my cheeks throughout the day,0.0,neutral
-2026-12-21 21:00:38+00:00,This post contains content not supported on old Reddit. [Click here to view the full post](https://sh.reddit.com/r/wallstreetbets/comments/1yqhtjx),this post contains content not supported on old reddit click here to view the full post,-0.2411,negative
-2026-12-21 17:34:47+00:00,,nan,0.0,neutral
-2026-12-21 17:07:29+00:00,"Made like 80k from Fridays post. Closed positions around 138 today. 
-
-Reopened this at like 141 after the mini bounce just now.
-
-I hate this company. They have no moat. They fear monger with their headlines. Like bro. It’s just code not some sci fi movie.
-
-They are also against open source models which is censorship and they want a monopoly in this space.
-
-I also hate Dario’s smile. 
-
-PT is 120 to exit these. ",made like k from fridays post closed positions around today reopened this at like after the mini bounce just now i hate this company they have no moat they fear monger with their headlines like bro it s just code not some sci fi movie they are also against open source models which is censorship and they want a monopoly in this space i also hate dario s smile pt is to exit these,-0.5423,negative
 2026-12-21 17:03:34+00:00,,nan,0.0,neutral
-2026-12-21 16:28:24+00:00,"I have been reviewing Strategy’s historical SEC filings, management guidance, capital allocation decisions and Michael Saylor’s personal financial incentives.  
-The more I investigate, the more I question whether Strategy’s primary objective is maximizing shareholder value or supporting Bitcoin at the expense of common shareholders.  
-**1. Today’s SEC Filing Is Ridiculous**  
-Between December 14 and December 20, Strategy:  
-Issued 10,933,462 MSTR shares.  
-Raised $629.5 million through common stock dilution.  
-Spent $328.3 million repurchasing STRC.  
-Spent $68.3 million purchasing 1,500 BTC.  
-Allocated $232.9 million to cash.  
-Repurchased ZERO common shares.  
-The average net issuance price was approximately $57.58.  
-Only 10.8% of the money raised from common shareholders actually went toward accumulating Bitcoin.  
-Meanwhile, management’s $1 billion common stock repurchase authorization remains completely untouched.  
-**2. The Current Financial Situation**  
-According to Strategy’s latest filing and dashboard:  
-Bitcoin holdings: 855,000 BTC  
-Aggregate acquisition cost: $64.42 billion  
-Current BTC holdings value: $43.20 billion  
-Unrealized Bitcoin losses: approximately $21.22 billion  
-Average BTC acquisition price: $75,340  
-Debt: $6.71 billion  
-Preferred equity: $11.24 billion  
-Annual interest and dividend obligations: $1.26 billion  
-USD reserve: $3.66 billion  
-Additional USD cash: $1.08 billion  
-Reported mNAV: approximately 1.05x  
-MSTR one-year return: -62.6%  
-The company has nearly $18 billion in debt and preferred securities senior to common shareholders.  
-Yet management continues issuing common equity as its historical premium has virtually disappeared.  
-**3. Michael Saylor’s Massive Potential Conflict of Interest**  
-In October 2020, Michael Saylor disclosed that he personally owned 17,732 Bitcoin, acquired at an average price of $9,882.  
-According to Saylor himself, MicroStrategy was aware of his personal Bitcoin holdings before making its corporate investment decision.  
-Assuming he still owns those holdings:  
-Original personal investment: $175.2 million  
-Current estimated value: $895.8 million  
-Unrealized personal profit: $720.6 million  
-For every $1,000 increase in Bitcoin’s price, Saylor’s personal Bitcoin holdings appreciate by $17.7 million.  
-For every $10,000 increase, he gains $177.3 million.  
-Now consider the implications.  
-Saylor has access to billions of dollars in corporate financing that can be deployed into the same asset in which he has historically held an enormous personal financial interest.  
-He can continue directing corporate capital toward Bitcoin while existing MSTR shareholders absorb the dilution and financing risks.  
-When MSTR trades at a substantial premium, this can benefit both parties.  
-But when that premium disappears, their interests can diverge.  
-Saylor’s personal Bitcoin holdings do not get diluted when Strategy issues another 11 million shares.  
-Yours do.  
-His personal Bitcoin holdings do not have preferred dividend obligations.  
-Your MSTR investment is exposed to them.  
-His personal Bitcoin holdings do not have billions in senior corporate claims.  
-Your MSTR investment does.  
-The potential conflict is obvious: Saylor may benefit personally from corporate Bitcoin accumulation even when the marginal acquisition is economically unfavorable to common shareholders.  
-As of June 2026, Saylor also controlled approximately 35.8% of Strategy’s voting power and chaired its two-member Investments Committee.  
-Where is the independent oversight?  
-**4. Management Abandoned Its Own Capital Discipline**  
-On July 31, 2025, Strategy announced that it would generally refrain from issuing common equity below 2.5x mNAV, except to fund interest and preferred dividends.  
-Just 18 days later, management expanded those exceptions to allow issuance whenever it deemed it advantageous.  
-Management also indicated that it would consider repurchasing common shares below 1x mNAV.  
-In November 2026, BitcoinTreasuries recorded EV mNAV readings of:  
-November 18: 0.99x  
-November 22: 0.92x  
-November 30: 0.95x  
-Strategy’s own November investor presentation acknowledged a 0.95x multiple under its revised methodology.  
-Despite this, management continued issuing common equity.  
-Why wasn’t management aggressively repurchasing its own discounted shares?  
-Why was accumulating additional Bitcoin and repurchasing preferred securities prioritized instead?  
-If the objective is maximizing value per common share, these decisions deserve a much better explanation.  
-**5. Common Shareholders Are Funding the Preferred Shareholders**  
-Through September 2026, Strategy generated:  
-$14.3 million in operating cash flow.  
-$1.05 billion in preferred dividend payments.  
-That’s approximately 73 times its operating cash flow.  
-Bitcoin produces no native cash flow.  
-Between November 16 and December 20, Strategy spent approximately $1.37 billion repurchasing STRC.  
-Of that amount, approximately $1.08 billion was funded directly through common equity issuance.  
-Meanwhile, not a single dollar of the $1 billion common stock repurchase authorization has been utilized.  
-Repurchasing preferred shares at a discount can reduce future obligations and potentially benefit common shareholders. But that doesn’t automatically justify the price or scale of common equity dilution used to finance those repurchases.  
-**6. Saylor’s History Deserves Attention**  
-**2000:** Saylor settled SEC accounting fraud allegations, agreeing to disgorge $8.28 million and pay a $350,000 penalty without admitting or denying the allegations.  
-**2013:** Saylor publicly predicted Bitcoin’s days were numbered.  
-**2020:** Saylor disclosed his enormous personal Bitcoin position after MicroStrategy began accumulating Bitcoin.  
-**2024:** Saylor generated approximately $400 million through prearranged, option-related MSTR stock sales.  
-**2024:** Saylor and MicroStrategy agreed to a $40 million settlement of a D.C. tax fraud lawsuit without admitting wrongdoing.  
-**2025:** Management relaxed its common equity issuance restrictions just 18 days after announcing them.  
-**2026:** Strategy continued diluting common shareholders as its historical premium deteriorated.  
-None of these events individually establishes current fraud. Collectively, however, they warrant serious scrutiny of management’s incentives, governance and capital allocation decisions.  
-**7. The Questions Regulators Should Be Asking**  
-What are Saylor’s current personal and affiliated Bitcoin holdings?  
-Has an independent committee evaluated the potential conflicts associated with those holdings?  
-Has management quantified the potential personal financial benefits Saylor receives from corporate Bitcoin accumulation?  
-Why has Strategy continued issuing common equity during periods of discounted valuations?  
-Why has management prioritized Bitcoin accumulation and preferred repurchases over common stock repurchases?  
-Can management demonstrate that these transactions maximize residual value per common share?  
-**Conclusion**  
-Strategy’s original business model depended on selling common shares at a substantial premium and using the proceeds to accumulate Bitcoin.  
-That premium has largely disappeared.  
-The dilution hasn’t.  
-The preferred dividend obligations haven’t.  
-And the potential conflict between Michael Saylor’s personal Bitcoin exposure and his fiduciary responsibilities to common shareholders remains.  
-A Bitcoin recovery could improve Strategy’s financial position substantially, and Saylor’s own MSTR ownership also aligns some of his interests with shareholders.  
-Nevertheless, investors deserve evidence that corporate capital is being deployed in their best interests rather than primarily to advance Bitcoin accumulation.  
-**The fundamental question is whether MSTR exists to create wealth for its shareholders or whether its shareholders have become a financing mechanism for Michael Saylor’s Bitcoin ambitions.**  
-I believe that question warrants an independent investigation.  
-**TL;DR:** Saylor historically disclosed nearly 18,000 personally owned Bitcoin. Strategy just diluted shareholders by another 11 million shares in one week while carrying nearly $18 billion in debt and preferred securities. His personal Bitcoin exposure creates a potential conflict when corporate Bitcoin accumulation no longer necessarily benefits common shareholders.  
-**Sources:**  
-December 21, 2026 SEC filing:  
-https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm  
-Strategy financial dashboard:  
-https://www.strategy.com/  
-Strategy’s revised metric definitions:  
-https://www.strategy.com/notes  
-Additional historical sources: FY2025 Form 10-K, Q2 and Q3 2026 Forms 10-Q, November and December 2026 Forms 8-K, historical investor presentations and SEC enforcement records.  
-**Position disclosure:**  250 $50p 12/31 exp at $.76 avg",i have been reviewing strategy s historical sec filings management guidance capital allocation decisions and michael saylor s personal financial incentives the more i investigate the more i question whether strategy s primary objective is maximizing shareholder value or supporting bitcoin at the expense of common shareholders today s sec filing is ridiculous between december and december strategy issued mstr shares raised million through common stock dilution spent million repurchasing strc spent million purchasing btc allocated million to cash repurchased zero common shares the average net issuance price was approximately only of the money raised from common shareholders actually went toward accumulating bitcoin meanwhile management s billion common stock repurchase authorization remains completely untouched the current financial situation according to strategy s latest filing and dashboard bitcoin holdings btc aggregate acquisition cost billion current btc holdings value billion unrealized bitcoin losses approximately billion average btc acquisition price debt billion preferred equity billion annual interest and dividend obligations billion usd reserve billion additional usd cash billion reported mnav approximately x mstr one year return the company has nearly billion in debt and preferred securities senior to common shareholders yet management continues issuing common equity as its historical premium has virtually disappeared michael saylor s massive potential conflict of interest in october michael saylor disclosed that he personally owned bitcoin acquired at an average price of according to saylor himself microstrategy was aware of his personal bitcoin holdings before making its corporate investment decision assuming he still owns those holdings original personal investment million current estimated value million unrealized personal profit million for every increase in bitcoin s price saylor s personal bitcoin holdings appreciate by million for every increase he gains million now consider the implications saylor has access to billions of dollars in corporate financing that can be deployed into the same asset in which he has historically held an enormous personal financial interest he can continue directing corporate capital toward bitcoin while existing mstr shareholders absorb the dilution and financing risks when mstr trades at a substantial premium this can benefit both parties but when that premium disappears their interests can diverge saylor s personal bitcoin holdings do not get diluted when strategy issues another million shares yours do his personal bitcoin holdings do not have preferred dividend obligations your mstr investment is exposed to them his personal bitcoin holdings do not have billions in senior corporate claims your mstr investment does the potential conflict is obvious saylor may benefit personally from corporate bitcoin accumulation even when the marginal acquisition is economically unfavorable to common shareholders as of june saylor also controlled approximately of strategy s voting power and chaired its two member investments committee where is the independent oversight management abandoned its own capital discipline on july strategy announced that it would generally refrain from issuing common equity below x mnav except to fund interest and preferred dividends just days later management expanded those exceptions to allow issuance whenever it deemed it advantageous management also indicated that it would consider repurchasing common shares below x mnav in november bitcointreasuries recorded ev mnav readings of november x november x november x strategy s own november investor presentation acknowledged a x multiple under its revised methodology despite this management continued issuing common equity why wasn t management aggressively repurchasing its own discounted shares why was accumulating additional bitcoin and repurchasing preferred securities prioritized instead if the objective is maximizing value per common share these decisions deserve a much better explanation common shareholders are funding the preferred shareholders through september strategy generated million in operating cash flow billion in preferred dividend payments that s approximately times its operating cash flow bitcoin produces no native cash flow between november and december strategy spent approximately billion repurchasing strc of that amount approximately billion was funded directly through common equity issuance meanwhile not a single dollar of the billion common stock repurchase authorization has been utilized repurchasing preferred shares at a discount can reduce future obligations and potentially benefit common shareholders but that doesn t automatically justify the price or scale of common equity dilution used to finance those repurchases saylor s history deserves attention saylor settled sec accounting fraud allegations agreeing to disgorge million and pay a penalty without admitting or denying the allegations saylor publicly predicted bitcoin s days were numbered saylor disclosed his enormous personal bitcoin position after microstrategy began accumulating bitcoin saylor generated approximately million through prearranged option related mstr stock sales saylor and microstrategy agreed to a million settlement of a d c tax fraud lawsuit without admitting wrongdoing management relaxed its common equity issuance restrictions just days after announcing them strategy continued diluting common shareholders as its historical premium deteriorated none of these events individually establishes current fraud collectively however they warrant serious scrutiny of management s incentives governance and capital allocation decisions the questions regulators should be asking what are saylor s current personal and affiliated bitcoin holdings has an independent committee evaluated the potential conflicts associated with those holdings has management quantified the potential personal financial benefits saylor receives from corporate bitcoin accumulation why has strategy continued issuing common equity during periods of discounted valuations why has management prioritized bitcoin accumulation and preferred repurchases over common stock repurchases can management demonstrate that these transactions maximize residual value per common share conclusion strategy s original business model depended on selling common shares at a substantial premium and using the proceeds to accumulate bitcoin that premium has largely disappeared the dilution hasn t the preferred dividend obligations haven t and the potential conflict between michael saylor s personal bitcoin exposure and his fiduciary responsibilities to common shareholders remains a bitcoin recovery could improve strategy s financial position substantially and saylor s own mstr ownership also aligns some of his interests with shareholders nevertheless investors deserve evidence that corporate capital is being deployed in their best interests rather than primarily to advance bitcoin accumulation the fundamental question is whether mstr exists to create wealth for its shareholders or whether its shareholders have become a financing mechanism for michael saylor s bitcoin ambitions i believe that question warrants an independent investigation tl dr saylor historically disclosed nearly personally owned bitcoin strategy just diluted shareholders by another million shares in one week while carrying nearly billion in debt and preferred securities his personal bitcoin exposure creates a potential conflict when corporate bitcoin accumulation no longer necessarily benefits common shareholders sources december sec filing strategy financial dashboard strategy s revised metric definitions additional historical sources fy form k q and q forms q november and december forms k historical investor presentations and sec enforcement records position disclosure p exp at avg,0.9964,positive
-2026-12-21 14:43:59+00:00,Done for the week at 9:31 am on a Monday. Merry Christmas. See you in the big 27. ,done for the week at am on a monday merry christmas see you in the big,0.5423,positive
-2026-12-21 14:29:07+00:00,,nan,0.0,neutral
-2026-12-21 00:21:53+00:00,,nan,0.0,neutral

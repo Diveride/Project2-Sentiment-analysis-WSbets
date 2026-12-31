@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-30T02:43:41.207753+00:00`
+- Generated at (UTC): `2026-12-31T02:45:14.852401+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | ANT | 16 | 9 | 0.324 | 150.34 | 63.63% | n/a |
-| 2 | SPY | 6 | 4 | -0.059 | 736.27 | 1.09% | 6.107 |
-| 3 | MSTR | 11 | 2 | 0.709 | 62.61 | -23.29% | 6.040 |
-| 4 | AMZN | 3 | 3 | 0.243 | 273.99 | 7.82% | 2.328 |
-| 5 | BTC | 6 | 2 | 0.900 | 21.16 | -20.03% | 0.429 |
-| 6 | QQQ | 3 | 2 | 0.009 | 674.72 | 3.65% | 10.767 |
-| 7 | GOOGL | 2 | 2 | 0.805 | 285.55 | 3.85% | 8.893 |
-| 8 | ASTS | 2 | 2 | 0.188 | 26.47 | -1.42% | 5.308 |
-| 9 | PLTR | 2 | 2 | 0.809 | 208.53 | 21.12% | 2.195 |
-| 10 | TSLA | 2 | 2 | 0.809 | 384.24 | -3.94% | 7.916 |
+| 1 | ANT | 8 | 6 | 0.236 | 153.37 | 44.08% | n/a |
+| 2 | SPY | 7 | 5 | 0.037 | 729.61 | -0.45% | 8.178 |
+| 3 | AMZN | 3 | 3 | 0.243 | 271.84 | 5.06% | 2.237 |
+| 4 | QQQ | 3 | 2 | 0.009 | 669.63 | 1.74% | 11.246 |
+| 5 | GOOGL | 2 | 2 | 0.805 | 282.05 | -4.44% | 7.925 |
+| 6 | PLTR | 2 | 2 | 0.809 | 212.92 | 26.44% | 4.255 |
+| 7 | TSLA | 2 | 2 | 0.809 | 387.54 | -6.33% | 8.247 |
+| 8 | NVDA | 2 | 2 | 0.803 | 136.67 | -10.41% | 18.719 |
+| 9 | WEN | 3 | 1 | 0.758 | 9.90 | 7.84% | 0.259 |
+| 10 | OCC | 3 | 1 | 0.937 | 10.67 | 23.50% | 0.922 |
 
 ### Aggregate Charts
 
@@ -190,17 +190,9 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
 
-#### MSTR
-
-![MSTR Dashboard](outputs/latest_wsb_analysis/charts/mstr_dashboard.png)
-
 #### AMZN
 
 ![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
-
-#### BTC
-
-![BTC Dashboard](outputs/latest_wsb_analysis/charts/btc_dashboard.png)
 
 #### QQQ
 
@@ -210,10 +202,6 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![GOOGL Dashboard](outputs/latest_wsb_analysis/charts/googl_dashboard.png)
 
-#### ASTS
-
-![ASTS Dashboard](outputs/latest_wsb_analysis/charts/asts_dashboard.png)
-
 #### PLTR
 
 ![PLTR Dashboard](outputs/latest_wsb_analysis/charts/pltr_dashboard.png)
@@ -221,4 +209,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 #### TSLA
 
 ![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
+
+#### NVDA
+
+![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
+
+#### WEN
+
+![WEN Dashboard](outputs/latest_wsb_analysis/charts/wen_dashboard.png)
+
+#### OCC
+
+![OCC Dashboard](outputs/latest_wsb_analysis/charts/occ_dashboard.png)
 <!-- AUTO_TOP10_END -->
