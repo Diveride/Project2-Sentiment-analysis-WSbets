@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2026-12-31T02:45:14.852401+00:00`
+- Generated at (UTC): `2027-01-01T02:46:53.282465+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -163,16 +163,16 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 | Rank | Ticker | Mentions | Posts | Avg Sentiment | Last Close | 21D Return | RMSE |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | ANT | 8 | 6 | 0.236 | 153.37 | 44.08% | n/a |
-| 2 | SPY | 7 | 5 | 0.037 | 729.61 | -0.45% | 8.178 |
-| 3 | AMZN | 3 | 3 | 0.243 | 271.84 | 5.06% | 2.237 |
-| 4 | QQQ | 3 | 2 | 0.009 | 669.63 | 1.74% | 11.246 |
-| 5 | GOOGL | 2 | 2 | 0.805 | 282.05 | -4.44% | 7.925 |
-| 6 | PLTR | 2 | 2 | 0.809 | 212.92 | 26.44% | 4.255 |
-| 7 | TSLA | 2 | 2 | 0.809 | 387.54 | -6.33% | 8.247 |
-| 8 | NVDA | 2 | 2 | 0.803 | 136.67 | -10.41% | 18.719 |
-| 9 | WEN | 3 | 1 | 0.758 | 9.90 | 7.84% | 0.259 |
-| 10 | OCC | 3 | 1 | 0.937 | 10.67 | 23.50% | 0.922 |
+| 1 | SPY | 8 | 6 | -0.062 | 723.41 | -2.12% | 8.500 |
+| 2 | ANT | 6 | 4 | 0.141 | 144.70 | 30.64% | n/a |
+| 3 | TSLA | 3 | 3 | 0.338 | 389.99 | -8.12% | 5.484 |
+| 4 | GOOG | 3 | 2 | 0.077 | 277.68 | -6.38% | 7.692 |
+| 5 | PLTR | 2 | 2 | 0.809 | 210.54 | 16.61% | 3.813 |
+| 6 | AMZN | 2 | 2 | -0.061 | 270.02 | 2.87% | 2.919 |
+| 7 | NVDA | 2 | 2 | 0.852 | 134.85 | -13.93% | 15.583 |
+| 8 | SNDK | 2 | 2 | 0.852 | 83.77 | -10.76% | 5.473 |
+| 9 | WEN | 3 | 1 | 0.758 | 10.20 | 10.99% | 0.273 |
+| 10 | AMD | 3 | 1 | 0.981 | 466.37 | 0.58% | 16.413 |
 
 ### Aggregate Charts
 
@@ -182,43 +182,43 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ### Per-Ticker Dashboards
 
-#### ANT
-
-![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
-
 #### SPY
 
 ![SPY Dashboard](outputs/latest_wsb_analysis/charts/spy_dashboard.png)
 
-#### AMZN
+#### ANT
 
-![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
-
-#### QQQ
-
-![QQQ Dashboard](outputs/latest_wsb_analysis/charts/qqq_dashboard.png)
-
-#### GOOGL
-
-![GOOGL Dashboard](outputs/latest_wsb_analysis/charts/googl_dashboard.png)
-
-#### PLTR
-
-![PLTR Dashboard](outputs/latest_wsb_analysis/charts/pltr_dashboard.png)
+![ANT Dashboard](outputs/latest_wsb_analysis/charts/ant_dashboard.png)
 
 #### TSLA
 
 ![TSLA Dashboard](outputs/latest_wsb_analysis/charts/tsla_dashboard.png)
 
+#### GOOG
+
+![GOOG Dashboard](outputs/latest_wsb_analysis/charts/goog_dashboard.png)
+
+#### PLTR
+
+![PLTR Dashboard](outputs/latest_wsb_analysis/charts/pltr_dashboard.png)
+
+#### AMZN
+
+![AMZN Dashboard](outputs/latest_wsb_analysis/charts/amzn_dashboard.png)
+
 #### NVDA
 
 ![NVDA Dashboard](outputs/latest_wsb_analysis/charts/nvda_dashboard.png)
+
+#### SNDK
+
+![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
 
 #### WEN
 
 ![WEN Dashboard](outputs/latest_wsb_analysis/charts/wen_dashboard.png)
 
-#### OCC
+#### AMD
 
-![OCC Dashboard](outputs/latest_wsb_analysis/charts/occ_dashboard.png)
+![AMD Dashboard](outputs/latest_wsb_analysis/charts/amd_dashboard.png)
 <!-- AUTO_TOP10_END -->
