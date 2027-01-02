@@ -148,7 +148,7 @@ Stock Price Prediction with PyTorch: https://medium.com/swlh/stock-price-predict
 <!-- AUTO_TOP10_START -->
 ## Latest Top 10 Snapshot (Auto-updated)
 
-- Generated at (UTC): `2027-01-01T02:46:53.282465+00:00`
+- Generated at (UTC): `2027-01-02T02:44:03.871759+00:00`
 - Data source: `reddit_authenticated_api`
 - Raw outputs:
   - `outputs/latest_wsb_analysis/top10_wsb_stocks.csv`
@@ -171,7 +171,7 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 | 6 | AMZN | 2 | 2 | -0.061 | 270.02 | 2.87% | 2.919 |
 | 7 | NVDA | 2 | 2 | 0.852 | 134.85 | -13.93% | 15.583 |
 | 8 | SNDK | 2 | 2 | 0.852 | 83.77 | -10.76% | 5.473 |
-| 9 | WEN | 3 | 1 | 0.758 | 10.20 | 10.99% | 0.273 |
+| 9 | FCX | 5 | 1 | 0.612 | 56.30 | 7.40% | 4.690 |
 | 10 | AMD | 3 | 1 | 0.981 | 466.37 | 0.58% | 16.413 |
 
 ### Aggregate Charts
@@ -214,9 +214,9 @@ See `outputs/latest_wsb_analysis/top10_summary.md` for the narrative market snap
 
 ![SNDK Dashboard](outputs/latest_wsb_analysis/charts/sndk_dashboard.png)
 
-#### WEN
+#### FCX
 
-![WEN Dashboard](outputs/latest_wsb_analysis/charts/wen_dashboard.png)
+![FCX Dashboard](outputs/latest_wsb_analysis/charts/fcx_dashboard.png)
 
 #### AMD
 

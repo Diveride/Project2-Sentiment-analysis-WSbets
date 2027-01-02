@@ -1,6 +1,6 @@
 {
   "data_source": "reddit_authenticated_api",
-  "generated_at_utc": "2027-01-01T02:46:53.282465+00:00",
+  "generated_at_utc": "2027-01-02T02:44:03.871759+00:00",
   "top_n": 10,
   "fetch_diagnostics": {
     "subreddit": "wallstreetbets",
@@ -40,7 +40,7 @@
             "request": "reddit_feed:hot:oauth",
             "status_code": 200,
             "rate_limit_remaining": "999.0",
-            "rate_limit_reset": "230",
+            "rate_limit_reset": "393",
             "outcome": "success"
           }
         ]
@@ -56,7 +56,7 @@
             "request": "reddit_feed:new:oauth",
             "status_code": 200,
             "rate_limit_remaining": "998.0",
-            "rate_limit_reset": "229",
+            "rate_limit_reset": "392",
             "outcome": "success"
           }
         ]
@@ -65,14 +65,14 @@
         "feed": "rising",
         "mode": "oauth",
         "status": "success",
-        "items_received": 25,
+        "items_received": 27,
         "attempts": [
           {
             "attempt": 1,
             "request": "reddit_feed:rising:oauth",
             "status_code": 200,
             "rate_limit_remaining": "997.0",
-            "rate_limit_reset": "228",
+            "rate_limit_reset": "391",
             "outcome": "success"
           }
         ]
@@ -81,14 +81,14 @@
         "feed": "top",
         "mode": "oauth",
         "status": "success",
-        "items_received": 78,
+        "items_received": 72,
         "attempts": [
           {
             "attempt": 1,
             "request": "reddit_feed:top:oauth",
             "status_code": 200,
             "rate_limit_remaining": "996.0",
-            "rate_limit_reset": "227",
+            "rate_limit_reset": "390",
             "outcome": "success"
           }
         ]
@@ -105,9 +105,9 @@
       "mention_count": 8,
       "post_count": 6,
       "avg_sentiment": -0.06216666666666668,
-      "total_score": 5124,
-      "total_comments": 850,
-      "engagement": 68.50213421682386,
+      "total_score": 5857,
+      "total_comments": 886,
+      "engagement": 69.51698390229035,
       "latest_mention": "2026-12-31 20:25:06+00:00",
       "rank_score": 32,
       "last_close": 723.4099731445312,
@@ -115,16 +115,16 @@
       "latest_macd": -0.16306612250525632,
       "return_5d": -0.015018285033779888,
       "return_21d": -0.021162323126671545,
-      "rmse": 8.500255651931617
+      "rmse": 8.500255651931624
     },
     {
       "ticker": "ANT",
       "mention_count": 6,
       "post_count": 4,
       "avg_sentiment": 0.14127499999999998,
-      "total_score": 17918,
-      "total_comments": 1195,
-      "engagement": 52.46725104055172,
+      "total_score": 18033,
+      "total_comments": 1202,
+      "engagement": 52.489338923808326,
       "latest_mention": "2026-12-28 16:14:54+00:00",
       "rank_score": 22,
       "last_close": 144.6999969482422,
@@ -139,9 +139,9 @@
       "mention_count": 3,
       "post_count": 3,
       "avg_sentiment": 0.3383333333333334,
-      "total_score": 2567,
-      "total_comments": 374,
-      "engagement": 27.86381804333358,
+      "total_score": 2661,
+      "total_comments": 402,
+      "engagement": 32.44699819253005,
       "latest_mention": "2027-01-01 02:38:28+00:00",
       "rank_score": 15,
       "last_close": 389.989990234375,
@@ -149,16 +149,16 @@
       "latest_macd": 1.8549882281454302,
       "return_5d": -0.010227904399939036,
       "return_21d": -0.08120907014707701,
-      "rmse": 5.4842959768361705
+      "rmse": 5.484295976836189
     },
     {
       "ticker": "GOOG",
       "mention_count": 3,
       "post_count": 2,
       "avg_sentiment": 0.07695000000000002,
-      "total_score": 1846,
-      "total_comments": 159,
-      "engagement": 15.906514496756591,
+      "total_score": 1933,
+      "total_comments": 185,
+      "engagement": 20.470829397732306,
       "latest_mention": "2027-01-01 02:38:28+00:00",
       "rank_score": 11,
       "last_close": 277.67999267578125,
@@ -166,16 +166,16 @@
       "latest_macd": -1.1268070187368835,
       "return_5d": -0.02739056856118649,
       "return_21d": -0.06378965960348348,
-      "rmse": 7.691567425237805
+      "rmse": 7.691567425237854
     },
     {
       "ticker": "PLTR",
       "mention_count": 2,
       "post_count": 2,
       "avg_sentiment": 0.8095,
-      "total_score": 2561,
-      "total_comments": 371,
-      "engagement": 24.531613533158378,
+      "total_score": 2570,
+      "total_comments": 374,
+      "engagement": 24.557913785494538,
       "latest_mention": "2026-12-27 00:45:48+00:00",
       "rank_score": 10,
       "last_close": 210.5399932861328,
@@ -183,16 +183,16 @@
       "latest_macd": 9.584457204332239,
       "return_5d": 0.013039462210470809,
       "return_21d": 0.1661035155218349,
-      "rmse": 3.812816198993441
+      "rmse": 3.8128161989934606
     },
     {
       "ticker": "AMZN",
       "mention_count": 2,
       "post_count": 2,
       "avg_sentiment": -0.0615,
-      "total_score": 2159,
-      "total_comments": 264,
-      "engagement": 23.0339788646043,
+      "total_score": 2162,
+      "total_comments": 265,
+      "engagement": 23.04453399605595,
       "latest_mention": "2026-12-25 00:21:01+00:00",
       "rank_score": 10,
       "last_close": 270.0199890136719,
@@ -200,16 +200,16 @@
       "latest_macd": 4.411865687248735,
       "return_5d": -0.011784516673204126,
       "return_21d": 0.02872591325720597,
-      "rmse": 2.9192620503177236
+      "rmse": 2.919262050317714
     },
     {
       "ticker": "NVDA",
       "mention_count": 2,
       "post_count": 2,
       "avg_sentiment": 0.85165,
-      "total_score": 735,
-      "total_comments": 220,
-      "engagement": 19.97160080975987,
+      "total_score": 754,
+      "total_comments": 227,
+      "engagement": 20.273398181783584,
       "latest_mention": "2026-12-31 15:02:23+00:00",
       "rank_score": 10,
       "last_close": 134.85000610351562,
@@ -217,16 +217,16 @@
       "latest_macd": -5.538431686660687,
       "return_5d": -0.04232647935810141,
       "return_21d": -0.1392735834585258,
-      "rmse": 15.583061017368198
+      "rmse": 15.583061017368346
     },
     {
       "ticker": "SNDK",
       "mention_count": 2,
       "post_count": 2,
       "avg_sentiment": 0.85165,
-      "total_score": 735,
-      "total_comments": 220,
-      "engagement": 19.97160080975987,
+      "total_score": 754,
+      "total_comments": 227,
+      "engagement": 20.273398181783584,
       "latest_mention": "2026-12-31 15:02:23+00:00",
       "rank_score": 10,
       "last_close": 83.7699966430664,
@@ -234,33 +234,33 @@
       "latest_macd": -5.700146423822133,
       "return_5d": -0.04060019125257153,
       "return_21d": -0.10759567282406823,
-      "rmse": 5.472648773153882
+      "rmse": 5.472648773153893
     },
     {
-      "ticker": "WEN",
-      "mention_count": 3,
+      "ticker": "FCX",
+      "mention_count": 5,
       "post_count": 1,
-      "avg_sentiment": 0.7579,
-      "total_score": 1840,
-      "total_comments": 156,
-      "engagement": 12.574309986581387,
-      "latest_mention": "2026-12-25 00:21:01+00:00",
-      "rank_score": 7,
-      "last_close": 10.199999809265137,
-      "latest_rsi": 70.13214822823707,
-      "latest_macd": 0.34041928544240996,
-      "return_5d": 0.05154639276615414,
-      "return_21d": 0.10990209738831247,
-      "rmse": 0.2734280432516232
+      "avg_sentiment": 0.6115,
+      "total_score": 94,
+      "total_comments": 14,
+      "engagement": 7.26192709270275,
+      "latest_mention": "2027-01-01 19:16:43+00:00",
+      "rank_score": 9,
+      "last_close": 56.29999923706055,
+      "latest_rsi": 60.01896744222644,
+      "latest_macd": -0.7581337568578661,
+      "return_5d": 0.09256744752107604,
+      "return_21d": 0.07401757351479321,
+      "rmse": 4.689659629149505
     },
     {
       "ticker": "AMD",
       "mention_count": 3,
       "post_count": 1,
       "avg_sentiment": 0.9811,
-      "total_score": 478,
-      "total_comments": 129,
-      "engagement": 11.039235047866498,
+      "total_score": 1388,
+      "total_comments": 239,
+      "engagement": 12.716978266096335,
       "latest_mention": "2026-12-31 21:51:13+00:00",
       "rank_score": 7,
       "last_close": 466.3699951171875,
@@ -268,7 +268,7 @@
       "latest_macd": 1.553080872853002,
       "return_5d": -0.04357901688361465,
       "return_21d": 0.005757996204158289,
-      "rmse": 16.412579626816868
+      "rmse": 16.412579626816864
     }
   ]
 }

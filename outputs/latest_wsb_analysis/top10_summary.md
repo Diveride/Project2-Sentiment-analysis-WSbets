@@ -3,7 +3,7 @@
 - Data source: `reddit_authenticated_api`
 - Subreddit: `wallstreetbets`
 - Price lookback: `1y`
-- Generated at (UTC): `2027-01-01T02:46:53.284275+00:00`
+- Generated at (UTC): `2027-01-02T02:44:03.873889+00:00`
 
 ## Top tickers
 
@@ -17,7 +17,7 @@
 | 6 | AMZN | 2 | 2 | -0.061 |
 | 7 | NVDA | 2 | 2 | 0.852 |
 | 8 | SNDK | 2 | 2 | 0.852 |
-| 9 | WEN | 3 | 1 | 0.758 |
+| 9 | FCX | 5 | 1 | 0.612 |
 | 10 | AMD | 3 | 1 | 0.981 |
 
 ## Reddit fetch diagnostics
@@ -31,8 +31,8 @@
 | --- | --- | --- | ---: | --- |
 | hot | oauth | success | 100 |  |
 | new | oauth | success | 100 |  |
-| rising | oauth | success | 25 |  |
-| top | oauth | success | 78 |  |
+| rising | oauth | success | 27 |  |
+| top | oauth | success | 72 |  |
 
 ## Market snapshot
 
@@ -44,5 +44,5 @@
 - **AMZN**: close `270.02`, 1M return `2.87%` if available, RSI `57.92` and regression RMSE `2.919`
 - **NVDA**: close `134.85`, 1M return `-13.93%` if available, RSI `42.54` and regression RMSE `15.583`
 - **SNDK**: close `83.77`, 1M return `-10.76%` if available, RSI `39.84` and regression RMSE `5.473`
-- **WEN**: close `10.20`, 1M return `10.99%` if available, RSI `70.13` and regression RMSE `0.273`
+- **FCX**: close `56.30`, 1M return `7.40%` if available, RSI `60.02` and regression RMSE `4.690`
 - **AMD**: close `466.37`, 1M return `0.58%` if available, RSI `48.95` and regression RMSE `16.413`
